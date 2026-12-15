@@ -628,6 +628,9 @@ class RecognitionService:
                 decision, matched_pattern, assessment = _decide_match(
                     session, candidate_rows, recognizer.thresholds
                 )
+                match_level = _decide_match_level(
+                    session, decision, matched_pattern, candidate_rows
+                )
                 fusion = channel_b_adapter.fuse(
                     decision == "DB_HIT",
                     (matched_pattern or {}).get("code"),
@@ -696,6 +699,13 @@ class RecognitionService:
                     "level": assessment.get("level"),
                     "reason": assessment.get("reason"),
                     "pattern": matched_pattern,
+                    "match_level": match_level,
+                    "arbitration": {
+                        "winner": (matched_pattern or {}).get("code"),
+                        "reason": assessment.get("reason"),
+                        "channel_a_passed": decision == "DB_HIT",
+                        "channel_b_match": bool(channel_b_result.get("decision")),
+                    },
                     "draft_id": draft.id if draft is not None else None,
                     "threshold_source": "gate_passed",
                     "boundary": assessment.get("boundary"),
@@ -1074,6 +1084,8 @@ def _decide_match(
                     "code": pattern.code,
                     "name": pattern.name,
                     "description": pattern.description,
+                    "parent_pattern_id": pattern.parent_pattern_id,
+                    "color_variant": pattern.color_variant,
                     "display_image_url": f"/api/v1/patterns/{pattern.id}/reference-image",
                     "rank": top.get("rank"),
                     "distance": top.get("distance"),
@@ -1082,6 +1094,22 @@ def _decide_match(
     decision = "DB_HIT" if matched_pattern is not None else "DB_MISS"
     assessment = _assess_match(candidate_rows, matched_pattern, boundary)
     return decision, matched_pattern, assessment
+
+
+def _decide_match_level(
+    session: Any,
+    decision: str,
+    matched_pattern: dict[str, Any] | None,
+    candidate_rows: list[dict[str, Any]],
+) -> str:
+    """分层判定：exact / same_parent_color_variant / none。"""
+    if decision == "DB_HIT" and matched_pattern is not None:
+        return "exact"
+    if candidate_rows:
+        pattern = session.get(Pattern, candidate_rows[0].get("pattern_id"))
+        if pattern is not None and pattern.parent_pattern_id:
+            return "same_parent_color_variant"
+    return "none"
 
 
 def _sync_intake_draft(

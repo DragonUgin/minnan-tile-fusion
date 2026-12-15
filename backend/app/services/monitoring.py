@@ -133,6 +133,234 @@ class MonitoringService:
             "collected_at": isoformat(now),
         }
 
+    def series(self, session: Session, days: int = 30) -> dict[str, Any]:
+        """仪表盘时序：按天分桶的任务/识别/PR/注册/审计走势与分布，全部来自真实记录。"""
+        from datetime import timedelta
+
+        from app.models import (
+            Candidate,
+            CleaningJob,
+            Pattern,
+            PRPoolItem,
+            User,
+        )
+
+        days = max(1, min(int(days), 180))
+        now = utc_now()
+        since = now - timedelta(days=days)
+        day_keys = [(since + timedelta(days=offset)).strftime("%Y-%m-%d") for offset in range(days + 1)]
+
+        def day_of(value: Any) -> str | None:
+            if value is None:
+                return None
+            return ensure_utc(value).strftime("%Y-%m-%d")
+
+        def empty_series() -> dict[str, int]:
+            return {key: 0 for key in day_keys}
+
+        def hourly() -> list[list[int]]:
+            return [[0] * 24 for _ in range(7)]
+
+        task_rows = session.execute(
+            select(
+                RecognitionTask.created_at,
+                RecognitionTask.status,
+                RecognitionTask.completed_at,
+                RecognitionTask.clean_status,
+                RecognitionTask.final_outcome,
+                RecognitionTask.last_error_code,
+            )
+            .where(RecognitionTask.created_at >= since)
+            .order_by(RecognitionTask.created_at)
+            .limit(50_000)
+        ).all()
+        tasks_created = empty_series()
+        tasks_completed = empty_series()
+        tasks_failed = empty_series()
+        task_hour_weekday = hourly()
+        error_codes: dict[str, int] = {}
+        outcomes: dict[str, int] = {}
+        for created_at, status, completed_at, _clean, final_outcome, error_code in task_rows:
+            key = day_of(created_at)
+            if key in tasks_created:
+                tasks_created[key] += 1
+            local = ensure_utc(created_at).astimezone()
+            task_hour_weekday[local.weekday()][local.hour] += 1
+            if status in {"COMPLETED", "REVIEW_QUEUED"} and completed_at is not None:
+                done_key = day_of(completed_at)
+                if done_key in tasks_completed:
+                    tasks_completed[done_key] += 1
+                outcomes[final_outcome or status] = outcomes.get(final_outcome or status, 0) + 1
+            if status == "FAILED":
+                failed_key = day_of(created_at)
+                if failed_key in tasks_failed:
+                    tasks_failed[failed_key] += 1
+                code = error_code or "UNKNOWN"
+                error_codes[code] = error_codes.get(code, 0) + 1
+
+        attempt_rows = session.execute(
+            select(
+                RecognitionAttempt.created_at,
+                RecognitionAttempt.duration_ms,
+                RecognitionAttempt.status,
+                RecognitionAttempt.trigger_type,
+            )
+            .where(RecognitionAttempt.created_at >= since)
+            .order_by(RecognitionAttempt.created_at)
+            .limit(50_000)
+        ).all()
+        durations: list[float] = []
+        durations_by_trigger: dict[str, list[float]] = {}
+        daily_p50: dict[str, list[float]] = {key: [] for key in day_keys}
+        attempts_status: dict[str, int] = {}
+        for created_at, duration_ms, status, trigger_type in attempt_rows:
+            attempts_status[status] = attempts_status.get(status, 0) + 1
+            if duration_ms is None:
+                continue
+            value = float(duration_ms)
+            durations.append(value)
+            durations_by_trigger.setdefault(trigger_type, []).append(value)
+            key = day_of(created_at)
+            if key in daily_p50:
+                daily_p50[key].append(value)
+
+        cleaning_rows = session.execute(
+            select(CleaningJob.created_at, CleaningJob.duration_ms, CleaningJob.status, CleaningJob.method)
+            .where(CleaningJob.created_at >= since)
+            .order_by(CleaningJob.created_at)
+            .limit(20_000)
+        ).all()
+        cleaning_durations: list[float] = []
+        cleaning_status: dict[str, int] = {}
+        for _created_at, duration_ms, status, _method in cleaning_rows:
+            cleaning_status[status] = cleaning_status.get(status, 0) + 1
+            if duration_ms is not None:
+                cleaning_durations.append(float(duration_ms))
+
+        pr_rows = session.execute(
+            select(PRPoolItem.created_at, PRPoolItem.status, PRPoolItem.user_label, PRPoolItem.match_level)
+            .where(PRPoolItem.created_at >= since)
+            .order_by(PRPoolItem.created_at)
+            .limit(20_000)
+        ).all()
+        pr_created = empty_series()
+        pr_status: dict[str, int] = {}
+        pr_labels: dict[str, int] = {}
+        pr_levels: dict[str, int] = {}
+        for created_at, status, user_label, match_level in pr_rows:
+            key = day_of(created_at)
+            if key in pr_created:
+                pr_created[key] += 1
+            pr_status[status] = pr_status.get(status, 0) + 1
+            pr_labels[user_label] = pr_labels.get(user_label, 0) + 1
+            pr_levels[match_level or "none"] = pr_levels.get(match_level or "none", 0) + 1
+
+        user_rows = session.execute(
+            select(User.created_at, User.role, User.status).order_by(User.created_at).limit(20_000)
+        ).all()
+        signups = empty_series()
+        roles: dict[str, int] = {}
+        for created_at, role, _status in user_rows:
+            roles[role] = roles.get(role, 0) + 1
+            key = day_of(created_at)
+            if key in signups:
+                signups[key] += 1
+
+        audit_rows = session.execute(
+            select(AuditLog.occurred_at, AuditLog.action, AuditLog.result)
+            .where(AuditLog.occurred_at >= since)
+            .order_by(AuditLog.occurred_at)
+            .limit(80_000)
+        ).all()
+        actions: dict[str, int] = {}
+        audit_result_daily = {"success": empty_series(), "denied": empty_series(), "failure": empty_series()}
+        for occurred_at, action, result in audit_rows:
+            actions[action] = actions.get(action, 0) + 1
+            key = day_of(occurred_at)
+            if result in audit_result_daily and key in audit_result_daily[result]:
+                audit_result_daily[result][key] += 1
+
+        hit_rows = session.execute(
+            select(Pattern.code, func.count(Candidate.id))
+            .join(Pattern, Pattern.id == Candidate.pattern_id)
+            .where(Candidate.rank == 1, Candidate.gate_passed.is_(True))
+            .group_by(Pattern.code)
+            .order_by(func.count(Candidate.id).desc())
+            .limit(12)
+        ).all()
+        family_rows = session.execute(
+            select(Pattern.parent_pattern_id, func.count(Pattern.id))
+            .where(Pattern.deleted_at.is_(None))
+            .group_by(Pattern.parent_pattern_id)
+            .order_by(func.count(Pattern.id).desc())
+            .limit(12)
+        ).all()
+        family_names: dict[str, str] = {}
+        for parent_id, _count in family_rows:
+            if parent_id and parent_id not in family_names:
+                parent = session.get(Pattern, parent_id)
+                family_names[parent_id] = parent.code if parent else parent_id
+        pattern_status = dict(
+            session.execute(
+                select(Pattern.status, func.count(Pattern.id))
+                .where(Pattern.deleted_at.is_(None))
+                .group_by(Pattern.status)
+            ).all()
+        )
+
+        def trimmed(values: list[float]) -> list[float]:
+            if len(values) <= 400:
+                return sorted(values)
+            step = len(values) / 400
+            return sorted(values[int(index * step)] for index in range(400))
+
+        return {
+            "days": days,
+            "day_keys": day_keys,
+            "tasks": {
+                "created": tasks_created,
+                "completed": tasks_completed,
+                "failed": tasks_failed,
+                "hour_weekday": task_hour_weekday,
+                "outcomes": outcomes,
+                "error_codes": error_codes,
+            },
+            "attempts": {
+                "daily_p50_ms": {key: (nearest_rank(values, 0.5) if values else None) for key, values in daily_p50.items()},
+                "durations_ms": trimmed(durations),
+                "by_trigger_ms": {key: trimmed(values) for key, values in sorted(durations_by_trigger.items())},
+                "status": attempts_status,
+            },
+            "cleaning": {
+                "durations_ms": trimmed(cleaning_durations),
+                "status": cleaning_status,
+            },
+            "pr_pool": {
+                "created": pr_created,
+                "status": pr_status,
+                "labels": pr_labels,
+                "levels": pr_levels,
+            },
+            "users": {"signups": signups, "roles": roles},
+            "audit": {
+                "actions": dict(sorted(actions.items(), key=lambda item: -item[1])[:15]),
+                "result_daily": audit_result_daily,
+            },
+            "patterns": {
+                "top_hits": [{"code": code, "count": count} for code, count in hit_rows],
+                "families": [
+                    {
+                        "parent_id": parent_id,
+                        "name": family_names.get(parent_id or "", "（无父目录）") if parent_id else "（无父目录）",
+                        "count": count,
+                    }
+                    for parent_id, count in family_rows
+                ],
+                "status": pattern_status,
+            },
+            "generated_at": isoformat(now),
+        }
+
     def audit_logs(
         self,
         session: Session,

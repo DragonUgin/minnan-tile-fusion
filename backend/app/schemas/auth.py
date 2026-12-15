@@ -12,19 +12,19 @@ class LoginRequest(StrictModel):
 
 class RegisterRequest(StrictModel):
     username: str = Field(min_length=3, max_length=64)
-    password: str = Field(min_length=12, max_length=128)
+    password: str = Field(min_length=6, max_length=128)
     display_name: str | None = Field(default=None, max_length=128)
 
 
 class ChangePasswordRequest(StrictModel):
     current_password: str = Field(min_length=1, max_length=128)
-    new_password: str = Field(min_length=12, max_length=128)
+    new_password: str = Field(min_length=6, max_length=128)
 
 
 class UserCreateRequest(StrictModel):
     username: str = Field(min_length=3, max_length=64)
     display_name: str = Field(min_length=1, max_length=128)
-    password: str = Field(min_length=12, max_length=128)
+    password: str = Field(min_length=6, max_length=128)
     role: Literal["admin", "reviewer", "user"] = "user"
     must_change_password: bool = True
 
@@ -42,4 +42,4 @@ class UserPatchRequest(StrictModel):
 
 
 class PasswordResetRequest(StrictModel):
-    temporary_password: str = Field(min_length=12, max_length=128)
+    temporary_password: str = Field(min_length=6, max_length=128)

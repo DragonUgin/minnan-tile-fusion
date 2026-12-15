@@ -52,8 +52,11 @@ class Settings(BaseModel):
     port: int = Field(default=8000, ge=1, le=65535)
     database_url: str = "sqlite:///./var/db/app.db"
     storage_root: Path = Path("./var")
-    frontend_dist: Path = Path("./frontend/dist")
+    portal_dist: Path = PROJECT_ROOT / "portal"
+    clean_backend: str = "v2"
+    clean_rollout_percent: int = Field(default=100, ge=0, le=100)
     import_allowlist: dict[str, str] = Field(default_factory=dict)
+    library_package: str = ""  # 「花砖库_日期」登记表包目录；花砖库为空时启动自动导入
     max_upload_bytes: int = Field(default=10 * 1024 * 1024, gt=0)
     max_image_pixels: int = Field(default=20_000_000, gt=0)
     session_ttl_seconds: int = Field(default=8 * 60 * 60, ge=300)
@@ -62,11 +65,13 @@ class Settings(BaseModel):
     alpha_background: str = "255,255,255"
     recognition_concurrency: int = Field(default=1, ge=1, le=1)
     recognition_queue_size: int = Field(default=16, ge=1, le=1000)
+    annotation_port: int = Field(default=8796, ge=0, le=65535)  # 多砖标注工作台进程内端口，被占用时自动顺延
     model_build_enabled: bool | None = None
     real_model_build_enabled: bool = False
     model_max_upload_bytes: int = Field(default=128 * 1024 * 1024, gt=0)
     model_max_array_bytes: int = Field(default=256 * 1024 * 1024, gt=0)
     database_busy_timeout_ms: int = Field(default=5000, ge=100, le=60_000)
+
     import_max_files: int = Field(default=5000, ge=1, le=100_000)
     import_validation_ttl_seconds: int = Field(default=3600, ge=60, le=86_400)
     idempotency_ttl_seconds: int = Field(default=7 * 24 * 3600, ge=3600)
@@ -135,10 +140,13 @@ class Settings(BaseModel):
         if self.model_build_enabled is None:
             self.model_build_enabled = self.env != "production"
         self.storage_root = self._absolute(self.storage_root)
-        self.frontend_dist = self._absolute(self.frontend_dist)
+
+        self.portal_dist = self._absolute(self.portal_dist)
         self.import_allowlist = {
             key: str(self._absolute(Path(value))) for key, value in self.import_allowlist.items()
         }
+        if self.library_package:
+            self.library_package = str(self._absolute(Path(self.library_package)))
         prefix = "sqlite:///"
         if self.database_url.startswith(prefix):
             database_path = self.database_url[len(prefix) :]

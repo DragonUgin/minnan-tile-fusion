@@ -1,3 +1,4 @@
+import asyncio
 import json
 from functools import lru_cache
 from typing import Annotated
@@ -56,6 +57,23 @@ async def _dispatch_recognition(request: Request, attempt_id: str) -> None:
     await request.app.state.work_queue.submit(lambda: recognition.recognize(attempt_id))
 
 
+def _start_auto_cleaning(request: Request, service: TaskService, actor_id: str, task_id: str) -> None:
+    """把 auto 清洗 + 识别放到后台 worker，上传请求立即返回。"""
+
+    async def job() -> None:
+        from app.services import recognition
+
+        attempt_id = await asyncio.to_thread(service.clean_and_recognize, task_id, actor_id)
+        if attempt_id:
+            await recognition.recognize(attempt_id)
+
+    try:
+        request.app.state.work_queue.submit_background(job)
+    except Exception as exc:
+        code = exc.code if isinstance(exc, AppError) else "INTERNAL_ERROR"
+        service.fail_auto_clean(task_id, actor_id, "failed", code, "清洗队列不可用")
+
+
 async def _run_and_refresh(
     request: Request,
     session: Database,
@@ -105,6 +123,18 @@ def _parse_quad(raw: str | None) -> list[list[float]] | None:
     return points
 
 
+def _parse_clean_mode(raw: str | None, quad: list[list[float]] | None) -> str:
+    """解析清洗模式；未显式提供时按旧客户端行为推导。"""
+    if raw is None or not raw.strip():
+        return "manual" if quad is not None else "none"
+    value = raw.strip().lower()
+    if value not in {"auto", "manual", "none"}:
+        raise bad_request("CLEANING_INVALID", "clean_mode 必须是 auto、manual 或 none")
+    if value == "manual" and quad is None:
+        raise bad_request("CLEANING_INVALID", "manual 模式必须提供 quad")
+    return value
+
+
 @router.post("")
 async def create_task(
     request: Request,
@@ -116,7 +146,9 @@ async def create_task(
     client_metadata: Annotated[str | None, Form()] = None,
     description: Annotated[str | None, Form()] = None,
     quad: Annotated[str | None, Form()] = None,
+    clean_mode: Annotated[str | None, Form()] = None,
 ) -> Response:
+    parsed_quad = _parse_quad(quad)
     result = service.create(
         session,
         actor.user,
@@ -125,9 +157,17 @@ async def create_task(
         client_metadata,
         idempotency_key,
         description=description,
-        quad=_parse_quad(quad),
+        quad=parsed_quad,
+        clean_mode=_parse_clean_mode(clean_mode, parsed_quad),
     )
     data = result.data
+    if (
+        result.status_code == 201
+        and not result.replay
+        and data.get("status") == "UPLOADED"
+        and data.get("clean_status") == "pending"
+    ):
+        _start_auto_cleaning(request, service, actor.user.id, data["task_id"])
     if result.attempt_id:
         data = await _run_and_refresh(
             request,
@@ -178,6 +218,32 @@ def get_task(
     service: TaskServiceDependency,
 ) -> Response:
     return success(service.get_task(session, actor.user, str(task_id)))
+
+
+@router.get("/{task_id}/cleaning")
+def get_cleaning(
+    task_id: UUID,
+    actor: Authenticated,
+    session: Database,
+    service: TaskServiceDependency,
+) -> Response:
+    return success(service.get_cleaning(session, actor.user, str(task_id)))
+
+
+@router.post("/{task_id}/cleaning/retry")
+async def retry_cleaning(
+    request: Request,
+    task_id: UUID,
+    actor: Authenticated,
+    session: Database,
+    service: TaskServiceDependency,
+    clean_mode: Annotated[str, Form()] = "auto",
+) -> Response:
+    data = service.retry_cleaning(
+        session, actor.user, str(task_id), clean_mode=clean_mode
+    )
+    _start_auto_cleaning(request, service, actor.user.id, str(task_id))
+    return success(data, 202)
 
 
 @router.get("/{task_id}/attempts")

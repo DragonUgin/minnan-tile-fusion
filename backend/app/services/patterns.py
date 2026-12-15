@@ -24,8 +24,19 @@ class PatternService:
     def __init__(self, audit: AuditService) -> None:
         self.audit = audit
 
-    def list(self, session: Session, page: int, page_size: int, query: str | None, status: str | None) -> dict[str, Any]:
+    def list(
+        self,
+        session: Session,
+        page: int,
+        page_size: int,
+        query: str | None,
+        status: str | None,
+        *,
+        only_active: bool = False,
+    ) -> dict[str, Any]:
         statement = select(Pattern).where(Pattern.deleted_at.is_(None))
+        if only_active:
+            status = "active"
         if query:
             escaped = query.replace("\\", "\\\\").replace("%", "\\%").replace("_", "\\_")
             statement = statement.where(
@@ -36,12 +47,28 @@ class PatternService:
         result = paginate(session, statement.order_by(Pattern.code), page, page_size)
         return {**result.as_dict(), "items": [pattern_dict(item) for item in result.items]}
 
-    def create(self, session: Session, actor: User, code: str, name: str, description: str | None) -> dict[str, Any]:
+    def create(
+        self,
+        session: Session,
+        actor: User,
+        code: str,
+        name: str,
+        description: str | None,
+        *,
+        parent_pattern_id: str | None = None,
+        color_variant: str | None = None,
+    ) -> dict[str, Any]:
         code = code.upper()
         with session.begin():
             if session.scalar(select(Pattern).where(Pattern.code == code)):
                 raise conflict("DUPLICATE_CONTENT", "图案编码已存在")
-            pattern = Pattern(code=code, name=name, description=description)
+            pattern = Pattern(
+                code=code,
+                name=name,
+                description=description,
+                parent_pattern_id=parent_pattern_id,
+                color_variant=color_variant,
+            )
             session.add(pattern)
             session.flush()
             self.audit.record(session, actor, "patterns.create", "pattern", pattern.id, details={"code": code})
@@ -125,6 +152,9 @@ class PatternService:
     def _visible_pattern(self, session: Session, actor: User, pattern_id: str) -> Pattern:
         pattern = self._active(session, pattern_id)
         if actor.role in {"admin", "reviewer"}:
+            return pattern
+        # 普通用户可只读查看花砖库中所有启用纹样；停用纹样仍只对本人相关任务可见。
+        if actor.role == "user" and pattern.status == "active":
             return pattern
         final_visible = select(RecognitionTask.id).where(
             RecognitionTask.owner_user_id == actor.id,
@@ -258,6 +288,8 @@ def pattern_dict(pattern: Pattern) -> dict[str, Any]:
         "code": pattern.code,
         "name": pattern.name,
         "description": pattern.description,
+        "parent_pattern_id": pattern.parent_pattern_id,
+        "color_variant": pattern.color_variant,
         "status": pattern.status,
         "created_at": isoformat(pattern.created_at),
         "updated_at": isoformat(pattern.updated_at),

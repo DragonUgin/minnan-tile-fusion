@@ -327,7 +327,24 @@ class LocalStorage:
 
     def usage(self) -> dict[str, int]:
         usage = shutil.disk_usage(self.root)
-        return {"total_bytes": usage.total, "free_bytes": usage.free, "used_bytes": usage.used}
+        return {
+            "total_bytes": usage.total,
+            "free_bytes": usage.free,
+            "used_bytes": usage.used,
+            # 本系统存储目录自身的占用；used_bytes 是整块磁盘的占用，不能当作素材体积展示
+            "app_bytes": self._directory_bytes(self.root),
+        }
+
+    @staticmethod
+    def _directory_bytes(root: Path) -> int:
+        total = 0
+        for current, _directories, files in os.walk(root, followlinks=False):
+            for name in files:
+                try:
+                    total += (Path(current) / name).stat().st_size
+                except OSError:
+                    continue
+        return total
 
     def scan_source(self, root_key: str) -> SourceScan:
         root = self._source_root(root_key)

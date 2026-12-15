@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>多砖标注工作台</title>
+  <link rel="stylesheet" href="/annotate/static/style.css">
+</head>
+<body>
+<header class="topbar">
+  <div class="brand">
+    <span class="logo">◈</span>
+    <span>多砖标注工作台</span>
+    <span class="version">v1.0</span>
+  </div>
+  <div class="toolbar">
+    <a class="btn" href="/admin">← 回管理后台</a>
+    <span class="divider"></span>
+    <label class="btn primary">选择图片<input id="fileInput" type="file" accept="image/*" hidden></label>
+    <button id="fitBtn" class="btn">适应窗口</button>
+    <button id="undoBtn" class="btn">撤销 (Ctrl+Z)</button>
+    <button id="clearBtn" class="btn danger-ghost">清空</button>
+    <a class="btn" href="/annotate/dataset">导出数据管理</a>
+    <span class="divider"></span>
+    <span class="top-hint">左键点空白加角点 · 点砖标记值得 · 拖动空白平移 · 滚轮缩放 · Shift+拖动刷选 · Alt+点击强制加点</span>
+  </div>
+</header>
+
+<main class="workspace">
+  <aside class="sidebar left">
+    <section class="card">
+      <h3>当前图片</h3>
+      <div id="imageInfo" class="muted">未选择图片</div>
+      <label class="field">
+        <span>难度（L3 最简单 / L1 最难）</span>
+        <select id="difficultySelect">
+          <option value="">未标</option>
+          <option value="L1">L1 · 多砖/强透视（最难）</option>
+          <option value="L2">L2 · 少砖/轻透视（中等）</option>
+          <option value="L3">L3 · 单砖特写（最简单）</option>
+        </select>
+      </label>
+      <p class="hint">难度方向：L3 最简单、L1 最难；按完整砖数 N 判断。</p>
+      <div id="dropZone" class="dropzone">
+        <strong>拖入图片</strong>
+        <span>或点击左上角「选择图片」</span>
+      </div>
+      <p class="hint">每 4 个角点自动生成一块砖；总角点数必须为 4 的倍数。</p>
+      <label class="check"><input id="snapToggle" type="checkbox" checked> 点击时吸附附近角点</label>
+    </section>
+    <section class="card">
+      <h3>标注进度</h3>
+      <div id="pointCount" class="big-number">0 个点</div>
+      <div id="brickCount" class="muted">0 块砖</div>
+      <div id="remainderHint" class="warn"></div>
+      <div id="saveStatus" class="save-status">草稿未保存</div>
+    </section>
+    <section class="card tips">
+      <h3>操作提示</h3>
+      <ul>
+        <li>依次点每块砖：左上 → 右上 → 右下 → 左下</li>
+        <li>每满 4 点自动生成 B001、B002…</li>
+        <li>共享角点可重复点击同一位置（支持点重合）</li>
+        <li>点击砖 1 次=纹样A，2 次=纹样B，依此类推；Ctrl+Z 撤销</li>
+        <li>难度：L3 单砖特写（最简）、L2 少砖、L1 多砖/强透视（最难）</li>
+        <li>蓝色半透明 = 值得清洗；未点选的砖默认不值得</li>
+      </ul>
+    </section>
+  </aside>
+
+  <section class="stage-card">
+    <div id="stage" class="stage">
+      <canvas id="canvas"></canvas>
+      <div id="emptyHint" class="empty-hint">
+        <span class="empty-icon">▦</span>
+        <strong>拖入一张多砖图片开始标注</strong>
+        <span>支持 JPG / PNG / WEBP</span>
+      </div>
+      <div id="toast" class="toast" hidden></div>
+    </div>
+    <div class="stage-footer">
+      <span id="zoomLabel">100%</span>
+      <span>左键点角点 · 拖动平移 · 滚轮缩放 · 点砖标记值得</span>
+    </div>
+  </section>
+
+  <aside class="sidebar right">
+    <section class="card">
+      <h3>砖列表 <span id="worthSummary" class="muted"></span></h3>
+      <div id="brickList" class="brick-list">
+        <p class="muted">还没有砖块</p>
+      </div>
+    </section>
+    <section class="card">
+      <h3>选中砖</h3>
+      <div id="selectedInfo" class="muted">点击砖或列表选中</div>
+      <div class="field">
+        <span>纹样类别（点击次数 → 颜色）</span>
+        <div id="patternPalette" class="pattern-palette"></div>
+      </div>
+      <label class="field">
+        <span>最终形状</span>
+        <select id="shapeSelect">
+          <option value="auto">自动建议</option>
+          <option value="square">正方形</option>
+          <option value="rect_2_1">2:1 长条</option>
+          <option value="rect_1_2">1:2 长条</option>
+          <option value="rect_custom">按原比例</option>
+        </select>
+      </label>
+      <div class="row">
+        <button id="applyWorthBtn" class="btn">切换值得/不值得</button>
+        <button id="deleteBrickBtn" class="btn danger-ghost">删除这块砖</button>
+      </div>
+    </section>
+    <section class="card">
+      <h3>运行记录
+        <span class="run-actions">
+          <button id="matrixBtn" class="btn">矩阵</button>
+          <button id="refreshRunsBtn" class="btn">刷新</button>
+        </span>
+      </h3>
+      <div id="runList" class="run-list"><p class="muted">暂无运行记录</p></div>
+      <div id="runMatrix" class="run-matrix-wrap"></div>
+
+      <pre id="runCompare" class="run-compare" hidden></pre>
+    </section>
+    <section class="card">
+      <h3>生成与复核</h3>
+      <div class="row">
+        <button id="previewBtn" class="btn primary" disabled>生成预览</button>
+        <button id="exportBtn" class="btn success" disabled>正式导出</button>
+      </div>
+      <div id="exportHint" class="hint"></div>
+      <div id="reviewStatus" class="hint">先生成预览，再逐块通过/驳回。</div>
+    </section>
+  </aside>
+</main>
+
+<div id="previewModal" class="modal" hidden>
+  <div class="modal-card">
+    <div class="modal-head">
+      <div>
+        <h2>草稿预览与复核</h2>
+        <p class="muted">逐块检查「未透视裁切图」和「透视后成品」，通过后才能正式导出。</p>
+      </div>
+      <button id="closePreviewBtn" class="btn">关闭</button>
+    </div>
+    <div id="previewGrid" class="preview-grid"></div>
+    <div class="modal-foot">
+      <div class="row">
+        <button id="approveAllBtn" class="btn success">全部通过</button>
+        <button id="rejectAllBtn" class="btn danger-ghost">全部驳回</button>
+      </div>
+      <span id="reviewSummary" class="muted"></span>
+    </div>
+  </div>
+</div>
+
+<script src="/annotate/static/app.js"></script>
+</body>
+</html>

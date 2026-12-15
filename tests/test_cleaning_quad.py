@@ -135,3 +135,23 @@ def test_all_black_image_does_not_crash():
 def test_empty_payload_raises():
     with pytest.raises(CleaningError):
         clean_tile(b"", [[0, 0], [1, 0], [1, 1], [0, 1]])
+
+def test_refine_records_result_and_attempts():
+    payload = _png(_tile_scene())
+    truth = _inner_quad()
+    shifted = [[x + 6, y + 5] for x, y in truth]
+    plain = clean_tile(payload, shifted, size=1024, refine=False)
+    refined = clean_tile(payload, shifted, size=1024, refine=True, refine_radius=20)
+    assert plain.refine is None
+    assert refined.refine is not None
+    assert refined.refine["coarse"] != refined.refine["refined"]
+    assert len(refined.attempts) == 5
+    assert all("tier" in item and "residue" in item for item in refined.attempts)
+
+    def error(points):
+        return max(
+            ((points[i][0] - truth[i][0]) ** 2 + (points[i][1] - truth[i][1]) ** 2) ** 0.5
+            for i in range(4)
+        )
+
+    assert error(refined.refine["refined"]) <= error(refined.refine["coarse"]) + 1.0

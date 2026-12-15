@@ -74,6 +74,10 @@ class Pattern(TimestampMixin, Base):
     code: Mapped[str] = mapped_column(String(64), unique=True)
     name: Mapped[str] = mapped_column(String(128))
     description: Mapped[str | None] = mapped_column(Text)
+    parent_pattern_id: Mapped[str | None] = mapped_column(
+        ForeignKey("patterns.id", ondelete="RESTRICT")
+    )
+    color_variant: Mapped[str | None] = mapped_column(String(64))
     status: Mapped[str] = mapped_column(String(16), default="active")
     deleted_at: Mapped[datetime | None] = mapped_column(DateTime(timezone=True))
 
@@ -240,6 +244,9 @@ class RecognitionTask(TimestampMixin, Base):
     current_asset_version_id: Mapped[str | None] = mapped_column(String(36))
     current_attempt_id: Mapped[str | None] = mapped_column(String(36))
     status: Mapped[str] = mapped_column(String(32), default="UPLOADED")
+    clean_mode: Mapped[str | None] = mapped_column(String(16))
+    clean_status: Mapped[str | None] = mapped_column(String(16))
+    current_cleaning_job_id: Mapped[str | None] = mapped_column(String(36))
     priority: Mapped[int] = mapped_column(Integer, default=0)
     final_pattern_id: Mapped[str | None] = mapped_column(ForeignKey("patterns.id", ondelete="RESTRICT"))
     final_outcome: Mapped[str | None] = mapped_column(String(32))
@@ -257,6 +264,34 @@ class RecognitionTask(TimestampMixin, Base):
     request_id: Mapped[str | None] = mapped_column(String(36))
     completed_at: Mapped[datetime | None] = mapped_column(DateTime(timezone=True))
     archived_at: Mapped[datetime | None] = mapped_column(DateTime(timezone=True))
+
+
+class CleaningJob(CreatedAtMixin, Base):
+    __tablename__ = "cleaning_jobs"
+    __table_args__ = (
+        CheckConstraint(
+            "status IN ('pending','running','succeeded','failed','needs_review','skipped')",
+            name="status",
+        ),
+        Index("ix_cleaning_jobs_task_created", "task_id", "created_at"),
+    )
+
+    id: Mapped[str] = mapped_column(String(36), primary_key=True, default=new_uuid)
+    task_id: Mapped[str] = mapped_column(ForeignKey("recognition_tasks.id", ondelete="RESTRICT"))
+    profile: Mapped[str] = mapped_column(String(16), default="single")
+    mode: Mapped[str] = mapped_column(String(16), default="auto")
+    status: Mapped[str] = mapped_column(String(16), default="pending")
+    method: Mapped[str | None] = mapped_column(String(32))
+    input_asset_id: Mapped[str] = mapped_column(ForeignKey("assets.id", ondelete="RESTRICT"))
+    output_asset_id: Mapped[str | None] = mapped_column(ForeignKey("assets.id", ondelete="RESTRICT"))
+    quad_json: Mapped[dict[str, Any]] = mapped_column(JSON, default=dict)
+    qc_json: Mapped[dict[str, Any]] = mapped_column(JSON, default=dict)
+    locate_json: Mapped[dict[str, Any]] = mapped_column(JSON, default=dict)
+    trace_json: Mapped[dict[str, Any]] = mapped_column(JSON, default=dict)
+    error_code: Mapped[str | None] = mapped_column(String(64))
+    duration_ms: Mapped[int | None] = mapped_column(BigInteger)
+    created_by: Mapped[str] = mapped_column(ForeignKey("users.id", ondelete="RESTRICT"))
+    finished_at: Mapped[datetime | None] = mapped_column(DateTime(timezone=True))
 
 
 class AssetVersion(CreatedAtMixin, Base):
@@ -397,6 +432,28 @@ class IntakeDraft(TimestampMixin, Base):
     )
     decision_note: Mapped[str | None] = mapped_column(Text)
     decided_at: Mapped[datetime | None] = mapped_column(DateTime(timezone=True))
+
+
+class PRPoolItem(CreatedAtMixin, Base):
+    __tablename__ = "pr_pool_items"
+    __table_args__ = (
+        CheckConstraint("status IN ('pending','accepted','rejected')", name="status"),
+        Index("ix_pr_pool_items_status_created", "status", "created_at"),
+        Index("ix_pr_pool_items_task", "task_id"),
+    )
+
+    id: Mapped[str] = mapped_column(String(36), primary_key=True, default=new_uuid)
+    task_id: Mapped[str] = mapped_column(ForeignKey("recognition_tasks.id", ondelete="RESTRICT"))
+    user_id: Mapped[str] = mapped_column(ForeignKey("users.id", ondelete="RESTRICT"))
+    candidate_pattern_id: Mapped[str | None] = mapped_column(
+        ForeignKey("patterns.id", ondelete="RESTRICT")
+    )
+    match_level: Mapped[str | None] = mapped_column(String(32))
+    user_label: Mapped[str] = mapped_column(String(32))
+    note: Mapped[str | None] = mapped_column(Text)
+    status: Mapped[str] = mapped_column(String(16), default="pending")
+    reviewed_by: Mapped[str | None] = mapped_column(ForeignKey("users.id", ondelete="RESTRICT"))
+    reviewed_at: Mapped[datetime | None] = mapped_column(DateTime(timezone=True))
 
 
 class ReviewAction(CreatedAtMixin, Base):
