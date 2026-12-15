@@ -12,6 +12,7 @@ from app.models import (
     Asset,
     AssetVersion,
     Candidate,
+    CleaningJob,
     ConfigVersion,
     IntakeDraft,
     ModelVersion,
@@ -374,6 +375,8 @@ def attempt_dict(
         "warnings": _public_json(warnings),
         "candidates": candidates,
         "match_decision": match_decision.get("decision"),
+        "match_level": match_decision.get("match_level"),
+        "arbitration": match_decision.get("arbitration"),
         "matched_pattern": match_decision.get("pattern"),
         "match_decision_detail": _public_json(match_decision),
         "model": model,
@@ -449,10 +452,15 @@ def task_dict(session: Session, task: RecognitionTask, detail: bool = False) -> 
         "intake_description": task.intake_description,
         "description": task.intake_description,
         "match_decision": attempt_data.get("match_decision") if attempt_data else None,
+        "match_level": attempt_data.get("match_level") if attempt_data else None,
+        "arbitration": attempt_data.get("arbitration") if attempt_data else None,
         "matched_pattern": attempt_data.get("matched_pattern") if attempt_data else None,
         "intake_draft_id": draft.id if draft else None,
         "intake_draft_status": draft.status if draft else None,
         "status": task.status,
+        "clean_mode": task.clean_mode,
+        "clean_status": task.clean_status,
+        "current_cleaning_job_id": task.current_cleaning_job_id,
         "priority": task.priority,
         "final_pattern_id": task.final_pattern_id,
         "final_pattern": _pattern_summary(final_pattern),
@@ -475,8 +483,29 @@ def task_dict(session: Session, task: RecognitionTask, detail: bool = False) -> 
     return data
 
 
-def _attempt_response(
-    session: Session, task: RecognitionTask, attempt: RecognitionAttempt
+def cleaning_job_dict(job: CleaningJob) -> dict[str, Any]:
+    """清洗任务对外投影（不返回存储路径）。"""
+    return {
+        "job_id": job.id,
+        "task_id": job.task_id,
+        "profile": job.profile,
+        "mode": job.mode,
+        "status": job.status,
+        "method": job.method,
+        "input_asset_id": job.input_asset_id,
+        "output_asset_id": job.output_asset_id,
+        "quad": _public_json(job.quad_json or {}),
+        "qc": _public_json(job.qc_json or {}),
+        "locate": _public_json(job.locate_json or {}),
+        "trace": _public_json(job.trace_json or {}),
+        "error_code": job.error_code,
+        "duration_ms": job.duration_ms,
+        "created_at": isoformat(job.created_at),
+        "finished_at": isoformat(job.finished_at),
+    }
+
+
+def _attempt_response(    session: Session, task: RecognitionTask, attempt: RecognitionAttempt
 ) -> dict[str, Any]:
     """以任务投影为底，合并当前 attempt 的关键字段。"""
     data = task_dict(session, task, detail=True)

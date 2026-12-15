@@ -44,8 +44,8 @@ def validate_username(username: str) -> str:
 
 
 def validate_password(password: str) -> None:
-    if len(password) < 12 or len(password) > 128:
-        raise bad_request("VALIDATION_ERROR", "密码长度须为12至128个字符")
+    if len(password) < 6 or len(password) > 128:
+        raise bad_request("VALIDATION_ERROR", "密码长度须为6至128个字符")
     if not any(character.isalpha() for character in password):
         raise bad_request("VALIDATION_ERROR", "密码必须包含字母")
     if not any(character.isdigit() for character in password):

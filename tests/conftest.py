@@ -21,7 +21,6 @@ import pytest
 
 PROJECT_ROOT = Path(__file__).resolve().parents[1]
 BACKEND_DIR = PROJECT_ROOT / "backend"
-FRONTEND_DIST = PROJECT_ROOT / "frontend" / "dist"
 CONFIG_PATH = PROJECT_ROOT / "configs" / "algorithm.synthetic.example.json"
 MODEL_CACHE_DIR = PROJECT_ROOT / "tests" / ".cache" / "synthetic-model"
 
@@ -36,7 +35,6 @@ _DB_PATH.parent.mkdir(parents=True, exist_ok=True)
 os.environ["APP_ENV"] = "testing"
 os.environ["APP_DATABASE_URL"] = f"sqlite:///{_DB_PATH.as_posix()}"
 os.environ["APP_STORAGE_ROOT"] = str(_SESSION_ROOT / "var")
-os.environ["APP_FRONTEND_DIST"] = str(FRONTEND_DIST)
 os.environ["APP_PBKDF2_ITERATIONS"] = "10000"
 os.environ["APP_MODEL_BUILD_ENABLED"] = "true"
 os.environ["APP_RECOGNITION_QUEUE_SIZE"] = "32"
@@ -78,8 +76,6 @@ def _build_or_reuse_model() -> Path:
     if manifest_path.is_file():
         return MODEL_CACHE_DIR
 
-    from PIL import Image
-
     from app.algorithms import (
         AlgorithmConfig,
         SyntheticDatasetGenerator,
@@ -90,6 +86,7 @@ def _build_or_reuse_model() -> Path:
         calibrate_thresholds,
         predict_samples,
     )
+    from PIL import Image
 
     config = AlgorithmConfig.from_json_file(CONFIG_PATH)
     seed = 1234
@@ -160,13 +157,12 @@ def model_bundle(_migrated_database: None) -> dict[str, Any]:
 
 @pytest.fixture(scope="session")
 def accounts(_migrated_database: None) -> dict[str, dict[str, Any]]:
-    from sqlalchemy import select
-
     from app.core.config import get_settings
     from app.db.session import SessionLocal
     from app.models import User
     from app.services.audit import AuditService
     from app.services.auth import AuthService
+    from sqlalchemy import select
 
     settings = get_settings()
     service = AuthService(settings, AuditService())
@@ -205,8 +201,6 @@ def published_model(
     model_bundle: dict[str, Any], accounts: dict[str, dict[str, Any]]
 ) -> dict[str, Any]:
     """走真实 import -> validate -> publish 流程发布合成模型。"""
-    from sqlalchemy import select
-
     from app.algorithms.config import AlgorithmConfig
     from app.core.config import get_settings
     from app.db.session import SessionLocal
@@ -219,6 +213,7 @@ def published_model(
     from app.services.models import ModelService
     from app.storage.formats import canonical_json_bytes, sha256_json
     from app.storage.local import LocalStorage
+    from sqlalchemy import select
 
     def detached_user(user_id: str) -> User:
         with SessionLocal() as probe:
@@ -270,19 +265,18 @@ def published_model(
             session, detached_user(admin_id), config_id, f"pytest-config-publish-{digest[:16]}"
         )
 
-    with SessionLocal() as session:
-        with session.begin():
-            for label in model_bundle["labels"]:
-                if session.scalar(select(Pattern).where(Pattern.code == label)) is None:
-                    session.add(
-                        Pattern(
-                            code=label,
-                            name=f"合成图案 {label}",
-                            description="pytest 合成几何图案，不对应真实闽南花砖",
-                            status="active",
-                        )
+    with SessionLocal() as session, session.begin():
+        for label in model_bundle["labels"]:
+            if session.scalar(select(Pattern).where(Pattern.code == label)) is None:
+                session.add(
+                    Pattern(
+                        code=label,
+                        name=f"合成图案 {label}",
+                        description="pytest 合成几何图案，不对应真实闽南花砖",
+                        status="active",
                     )
-            session.flush()
+                )
+        session.flush()
 
     with SessionLocal() as session:
         with (package_dir / "manifest.json").open("rb") as manifest_stream, (
@@ -338,9 +332,8 @@ def client():
     每个测试新建 TestClient 会切换事件循环，导致识别 worker 永久等待。
     单会话单循环与真实部署一致。
     """
-    from fastapi.testclient import TestClient
-
     from app.main import app
+    from fastapi.testclient import TestClient
 
     with TestClient(app) as test_client:
         yield test_client

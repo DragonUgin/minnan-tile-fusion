@@ -1,0 +1,126 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>花砖识别 · 手机 H5</title>
+<style>
+:root{--bg:#f5f2ec;--card:#fffdf8;--ink:#26231e;--muted:#7a7267;--line:#e5ded1;--blue:#2f6fed;--soft:#eaf0ff;--green:#1f8f5f;--red:#c94b4b;--amber:#a86b12}
+*{box-sizing:border-box}html,body{margin:0;min-height:100%;background:var(--bg);color:var(--ink);font:16px/1.6 -apple-system,BlinkMacSystemFont,"Segoe UI","Microsoft YaHei",sans-serif}
+[hidden]{display:none!important}button,input,select{font:inherit}button{border:0;cursor:pointer}button:disabled{opacity:.45;cursor:not-allowed}
+.wrap{max-width:560px;margin:0 auto;padding:16px 16px 130px;min-height:100vh}
+.head{display:flex;justify-content:space-between;align-items:center;margin-bottom:14px}.head h1{font-size:21px;margin:0}.head small{display:block;font-size:11px;color:var(--muted);letter-spacing:.12em}
+.card{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:18px;box-shadow:0 12px 32px rgba(60,48,25,.06);margin-bottom:14px}
+.muted{color:var(--muted);font-size:13px}.btn{background:var(--blue);color:#fff;border-radius:999px;padding:14px 22px;font-weight:700;width:100%;font-size:16px}
+.btn.secondary{background:transparent;color:var(--ink);border:1px solid var(--line)}.btn.ghost{background:#f2eee6;color:var(--ink);border:1px solid var(--line);width:auto;padding:9px 16px;font-size:13px}
+.steps{display:flex;gap:5px;overflow-x:auto;margin-bottom:12px}.step{flex:0 0 auto;padding:4px 10px;border-radius:999px;background:#ebe4d7;color:var(--muted);font-size:11px}.step.active{background:var(--soft);color:var(--blue);font-weight:700}.step.done{background:#e4f3eb;color:var(--green)}
+.view{position:relative;background:#18191c;border-radius:20px;overflow:hidden;min-height:52vh;display:flex;align-items:center;justify-content:center}
+.pick{width:100%;min-height:52vh;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:12px;color:#ddd;text-align:center;padding:30px 18px;border:2px dashed #655e54;border-radius:20px;background:linear-gradient(160deg,#27292d,#1b1d20);cursor:pointer}
+.pick strong{font-size:19px;color:#fff}.pick span{font-size:13px;color:#aaa49a}.pick.drag{border-color:var(--blue)}
+.view img{max-width:100%;max-height:52vh;display:block;transition:transform .25s ease}
+.tools{position:absolute;left:12px;right:12px;bottom:12px;background:rgba(20,20,20,.8);border-radius:16px;padding:12px;color:#f4f0e7;display:grid;gap:10px;backdrop-filter:blur(8px)}
+.tools label{font-size:12px;display:flex;gap:8px;align-items:center}.tools input[type=range]{flex:1}.tools .row{display:flex;gap:8px}.tools .mini{flex:1;background:#3a3b40;color:#fff;border-radius:10px;padding:9px;font-size:13px}.tools select{flex:1;background:#2c2d31;color:#fff;border:1px solid #555;border-radius:10px;padding:8px}
+.compare{position:absolute;inset:0;display:grid;grid-template-rows:1fr 1fr;background:#111}.compare figure{margin:0;display:flex;flex-direction:column;min-height:0}.compare img{flex:1;width:100%;height:100%;object-fit:contain;background:#151515}.compare figcaption{text-align:center;background:#222;color:#ddd;font-size:11px;padding:4px}
+.anim{position:absolute;inset:0;background:rgba(15,16,18,.74);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:14px;color:#fff;backdrop-filter:blur(4px)}
+.loader{width:48px;height:48px;border-radius:50%;border:4px solid rgba(255,255,255,.2);border-top-color:var(--blue);animation:spin 1s linear infinite}@keyframes spin{to{transform:rotate(360deg)}}
+.result-top{border-left:4px solid var(--blue);background:var(--soft);border-radius:14px;padding:12px;margin:10px 0}.result-top .code{font-size:21px;font-weight:800}.result-top .meta{font-size:13px;color:var(--muted);margin-top:4px}
+.badge{display:inline-block;padding:3px 9px;border-radius:999px;background:#fff2dc;color:var(--amber);font-size:12px;font-weight:700;margin-left:6px}
+.alt{border:1px solid var(--line);border-radius:12px;padding:10px;margin-top:8px;background:#fff}.feedback{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-top:12px}.feedback .btn{font-size:14px;padding:11px 8px}.feedback .btn:last-child{grid-column:1/-1}
+.bottom{position:fixed;left:0;right:0;bottom:0;background:rgba(245,242,236,.94);border-top:1px solid var(--line);padding:12px 16px calc(12px + env(safe-area-inset-bottom));backdrop-filter:blur(12px);z-index:20}.bottom-inner{max-width:560px;margin:0 auto}.status{font-size:14px;font-weight:600;margin-bottom:8px;text-align:center}
+.toast{position:fixed;left:50%;bottom:110px;transform:translateX(-50%);background:rgba(30,28,24,.92);color:#fff;padding:10px 16px;border-radius:999px;font-size:13px;z-index:60;max-width:90%;text-align:center}
+.overlay{position:fixed;inset:0;background:rgba(30,26,20,.45);display:flex;align-items:flex-end;justify-content:center;z-index:50}.sheet{width:100%;max-width:560px;background:var(--card);border-radius:24px 24px 0 0;padding:22px 20px calc(20px + env(safe-area-inset-bottom));border:1px solid var(--line)}
+.sheet h2{margin:0 0 8px;font-size:19px}.sheet .fine{font-size:13px;color:var(--muted);max-height:170px;overflow:auto;background:#faf7f0;border:1px solid var(--line);border-radius:12px;padding:10px}
+.check{display:flex;gap:10px;align-items:flex-start;margin:14px 0;font-size:14px}.check input{width:18px;height:18px;margin-top:4px}
+.login{margin-top:60px}.login input{width:100%;padding:13px;border:1px solid var(--line);border-radius:12px;margin:6px 0 12px;background:#fff}
+</style>
+</head>
+<body data-layout="mobile">
+<div class="wrap">
+  <div class="head">
+    <h1>花砖识别<small>MINNAN TILE · MOBILE</small></h1>
+    <button id="logoutBtn" class="btn ghost" hidden>退出</button>
+  </div>
+  <div class="muted" id="userLabel" style="margin-bottom:10px">未登录</div>
+
+  <section id="loginCard" class="card login">
+    <h2 style="margin-top:0">登录后拍照识别</h2>
+    <p class="muted">相机优先，单手即可完成上传、清洗与识别。</p>
+    <form id="loginForm">
+      <input id="username" placeholder="用户名" autocomplete="username" required>
+      <input id="password" type="password" placeholder="密码" autocomplete="current-password" required>
+      <button class="btn" type="submit">登录</button>
+    </form>
+  </section>
+
+  <main id="app" hidden>
+    <div class="steps" id="stepList">
+      <span class="step active" data-step="input">拍摄</span>
+      <span class="step" data-step="precheck">初检</span>
+      <span class="step" data-step="cleaning">清洗</span>
+      <span class="step" data-step="recognizing">识别</span>
+      <span class="step" data-step="result">结果</span>
+    </div>
+    <section class="view" id="stage">
+      <div class="pick" id="dropZone" role="button" tabindex="0">
+        <strong>拍照或从相册选择</strong>
+        <span>点击调用相机 / 系统相册</span>
+        <span>选图后可缩放、旋转、裁切</span>
+        <input id="fileInput" type="file" accept="image/*" capture="environment" hidden>
+      </div>
+      <img id="sourceImage" alt="待识别图片" hidden>
+      <div class="tools" id="editorPanel" hidden>
+        <label>缩放 <input id="zoomRange" type="range" min="50" max="300" value="100"><span id="zoomValue">100%</span></label>
+        <div class="row">
+          <button id="rotateBtn" class="mini" type="button">旋转 90°</button>
+          <select id="cropSelect" aria-label="裁切方式">
+            <option value="full">不裁切</option>
+            <option value="center80">中心 80%</option>
+            <option value="square">中心方形</option>
+          </select>
+          <button id="resetEditBtn" class="mini" type="button">重置</button>
+        </div>
+      </div>
+      <div class="compare" id="compare" hidden>
+        <figure><img id="beforeImage" alt="清洗前"><figcaption>清洗前</figcaption></figure>
+        <figure><img id="afterImage" alt="清洗后"><figcaption>清洗后</figcaption></figure>
+      </div>
+      <div class="anim" id="animOverlay" hidden>
+        <div class="loader"></div>
+        <div id="animText">正在处理…</div>
+        <div class="muted" style="color:#c5c0b5">清洗与识别在同一舞台完成</div>
+      </div>
+    </section>
+
+    <section class="card" id="resultCard" hidden>
+      <h2 style="margin-top:0">识别结果</h2>
+      <div id="resultTop"></div>
+      <div id="alternatives" hidden></div>
+      <div id="feedback" class="feedback"></div>
+      <p class="muted" style="margin-bottom:0">结果卡始终只有一张；点「不是这张」才看其他可能。</p>
+    </section>
+  </main>
+</div>
+
+<div class="bottom" id="bottomBar" hidden>
+  <div class="bottom-inner">
+    <div class="status" id="statusText">等待拍摄或选图</div>
+    <button id="submitBtn" class="btn" disabled>开始识别</button>
+    <button id="resetBtn" class="btn secondary" hidden style="margin-top:8px">重新选择</button>
+  </div>
+</div>
+
+<div class="overlay" id="consent">
+  <div class="sheet">
+    <h2>首次使用说明</h2>
+    <p class="muted">为辅助识别，需要上传你选择的图片，并可能使用地理位置元数据。图片仅用于识别与复核。</p>
+    <div class="fine">我们仅使用你上传的图片进行清洗与识别；地理元数据仅用于辅助定位。图片不会在未经同意的情况下进入共享库。</div>
+    <details style="margin-top:10px"><summary class="muted" style="cursor:pointer">查看条款详情</summary><p class="muted">上传的图片只用于本次识别、人工复核和必要的算法改进。你可以随时退出登录。</p></details>
+    <label class="check"><input id="consentCheck" type="checkbox"><span>我已阅读并同意《用户协议》和《隐私政策》</span></label>
+    <button id="consentAgree" class="btn" disabled>同意并继续</button>
+    <button id="consentDeny" class="btn secondary" style="margin-top:8px">不同意</button>
+  </div>
+</div>
+<div class="toast" id="toast" hidden></div>
+<script src="/static/user-web.js"></script>
+</body>
+</html>

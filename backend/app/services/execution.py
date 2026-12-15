@@ -1,11 +1,13 @@
 import asyncio
 import contextlib
+import logging
 from collections.abc import Awaitable, Callable
 from dataclasses import dataclass
 from typing import Any, TypeVar
 
 from app.core.errors import AppError
 
+logger = logging.getLogger(__name__)
 T = TypeVar("T")
 
 
@@ -48,6 +50,26 @@ class BoundedSingleWorker:
         except asyncio.QueueFull as exc:
             raise AppError(503, "REVIEW_CAPACITY_EXCEEDED", "有界任务队列已满") from exc
         return await future
+
+    def submit_background(self, operation: Callable[[], Awaitable[Any]]) -> None:
+        """入队但不等待结果；异常由 done-callback 消费，避免未取回警告。"""
+        if self._closed:
+            raise AppError(503, "QUEUE_CLOSED", "任务执行器不可用")
+        loop = asyncio.get_running_loop()
+        future: asyncio.Future[Any] = loop.create_future()
+
+        def _consume(result: asyncio.Future[Any]) -> None:
+            if result.cancelled():
+                return
+            error = result.exception()
+            if error is not None:
+                logger.exception("后台任务执行失败", exc_info=error)
+
+        future.add_done_callback(_consume)
+        try:
+            self._queue.put_nowait(_WorkItem(operation, future))
+        except asyncio.QueueFull as exc:
+            raise AppError(503, "REVIEW_CAPACITY_EXCEEDED", "有界任务队列已满") from exc
 
     @property
     def backlog(self) -> int:

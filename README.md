@@ -1,218 +1,288 @@
-# 闽南花砖识别与人工复核系统
+# 闽南花砖纹样识别与归档
 
-本项目采用 FastAPI 后端与 Vue 前端。Windows 本机演示使用项目 `.venv`、SQLite、SQLAlchemy、Alembic 和本地文件存储，FastAPI 同源托管已构建的 `frontend/dist`。本文是 Windows 安装与操作说明，不是测试报告；本次文档更新未重新执行安装、迁移、启动或测试，实际结果以终端输出为准。
+基于多模态大模型与机器学习的传统纹样识别与归档作品（以闽南花砖为首个对象）。
 
-## 当前交付形态
+上传一张手机拍摄的花砖照片，系统把它校正成正视的单砖图，在纹样库里找出最相近的款并给出候选和档案，再由人工复核入库。库里没有的纹样会生成待入库草稿。
 
-| 项目 | 当前口径 |
-|---|---|
-| 运行环境 | Windows 11 + PowerShell；项目内 `.venv`；单机、单 worker |
-| 本机地址 | `http://127.0.0.1:8000/`（标准本机演示地址；是否正在运行以本机进程为准） |
-| 数据库与存储 | `var/db/app.db`、`var/assets`、`var/models`，均为本地文件 |
-| 真实参考库 | 141 款、206 张图，来自只读《花砖库_编号版_20261119》编号说明书/款清单/索引 |
-| 当前真实模型 | `real-library-353baf70a03a-20261119T171219-3c9468b0`，`data_origin=real` |
-| 合成模型 | bootstrap 默认准备的 4 个几何已知类模型，`data_origin=synthetic` |
-| 账号 | 交付库含四个持久管理/业务账号；登录页不展示账号清单、演示账号或测试账号；密码不写入源码、README 或公开包 |
-| 云端交付包 | `release/minnan-tile-real-library-20261120-022409/` 及同名压缩包，约 207 MB，含 206 张参考图、数据库、模型与新版登录页；校验值见同名 `.sha256.txt` |
-| 登录页前端补丁 | `release/minnan-tile-auth-ui-20261120-022409.zip`，约 0.3 MB，仅含 `frontend/dist`；用于云端只替换登录页静态资源 |
+> 华为 ICT 大赛 2026 · 赛题 1：基于华为云产品打造 AI 创新应用
+> 福州外语外贸学院 · 千年虫杀手队
 
-> 云端交付包只是本机/受控环境演示包，**不替代生产部署**。不得把包内 `.env` 的 `APP_HOST=0.0.0.0` 直接暴露到局域网或公网；生产化需要另行完成 HTTPS、反向代理、CSRF、限流、备份与安全加固。
+![整体架构图](docs/images/architecture.png)
 
-## 文档索引
+## 目录
 
-| 文档 | 内容 |
-|---|---|
-| [docs/requirements.md](docs/requirements.md) | 需求、角色权限、2026-11-20 关键约束与边界 |
-| [docs/research.md](docs/research.md) | 技术选型、许可证、维护状态与调研证据 |
-| [docs/architecture.md](docs/architecture.md) | 模块化单体、任务状态与并发设计 |
-| [docs/algorithm.md](docs/algorithm.md) | 算法、模型包与评估契约 |
-| [docs/database.md](docs/database.md) | 数据表、约束、索引与追溯设计 |
-| [docs/api.md](docs/api.md) | `/api/v1` HTTP 契约 |
-| [docs/review-contract.md](docs/review-contract.md) | `review.v1` 复核契约 |
-| [docs/deployment.md](docs/deployment.md) | Windows 本机交付形态、备份与云端预案 |
-| [docs/test-report.md](docs/test-report.md) | 已记录的测试执行结果与未覆盖项 |
-| [docs/minimal-demo-report.md](docs/minimal-demo-report.md) | 最小逻辑闭环与发布包验证记录 |
+- [背景](#背景)
+- [方案](#方案)
+- [创新性](#创新性)
+- [关键技术模块](#关键技术模块)
+- [数据集](#数据集)
+- [效果](#效果)
+- [当前边界](#当前边界)
+- [华为云技术的使用](#华为云技术的使用)
+- [本地运行](#本地运行)
+- [使用流程](#使用流程)
+- [目录结构](#目录结构)
+- [团队分工](#团队分工)
+- [致谢](#致谢)
 
-## 1. 安装（PowerShell）
+## 背景
 
-在项目根目录打开 PowerShell。要求 Python 3.11 至 3.13；以下命令只使用项目内 `.venv`，不回退到全局 Python。
+闽南花砖（水泥花砖）曾遍布闽南古厝与番仔楼。原花砖厂已停产，市面上旧砖多有破损、瑕疵、污渍，纹样大量散落在各地古建筑中，遗失严重。这不是花砖独有的问题，传统纹样普遍面临同样的困境。
 
-```powershell
-Set-Location "C:\Users\欣宇\Desktop\ICT比赛\minnan-tile-recognition"
-py -m venv .venv
-. .\.venv\Scripts\Activate.ps1
-python -m pip install --requirement backend\requirements.txt
+目前的整理办法主要有两条路。
+
+- **专业团队**：如见南花「复刻鼓浪屿」项目，依靠专业人员与扫描仪、校色仪等专用设备，按建筑逐处采集并人工重绘，费时费力、覆盖范围有限。
+- **民间爱好者**自发拍摄收集，图片质量参差不齐。各组织和个人分头行动，重复采集；纹样又长期缺乏统一认可的命名归纳方式。
+
+由此，文创工作者的创作来源几乎只有现场采集并人工重绘一条路。
+
+## 方案
+
+我们用 AI 做一款花砖纹样查询工具，链路分四步：
+
+1. **上传**：用户上传一张手机拍摄的花砖照片。
+2. **清洗**：多模态大模型定位花砖，计算机视觉校正透视和背景，输出正视的单砖图。
+3. **识别**：两条机器学习通路比对纹样库，给出纹样候选和档案。
+4. **复核**：人工确认后入库，库里没有的纹样生成待入库草稿。
+
+与现有做法相比，本作品从手机照片起步，由大模型定位、机器学习识别，人工只做复核。
+
+| 维度 | 现有做法 | 本作品 |
+| --- | --- | --- |
+| 采集设备 | 扫描仪、校色仪等专用设备 | 普通手机 |
+| 人工承担的环节 | 逐处采集、人工重绘 | 复核识别结果、确认入库 |
+| 处理方式 | 人工 | 大模型定位、计算机视觉校正、两条机器学习通路比对 |
+
+"现有做法"一列依据对见南花「复刻鼓浪屿」项目的公开采访资料。
+
+## 创新性
+
+### AI 应用场景：传统采集场景的新突破
+
+闽南花砖纹样的采集整理，现有做法是专业团队带专用设备到现场逐处采集，再由人工重绘成纹样。本作品把多模态大模型用到这个环节的前半段：大模型从一张普通手机照片里找出完整花砖，给出四角候选；随后的精确定位、透视校正和纹样比对由计算机视觉方法和机器学习模型完成；最后由人工复核入库。对使用者来说，起点从"专业设备加专业人员"变成"一部手机加一次复核"。
+
+在 53 张自采照片上，单砖照片的选砖 F1 为 0.94–0.99。大模型通过 API 调用，可以更换不同厂商的模型，这一环节不绑定某一家模型。
+
+### 与现有方案的差异化
+
+在自采评测库（51 款、80 张样本）上：
+
+- 通过门控的 18 次命中全部正确；
+- 库外样本被误判为库内款的比例为 0%；
+- 实拍的库外样本被严格判为新款的比例为 93.10%；
+- 款内覆盖率目前为 34.62%。
+
+### 设计思路：AI 给候选，人做确认
+
+上述两处创新遵循同一条规则：AI 只负责给出候选，结论由人确认。
+
+1. **清洗层**：大模型只给出"哪一块是完整花砖"的语义候选，不直接输出像素级的四角；精确定位由计算机视觉完成。没有配置大模型时，系统会明确提示，并转为人工拖动四角。
+2. **识别层**：用距离和间隔两个阈值把关。最近候选的距离不够小，或者与第二候选拉不开间隔，通路 A 就输出"不确定"，不强行给出款名。
+3. **融合判定**：两条通路任一条命中就算库内已有款，但所有命中结果仍进入人工复核；两条通路都未命中时，系统生成待入库草稿，不直接判为新纹样。
+
+### 检索情况
+
+项目期间做过两项检索，在检索范围内没有发现同类做法。
+
+- **文献**：2026 年 9 月在知网以"闽南花砖"为主题检索，命中 64 条；以"花砖"为主题检索，命中 534 条。已下载的 7 篇都是纹样在设计领域应用的研究，涉及箱包、陶瓷、包装、文创等。
+- **技术方案**：2026 年 11 月检索了 GitHub、Crossref 和 arXiv。相邻的工作有三类：文档扫描中的四角矫正、已裁好单砖的表面缺陷检测、近规则纹理分析。没有检索到从手机照片中定位单块花砖并识别纹样的现成方案。
+
+## 关键技术模块
+
+### 模块 1 清洗层：多模态大模型定位，计算机视觉校正
+
+手机照片有透视、遮挡和背景，不能直接比对。清洗层的分工是：
+
+- **多模态大模型负责"看懂"**：给出画面中完整花砖的四角候选，一张图会用几种提示词各问一次。
+- **计算机视觉负责"量准"**：在每个候选附近沿图像梯度把四条边吸附到砖缝，再做透视校正、超采样和边缘内收。
+- **质检**：用边缘支撑度、边界残留和缺失边数三项指标给每个候选打分，据此在一张照片的多个候选里选砖。
+
+![清洗层工作流](docs/images/cleaning-workflow.png)
+
+关键代码（候选砖打分与选择，节选）：
+
+```python
+snapped = snap_quad_grad(gx, gy, quad, radius=30, angle_deg=0.8, stations=120)
+result = clean_tile(image_bytes, snapped["quad"], size=1024, mode="auto", refine=False)
+score = (result.edge_support_mean
+         - 1.2 * result.border_residue_mean
+         - 0.12 * len(result.missing_sides))
 ```
 
-如果 PowerShell 阻止激活脚本，可只在当前窗口临时放行：
+第一行把大模型给出的候选四角沿图像梯度吸附到砖缝；第二行按吸附后的四角做透视校正，输出 1024 像素的单砖图；第三行给这块砖打分，边缘支撑度越高越好，边界残留和缺失边数越多扣分越多。
 
-```powershell
-Set-ExecutionPolicy -Scope Process -ExecutionPolicy Bypass
-. .\.venv\Scripts\Activate.ps1
+![清洗前后对比](docs/images/cleaning-before-after.png)
+
+### 模块 2 识别层：两条机器学习通路并行，再做融合判定
+
+- **通路 A（词袋模型）**：提取图像局部特征，用 K-means++ 聚类得到视觉词典，把图像表示为词频直方图并叠加颜色直方图，降维后与每款的原型比对。距离采用加权马氏距离，它考虑各方向上的离散程度，对光照和污渍造成的偏差更稳健。只有当最近候选的距离足够小、且与第二候选拉开足够间隔时，通路 A 才判定命中，否则输出"不确定"。
+- **通路 B（结构指纹）**：把单砖图缩成 96×96 的灰度图，去掉低频成分并归一化，只保留纹样骨架，在多尺度上与库内基准图比对，再用 K-means 提取调色板核对配色，给出"命中、候选、新款"三态。
+
+融合规则：任一路命中即判为库内已有款；两路指向同一款时无需二次确认；只有一路命中时界面提示"请确认"。所有命中结果仍进入人工复核，两路都未命中时生成待入库草稿。
+
+![两条通路与融合判定](docs/images/recognition-fusion.png)
+
+关键代码（门控与融合，节选）：
+
+```python
+# 通路 A：距离与间隔双阈值门控
+gate_passed = top1_distance <= tau_distance and margin >= tau_margin
+
+# 融合判定：任一路命中即命中，两路同款才免二次确认
+if channel_a_passed and b_match and same_kuan:   level = "agreement"
+elif channel_a_passed and b_match:               level = "conflict"
+elif channel_a_passed:                           level = "only_a"
+elif b_match:                                    level = "only_b"
+hit = channel_a_passed or b_match
 ```
 
-前端依赖与构建：
+### 模块 3 档号体系与可追溯的数据管理
 
-```powershell
-npm --prefix frontend ci
-npm --prefix frontend run build
-```
+每张花砖样本用五段档号标识，例如 `026-1-007-02-1`：
 
-构建完成后应存在 `frontend\dist\index.html`。`scripts/run-local.sh` 是 bash 入口，PowerShell 不直接执行 `.sh`，请使用本文后面的 PowerShell 启动命令。
+| 位段 | 含义 | 取值 |
+| --- | --- | --- |
+| 款 | 纹样形状，识别模型的分类标签 | 3 位数字 |
+| 色 | 配色 | 1 位数字 |
+| 地 | 采集地点 | 3 位数字 |
+| 位 | 具体位置 | 2 位数字 |
+| 角 | 在完整砖上的部位 | 0 未判、1 心、2 边、3 角 |
 
-## 2. 数据库迁移
+![档号体系](docs/images/archive-id.png)
 
-```powershell
-$env:PYTHONPATH = "backend"
-python -m alembic --config backend\alembic.ini upgrade head
-```
+款号由纹样形状决定。同一款花砖出现在不同地点、带有不同配色时，仍归入同一款，地点和配色作为属性保存。识别结果、样本、复核任务和导出文件都以档号关联。
 
-可选：复制非秘密示例配置后再启动。不要在其中写入真实密码。
+数据管理有三条规则：
 
-```powershell
-Copy-Item .env.example .env
-```
+1. **原图不可修改**。清洗和人工编辑都生成带父版本的新版本，每次识别固定使用某一版本，结果可以复现。
+2. **复核确认的样本才进入训练集**。训练时按实物和拍摄批次隔离，避免同一块砖的不同照片同时出现在训练和测试中。
+3. **按角色控制权限**。普通用户、复核员、管理员三种角色，关键操作写入审计记录。
 
-默认配置只绑定 `127.0.0.1`。发布包内的 `.env` 可能把 `APP_HOST` 写成 `0.0.0.0`，启动时应显式传入 `--host 127.0.0.1`，或先改回本机地址。
+## 数据集
 
-## 3. 四个账号如何初始化或获取
+- **来源**：团队在厦门（2026 年 10 月）和泉州（11 月）的实地采集，拍摄对象是古厝、番仔楼等建筑中的花砖。
+- **识别层自采库**：80 张样本，分属 57 个款色档号、51 款。
+- **清洗层评测集**：53 张照片，人工标注了其中 184 块砖的四角位置。
+- **评测划分**：识别层采用五折交叉验证，51 款分五折（11、10、10、10、10 款）。库内样本作为款内考题共 52 行，由 13 张独立实拍图各参与四折构成；库外样本作为款外考题共 80 行。
 
-四个账号是交付库中的部署约定，不是源码硬编码常量。源码默认的 bootstrap 用户名为 `admin`、`reviewer`、`user`。
+纹样库数据不在本仓库内。
 
-### 3.1 使用已交付包
+## 效果
 
-已交付包内 `var/db` 已包含 `root`、`manager1`、`check1`、`user1` 四个持久有效管理/业务账号，均为 `active`、`must_change_password=0`。登录页不再展示账号清单、演示账号或测试账号；统一测试密码由**一次性交付说明**提供，不写入本 README、源码或公开包。
+评测使用自采评测库（51 款、80 张样本），五折交叉验证。
 
-### 3.2 从源码重建
+| 指标 | 结果 | 口径说明 |
+| --- | --- | --- |
+| 命中精确率 | 100%（18/18） | 通过门控的样本全部正确 |
+| 款内覆盖率 | 34.62%（18/52） | 考题 52 行由 13 张独立实拍图各参与 4 折构成 |
+| 款外误收率 | 0%（0/80） | 库外样本被误判为库内款的比例 |
+| 严格拒识率 | 83.75%（67/80） | 库外样本被判为"新款"；实拍子集为 93.10%（27/29） |
+| 通路 A 单次耗时 | 中位 97.28 毫秒 | 同机热启动，132 条逐条耗时 |
+| 通路 B 单次耗时 | 中位 1010.95 毫秒 | 同机热启动，132 条逐条耗时 |
 
-先初始化三个按角色划分的账号，用户名通过参数或环境变量指定；密码在运行 bootstrap 时安全输入或生成，不写入源码：
+清洗层在 53 张自采照片上评测：大模型给出的四角与人工标注的重合度（IoU）为 0.87–0.91，经吸附校正后为 0.87–0.92。选砖 F1 为 0.70–0.74；单砖照片为 0.94–0.99，多砖照片为 0.30–0.44。
 
-```powershell
-$env:DEMO_ADMIN_USERNAME = "root"
-$env:DEMO_REVIEWER_USERNAME = "check1"
-$env:DEMO_USER_USERNAME = "user1"
-python scripts\bootstrap_demo.py --skip-model
-```
+识别一步两条通路的中位耗时合计约 1.1 秒（两路耗时相加的估算值）。与人工方式相比能节省多少时间，目前没有实测数据。
 
-密码来源三选一，且不会回写到源码：
+## 当前边界
 
-1. 在运行环境中设置 `DEMO_ADMIN_PASSWORD`、`DEMO_REVIEWER_PASSWORD`、`DEMO_USER_PASSWORD`；
-2. 不设置变量时，脚本在可交互终端通过隐藏输入逐账号询问；
-3. 使用 `--generate-passwords` 生成一次性随机密码，stdout 只显示一次。
+- 评测库规模较小，以上指标的置信区间较宽。
+- 同款不同配色的区分只有 1 张独立样本，尚不能下结论。
+- 清洗层评测中，每张多砖照片只把一块砖作为目标，多砖照片的选砖指标因此偏低。
+- 系统目前在本机运行演示。
 
-第二个管理员 `manager1` 由已初始化的 `root` 登录后，通过管理员接口 `POST /api/v1/users` 创建，角色设为 `admin`；密码由一次性交付或初始化输入提供。不要通过修改源码写死账号密码。
+## 华为云技术的使用
 
-`--skip-model` 只准备迁移与账号；如果从零开始需要识别，使用默认的 `python scripts\bootstrap_demo.py`（会准备 4 类合成模型），或使用已含真实模型的交付包。已有当前模型时 bootstrap 默认复用；不要用合成模型覆盖真实模型。
+**已使用**
 
-已有账号不会被 bootstrap 修改密码；`--generate-passwords` 也不能用来找回既有密码。
+- **华为云码道 CodeArts 代码智能体**：项目全程使用，覆盖需求理解、代码生成、项目构建、问题修复、部署上线五个环节。识别层由智能体按确认后的约束生成完整工程；融合版在"不参考原有代码、只依据需求"的约束下重写了用户端、管理后台和注册功能。
+- **赛题提供的一键部署 Skill**：已安装。
 
-### 3.3 自助注册
+**计划**
 
-浏览器访问 `http://127.0.0.1:8000/register`，或登录页的“立即注册”链接。注册只创建 `role=user`、`status=active` 的普通用户并自动登录，不会创建管理员或复核员。用户名做 trim 与大小写归一化；重名返回 409 `USERNAME_TAKEN`。
+- 把融合版部署到华为云弹性云服务器 ECS，数据库迁移到云数据库 RDS，缓存使用 Redis，通过一键部署 Skill 上线。
+- 面向游客接入非遗文旅景点导览入口；面向文创工作者和花砖复刻方提供纹样库查询。
+- 迁移到其他传统纹样：清洗、识别和归档的流程可以沿用，样本和纹样库需要重新建立。这一步尚未验证。
 
-密码策略为 12 至 128 个字符，且必须同时包含字母和数字；6 位纯数字之类的短密码会被拒绝。注册接口当前未配置生产级限流；仅适合 localhost 演示，开放到公网前必须补齐限流、HTTPS、CSRF 与审计策略。
+## 本地运行
 
-## 4. 启动本地服务
-
-### 4.1 源码树启动
-
-```powershell
-$env:PYTHONPATH = "backend"
-python -m uvicorn app.main:app --host 127.0.0.1 --port 8000 --workers 1
-```
-
-保持前台运行，按 `Ctrl+C` 停止。不要用 `--reload` 作为演示运行方式，也不要增加 worker 来绕过 SQLite 单 writer 限制。
-
-### 4.2 从云端交付包启动（Windows 本机）
-
-```powershell
-Set-Location "C:\Users\欣宇\Desktop\ICT比赛\minnan-tile-recognition\release\minnan-tile-real-library-20261120-022409"
-py -m venv .venv
-. .\.venv\Scripts\Activate.ps1
-python -m pip install --requirement backend\requirements.txt
-$env:PYTHONPATH = "backend"
-python -m alembic --config backend\alembic.ini upgrade head
-python -m uvicorn app.main:app --host 127.0.0.1 --port 8000 --workers 1
-```
-
-发布包的 `backend\requirements.lock` 可能记录开发机的 editable 安装路径（含本机用户名或中文路径），迁移到其他机器前应先检查；无法解析时改用 `backend\requirements.txt`。
-
-## 5. 访问地址
-
-- 同源前端：`http://127.0.0.1:8000/`
-- 登录：`http://127.0.0.1:8000/login`
-- 注册：`http://127.0.0.1:8000/register`
-- API 文档：`http://127.0.0.1:8000/api/v1/docs`
-- 存活检查：`http://127.0.0.1:8000/api/v1/monitoring/live`
-- 就绪检查：`http://127.0.0.1:8000/api/v1/monitoring/ready`
-
-这些是本机演示地址；不是公网部署地址，也不代表服务当前一定已启动。
-
-## 6. 真实模型与合成模型的区别
-
-| 模型 | 数据来源 | 标签规模 | 标识 | 用途与边界 |
-|---|---|---|---|---|
-| 真实参考库模型 | `花砖库_编号版_20261119` 的 141 款、206 图 | 141 类 | `data_origin=real`、`synthetic_warning=null` | 参考库检索演示；查询图 A 已收录，仅表示与参考图的检索一致性 |
-| 合成模型 | bootstrap 生成的几何图 | 4 个几何已知类 | `data_origin=synthetic`，带合成警告 | 验证上传、识别、复核、版本与发布链路 |
-
-两类模型都只给出 Top-K 建议，任何候选都必须人工复核。真实模型仍需独立新拍摄验证集，不能用参考库内 A 图的结果宣称泛化准确率；合成指标也不能替代真实指标。
-
-## 7. 测试命令
-
-PowerShell 入口：
-
-```powershell
-pwsh -File scripts\verify.ps1 -WithCoverage
-pwsh -File scripts\test-e2e.ps1
-```
-
-验收要求的 bash 入口（Windows git-bash 实测退出码 0）：
+要求：Python 3.11–3.13。
 
 ```bash
-bash scripts/verify.sh
-bash scripts/test-e2e.sh
-bash scripts/evaluate.sh
+git clone <本仓库地址>
+cd <仓库目录>
+python -m venv .venv
+source .venv/Scripts/activate        # macOS / Linux 用 source .venv/bin/activate
+pip install -r backend/requirements.txt
+python scripts/bootstrap_demo.py     # 迁移数据库、创建三个演示账号、训练合成演示模型
+export PYTHONPATH=backend            # PowerShell: $env:PYTHONPATH="backend"
+python -m uvicorn app.main:app --app-dir backend --host 127.0.0.1 --port 8000
 ```
 
-- `verify.ps1` / `verify.sh` 在 `backend` 下执行 ruff 静态检查、pytest 与覆盖率；ruff 失败即非零退出。
-- `test-e2e.ps1` / `test-e2e.sh` 使用临时 SQLite、临时存储、合成模型与 `playwright-core`，在 `127.0.0.1:8011` 启动临时服务；覆盖基础 6/6、高级复核 8 组 9 条与导出内容校验。
-- 最近一次已记录结果见 [docs/test-report.md](docs/test-report.md)（2026-11-21：ruff `All checks passed`、pytest 124 passed、覆盖率 63%、E2E 全部通过、合成评估退出 0）。
-- 依赖锁：`backend/requirements.lock` 由 `scripts/lock_requirements.py` 生成（piptools + hash）。若锁文件与 `backend/requirements.txt` 不一致，先重新生成再安装。
+服务启动后打开 <http://127.0.0.1:8000>。Windows 上装有 Git Bash 时，装完依赖后也可以直接运行 `bash scripts/run-local.sh`，它会完成迁移和初始化后再启动服务。
 
-合成评估命令（可选，输出必须保留 `SYNTHETIC_ONLY` 标识）：
+初始化脚本会为管理员、复核员、用户三个演示账号提示设置密码。得到的库只带一个用合成图案训练的演示模型，不是真实花砖；真实样本的导入与训练见 `scripts/`。
 
-```powershell
-pwsh -Command "& .\.venv\Scripts\python.exe .\scripts\evaluate.py --model-dir .\tests\.cache\synthetic-model --output-root (Join-Path $env:TEMP 'minnan-eval')"
+### 配置大模型（可选）
+
+清洗层的定位需要一个支持图像输入的大模型接口。在仓库根目录新建 `.env`：
+
+```ini
+APP_CLEAN_VLM_BASE=<接口地址>
+APP_CLEAN_VLM_API_KEY=<你的 API Key>
+APP_CLEAN_VLM_MODEL=<模型名>
 ```
 
-## 8. 运行产物与配置
+也可以启动后在管理后台的清洗 API 页填写。没有配置时，系统会明确提示，并转为人工拖动四角，不会拿原图继续识别。`.env` 已被 `.gitignore` 忽略。
 
-运行数据默认写入 `var\`：
+### 运行测试
 
-- `var\db\`：SQLite 数据库与 WAL；
-- `var\assets\`：原图、派生资产与参考图；
-- `var\models\`：模型包；
-- `var\exports\`：导出文件；
-- `var\tmp\`：临时文件。
+```bash
+python -m pytest -c backend/pyproject.toml tests
+```
 
-`.env.example` 只包含非秘密开发默认值和空秘密占位。真实密码、会话秘密、回调 token 只能通过受控环境或一次性初始化注入，不进入版本库、README 或公开包。HTTP 外部复核默认关闭（`APP_HTTP_REVIEW_ENABLED=false`）。
+共 243 项单元测试。
 
-## 9. 备份提示
+## 使用流程
 
-本机重新安装或迁移前，至少同时备份：
+**用户端**（`/user`，由入口端登录后进入）
 
-- `var\db\app.db`（使用 SQLite 在线备份或 `.backup`，不能只复制主库而忽略 `-wal`）；
-- `var\assets\`（206 张参考图与任务资产）；
-- `var\models\`；
-- 必要的 `var\exports\` 与配置元数据。
+1. 阅读协议页。
+2. 拍摄或选图，上传花砖照片。
+3. 在清洗进度页查看校正结果，四角不准时可以手动拖动。
+4. 查看结果卡片：纹样候选和纹样档案。库里没有的纹样会进入待入库草稿。
 
-数据库、资产、模型三者缺一不可；只备份数据库不能找回图像或模型包。完整备份与恢复方案见 [docs/deployment.md](docs/deployment.md)。
+**管理后台**（`/admin`，管理员账号登录后进入）
 
-## 10. 不在本包内的能力
+- 复核员：逐条确认或修改识别结果；两路命中不一致或只有一路命中时会提示"请确认"。
+- 管理员：维护纹样库、用户和模型版本，配置清洗 API。
 
-- 公网或生产级安全加固（HTTPS、CSRF、限流、生产备份、密钥管理）；
-- 独立新拍摄验证集上的泛化准确率评估；
-- 重新训练大模型或三维重建；
-- Linux/云端实际部署验证。
+## 目录结构
 
-云端交付包、Windows localhost 运行结果和合成评估结果都不能替代上述工作。
+```
+backend/              FastAPI 服务：上传初检、清洗层、识别层、人工复核、样本回流
+  app/cleaning/       清洗层内核（候选吸附、透视校正、质检）
+  app/algorithms/     识别层两条通路与融合判定
+  app/vendor/tileid/  结构指纹比对
+portal/               入口端、用户端、管理后台页面
+cleaning-service/     清洗层独立服务与评测工具
+scripts/              初始化、评测、导入脚本
+migrations/           数据库迁移
+deploy/               Dockerfile 与 nginx 配置
+docs/                 设计文档、评测报告与配图
+tests/                单元测试
+```
+
+## 团队分工
+
+福州外语外贸学院 · 千年虫杀手队 · 指导老师：程晓华
+
+| 成员 | 分工 |
+| --- | --- |
+| 张哲贤（队长） | 需求与方案、清洗层、融合版（入口端、用户端、管理后台）、多砖标注工作台、调研与材料 |
+| 褚欣宇 | 识别层开发（通路 A）、识别层独立版部署上线 |
+| 胡翊煊 | 识别层开发（通路 B） |
+
+## 致谢
+
+感谢见南花「复刻鼓浪屿」团队在接受访谈时介绍的采集与复刻做法，它帮助我们确认了需求和难点。

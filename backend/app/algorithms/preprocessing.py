@@ -8,6 +8,7 @@ from __future__ import annotations
 
 import io
 from dataclasses import dataclass, field
+from typing import Any
 
 import cv2
 import numpy as np
@@ -105,6 +106,35 @@ def decode_source(data: bytes, config: ImageConfig) -> SourceImage:
         grayscale_source=grayscale_source,
         had_alpha=had_alpha,
     )
+
+
+def normalize_upload_image(data: bytes) -> tuple[bytes, dict[str, Any]]:
+    """把 MPO / 多帧 JPEG 归一化为单帧 JPEG 兼容格式。
+
+    微信保存的 .jpg 有时实际是 MPO：文件里包含 2 张以上图片。系统不静默猜图，
+    在入库前显式取第一帧并转成单帧 JPEG；普通 JPEG/PNG 原样返回。
+    """
+    try:
+        with Image.open(io.BytesIO(data)) as probe:
+            detected = (probe.format or "").upper()
+            frames = int(getattr(probe, "n_frames", 1) or 1)
+            if detected != "MPO" and not (detected == "JPEG" and frames > 1):
+                return data, {"source_format": detected, "source_frames": frames, "converted": False}
+            probe.seek(0)
+            frame = ImageOps.exif_transpose(probe)
+            if frame is None:
+                frame = probe
+            frame = frame.convert("RGB")
+            buffer = io.BytesIO()
+            frame.save(buffer, format="JPEG", quality=95, subsampling=0)
+            return buffer.getvalue(), {
+                "source_format": detected,
+                "source_frames": frames,
+                "converted": True,
+                "converted_format": "JPEG",
+            }
+    except Exception:  # 交给存储层给出标准解码错误
+        return data, {"source_format": "unknown", "source_frames": 1, "converted": False}
 
 
 def source_from_array(rgb: np.ndarray, *, grayscale_source: bool = False) -> SourceImage:

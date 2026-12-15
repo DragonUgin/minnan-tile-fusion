@@ -1,0 +1,97 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>花砖识别 · 用户端</title>
+<style>
+:root{--bg:#f5f2ec;--card:#fff;--ink:#1d1d1f;--muted:#777;--line:#e6e0d6;--blue:#2f6fed;--blue-soft:rgba(47,111,237,.12);--red:#d64545;--radius:16px}
+*{box-sizing:border-box}[hidden]{display:none!important}html,body{margin:0;height:100%}body{background:var(--bg);color:var(--ink);font:15px/1.5 -apple-system,BlinkMacSystemFont,"Microsoft YaHei",sans-serif}
+.shell{max-width:520px;margin:0 auto;padding:18px;min-height:100%}
+.card{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:18px;margin-bottom:14px;box-shadow:0 10px 30px rgba(29,29,31,.05)}
+h1{font-size:20px;margin:0 0 4px}h2{font-size:16px;margin:0 0 8px}p{margin:0 0 10px}.muted{color:var(--muted);font-size:13px}
+button{border:0;border-radius:999px;padding:12px 16px;font-size:15px;font-weight:600;background:var(--blue);color:#fff;cursor:pointer}
+button.secondary{background:transparent;color:var(--ink);border:1px solid var(--line)}
+button:disabled{opacity:.45;cursor:not-allowed}
+input{width:100%;padding:12px;border:1px solid var(--line);border-radius:12px;font-size:15px;background:#fbfaf7}
+.file{display:block;padding:26px 16px;border:1.5px dashed #b9b1a4;border-radius:14px;text-align:center;color:var(--muted);background:#fbfaf7;cursor:pointer}
+.file strong{display:block;color:var(--ink);margin-bottom:4px}
+.preview{width:100%;max-height:42vh;object-fit:contain;background:#111;border-radius:12px;display:none}
+.row{display:flex;gap:10px;flex-wrap:wrap}.row button{flex:1;min-width:140px}
+.result{border-left:4px solid var(--blue);padding-left:12px}
+.compare{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-top:12px}.compare figure{margin:0;background:#111;border-radius:10px;overflow:hidden}.compare img{display:block;width:100%;height:150px;object-fit:contain}.compare figcaption{text-align:center;color:#fff;background:#111;font-size:11px;padding:3px}
+.badge{display:inline-block;padding:3px 9px;border-radius:999px;background:var(--blue-soft);color:var(--blue);font-size:12px;font-weight:700}
+.consent{position:fixed;inset:0;background:rgba(29,29,31,.45);display:flex;align-items:flex-end;justify-content:center;padding:14px;z-index:20}
+.consent[hidden]{display:none}.sheet{width:100%;max-width:520px;background:var(--card);border-radius:22px 22px 16px 16px;padding:20px}
+.sheet h2{font-size:18px}.sheet .row{margin-top:14px}
+.toast{position:fixed;left:50%;bottom:20px;transform:translateX(-50%);background:rgba(29,29,31,.9);color:#fff;padding:10px 16px;border-radius:999px;font-size:13px;z-index:40}
+.toast[hidden]{display:none}
+@media(min-width:980px){.shell{max-width:980px;padding:30px}.card{padding:22px}#app{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:16px;align-items:start}#resultCard{margin-bottom:0}}
+</style>
+</head>
+<body>
+<div class="shell">
+  <div class="card" id="loginCard">
+    <h1>花砖识别</h1>
+    <p class="muted">登录后上传照片，系统会自动清洗、定位并识别。</p>
+    <form id="loginForm">
+      <input id="username" placeholder="用户名" autocomplete="username" required>
+      <div style="height:10px"></div>
+      <input id="password" type="password" placeholder="密码" autocomplete="current-password" required>
+      <div style="height:12px"></div>
+      <button type="submit">登录</button>
+    </form>
+  </div>
+
+  <div id="app" hidden>
+    <div class="card">
+      <h1>拍照识别花砖</h1>
+      <p class="muted">支持 JPG / PNG；手机可直接调用相机。</p>
+      <label class="file" id="dropZone">
+        <strong>点击选择图片</strong>
+        <span>或把图片拖到这里</span>
+        <input id="fileInput" type="file" accept="image/*" capture="environment" hidden>
+      </label>
+      <div style="height:12px"></div>
+      <img id="preview" class="preview">
+      <div id="compare" class="compare" hidden>
+        <figure><img id="beforeImage" alt="清洗前"><figcaption>清洗前</figcaption></figure>
+        <figure><img id="afterImage" alt="清洗后"><figcaption>清洗后</figcaption></figure>
+      </div>
+      <div class="row" style="margin-top:12px">
+        <button id="submitBtn" disabled>开始识别</button>
+        <button id="logoutBtn" class="secondary">退出</button>
+      </div>
+    </div>
+
+    <div class="card" id="resultCard" hidden>
+      <h2>识别进度</h2>
+      <p id="progressText" class="muted">等待上传…</p>
+      <div id="resultBox"></div>
+    </div>
+  </div>
+</div>
+
+<div class="consent" id="consent">
+  <div class="sheet">
+    <h2>首次使用说明</h2>
+    <p>为辅助识别，需要上传你选择的图片，并可能使用地理位置元数据。图片仅用于识别与复核。</p>
+    <label style="display:flex;gap:10px;align-items:flex-start;font-size:13px">
+      <input id="consentCheck" type="checkbox" style="width:auto;margin-top:3px">
+      <span>我已阅读并同意《用户协议》和《隐私政策》</span>
+    </label>
+    <details style="margin-top:8px;font-size:12px;color:var(--muted)">
+      <summary style="cursor:pointer">查看条款详情</summary>
+      <p>我们仅使用你上传的图片进行清洗与识别；地理元数据仅用于辅助定位。图片不会在未经同意的情况下进入共享库。</p>
+    </details>
+    <div class="row">
+      <button id="consentAgree" disabled>同意并继续</button>
+      <button id="consentDeny" class="secondary">不同意</button>
+    </div>
+  </div>
+</div>
+<div class="toast" id="toast" hidden></div>
+
+<script src="/static/user-web.js"></script>
+</body>
+</html>

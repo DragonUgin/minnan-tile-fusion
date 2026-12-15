@@ -56,11 +56,24 @@ def install_exception_handlers(app: FastAPI) -> None:
         if "locked" in message or "busy" in message:
             return failure(AppError(503, "DATABASE_BUSY", "数据库繁忙，请稍后重试"))
         logger.error("database operational failure type=%s", type(exc).__name__)
+        logger.error(
+            "unhandled request failure type=%s method=%s path=%s",
+            type(exc).__name__,
+            request.method,
+            request.url.path,
+        )
+        logger.exception("unhandled request failure traceback")
         return failure(AppError(500, "INTERNAL_ERROR", "内部服务错误"))
 
     @app.exception_handler(Exception)
     async def internal_error_handler(request: Request, exc: Exception) -> JSONResponse:
-        logger.error("unhandled request failure type=%s", type(exc).__name__)
+        logger.error(
+            "unhandled request failure type=%s method=%s path=%s",
+            type(exc).__name__,
+            request.method,
+            request.url.path,
+        )
+        logger.exception("unhandled request failure traceback")
         return failure(AppError(500, "INTERNAL_ERROR", "内部服务错误"))
 
 
@@ -77,7 +90,13 @@ async def request_middleware(request: Request, call_next: Any) -> Any:
         response = await call_next(request)
         status = response.status_code
     except Exception as exc:
-        logger.error("unhandled request failure type=%s", type(exc).__name__)
+        logger.error(
+            "unhandled request failure type=%s method=%s path=%s",
+            type(exc).__name__,
+            request.method,
+            request.url.path,
+        )
+        logger.exception("unhandled request failure traceback")
         response = failure(AppError(500, "INTERNAL_ERROR", "内部服务错误"))
     response.headers["X-Request-ID"] = request_id
     response.headers["X-Content-Type-Options"] = "nosniff"

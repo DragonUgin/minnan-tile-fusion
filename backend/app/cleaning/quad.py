@@ -10,7 +10,8 @@ from __future__ import annotations
 import io
 import math
 from collections.abc import Sequence
-from dataclasses import dataclass
+from dataclasses import dataclass, field
+from typing import Any
 
 import numpy as np
 from PIL import Image, ImageOps
@@ -53,6 +54,8 @@ class CleanResult:
     missing_sides: list[str]
     needs_review: bool
     notes: list[str]
+    attempts: list[dict[str, Any]] = field(default_factory=list)
+    refine: dict[str, Any] | None = None
 
 
 # --------------------------------------------------------------------------
@@ -312,6 +315,9 @@ def _clean_image(
     ratio: float,
     inset_tiers: Sequence[int],
     max_ssaa: int,
+    refine: bool = False,
+    refine_radius: float = 10.0,
+    refine_angle_deg: float = 0.8,
 ) -> CleanResult:
     width, height = image.size
     raw = _coerce_quad(quad)
@@ -319,6 +325,33 @@ def _clean_image(
     reordered = not np.allclose(raw, ordered, atol=1e-6)
     if _area(ordered) < 1e-6:
         raise CleaningError("四角退化（面积为零），请重新框选")
+
+    refine_info: dict[str, Any] | None = None
+    if refine:
+        from .refine import gradient_maps, snap_quad_grad
+
+        gray = np.asarray(image.convert("L"), dtype=np.float32) / 255.0
+        gx, gy = gradient_maps(gray)
+        snapped = snap_quad_grad(
+            gx,
+            gy,
+            ordered,
+            radius=refine_radius,
+            angle_deg=refine_angle_deg,
+            stations=120,
+        )
+        refined = np.asarray(snapped["quad"], dtype=np.float64)
+        if refined.shape == (4, 2) and _area(refined) > 1e-6:
+            refine_info = {
+                "coarse": [
+                    [round(float(x), 2), round(float(y), 2)] for x, y in ordered
+                ],
+                "refined": [
+                    [round(float(x), 2), round(float(y), 2)] for x, y in refined
+                ],
+                "edges": snapped.get("edges", []),
+            }
+            ordered = refined
 
     stats = _side_stats(ordered)
     min_side = max(1.0, min(stats["width"], stats["height"]))
@@ -347,6 +380,7 @@ def _clean_image(
     # 档位按短边比例换算，避免 4000px 大图和 800px 小图行为完全不同
     tier_scale = min_side / 1024.0
     trials = []
+    attempts: list[dict[str, Any]] = []
     best_residue = None
     for tier in inset_tiers:
         inset_px = min(float(tier) * tier_scale, min_side * 0.1)
@@ -354,6 +388,13 @@ def _clean_image(
         preview = _warp(image, candidate, out_w, out_h, 1)
         residue = _border_residue_mean(preview)
         trials.append((inset_px, residue))
+        attempts.append(
+            {
+                "tier": int(tier),
+                "inset_px": round(float(inset_px), 2),
+                "residue": round(float(residue), 4),
+            }
+        )
         if best_residue is None or residue < best_residue:
             best_residue = residue
     chosen_inset, chosen_residue = trials[0]
@@ -430,6 +471,8 @@ def _clean_image(
         missing_sides=missing,
         needs_review=needs_review,
         notes=notes,
+        attempts=attempts,
+        refine=refine_info,
     )
 
 
@@ -442,6 +485,9 @@ def clean_tile(
     ratio: float = 0.0,
     inset_tiers: Sequence[int] = (0, 8, 16, 24, 32),
     max_ssaa: int = 2,
+    refine: bool = False,
+    refine_radius: float = 10.0,
+    refine_angle_deg: float = 0.8,
 ) -> CleanResult:
     """按像素坐标四角清洗一张图，返回内存中的正方形成品与质检指标。"""
     if size < 32:
@@ -455,6 +501,9 @@ def clean_tile(
         ratio=float(ratio),
         inset_tiers=tuple(inset_tiers),
         max_ssaa=int(max_ssaa),
+        refine=refine,
+        refine_radius=refine_radius,
+        refine_angle_deg=refine_angle_deg,
     )
 
 
@@ -478,4 +527,7 @@ def clean_tile_normalized(
         ratio=float(kwargs.pop("ratio", 0.0)),
         inset_tiers=tuple(kwargs.pop("inset_tiers", (0, 8, 16, 24, 32))),
         max_ssaa=int(kwargs.pop("max_ssaa", 2)),
+        refine=bool(kwargs.pop("refine", False)),
+        refine_radius=float(kwargs.pop("refine_radius", 10.0)),
+        refine_angle_deg=float(kwargs.pop("refine_angle_deg", 0.8)),
     )

@@ -50,13 +50,8 @@ EOF
   exit 1
 fi
 
-if [[ ! -f "frontend/dist/index.html" ]]; then
-  cat >&2 <<'EOF'
-错误：缺少 frontend/dist/index.html，前端尚未构建。
-请先在项目根目录执行以下命令，再重新启动：
-  cd frontend
-  npm ci && npm run build
-EOF
+if [[ ! -f "portal/index.html" ]]; then
+  echo "错误：缺少 portal/index.html（新前端入口端文件），请确认仓库完整。" >&2
   exit 1
 fi
 

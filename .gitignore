@@ -1,6 +1,9 @@
 .env
+vlm.env.ps1
 .var/
 var/
+var-standard/
+var-standard/config/
 .venv/
 venv/
 **/node_modules/
@@ -8,6 +11,7 @@ venv/
 __pycache__/
 *.py[cod]
 .pytest_cache/
+tests/.cache/
 .mypy_cache/
 .ruff_cache/
 .coverage

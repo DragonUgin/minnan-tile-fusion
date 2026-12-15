@@ -11,7 +11,7 @@ _SECRET_PATTERN = re.compile(
 class RequestIdFilter(logging.Filter):
     def filter(self, record: logging.LogRecord) -> bool:
         record.request_id = request_id_context.get() or "-"
-        record.msg = _SECRET_PATTERN.sub(r"\1=[REDACTED]", str(record.msg))
+        record.msg = _SECRET_PATTERN.sub(r"\1=[REDACTED]", record.getMessage())
         record.args = ()
         return True
 

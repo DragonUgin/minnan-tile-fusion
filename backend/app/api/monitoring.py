@@ -66,6 +66,16 @@ def metrics(
     )
 
 
+@router.get("/monitoring/series")
+def monitoring_series(
+    admin: Admin,
+    session: Database,
+    service: Annotated[MonitoringService, Depends(get_monitoring_service)],
+    days: int = Query(30, ge=1, le=180),
+) -> Response:
+    return success(service.series(session, days))
+
+
 @router.get("/audit-logs")
 def audit_logs(
     admin: Admin,

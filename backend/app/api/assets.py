@@ -5,6 +5,7 @@ from fastapi import APIRouter, Depends, Response
 from fastapi.responses import FileResponse
 
 from app.api.deps import Authenticated, Database, get_asset_service, get_storage
+from app.core.errors import AppError
 from app.services.assets import AssetService
 from app.storage.local import LocalStorage
 
@@ -20,8 +21,12 @@ def get_content(
     storage: Annotated[LocalStorage, Depends(get_storage)],
 ) -> FileResponse:
     asset = assets.authorized(session, principal.user, str(asset_id))
+    path = storage.path_for(asset.storage_key)
+    if not path.is_file():
+        # 库里有记录但磁盘文件缺失：给出明确的 404，而不是 FileResponse 的内部错误。
+        raise AppError(404, "ASSET_FILE_MISSING", "原图文件不存在")
     return FileResponse(
-        storage.path_for(asset.storage_key),
+        path,
         media_type=asset.media_type,
         headers={
             "Content-Length": str(asset.byte_size),

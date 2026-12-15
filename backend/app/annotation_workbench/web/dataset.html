@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>导出数据管理 · 多砖标注工作台</title>
+  <link rel="stylesheet" href="/annotate/static/style.css">
+  <style>
+    .ds-workspace {
+      height: calc(100vh - 58px);
+      display: grid;
+      grid-template-columns: 256px minmax(0, 1fr) 340px;
+      gap: 12px;
+      padding: 12px;
+    }
+    .ds-left, .ds-right { min-height: 0; display: flex; flex-direction: column; gap: 10px; overflow: auto; }
+    .ds-left { padding: 12px; }
+    .ds-image-list { display: flex; flex-direction: column; gap: 6px; overflow: auto; min-height: 0; }
+    .ds-image-item {
+      display: flex; gap: 9px; width: 100%; padding: 7px; border: 1px solid transparent;
+      border-radius: 9px; background: transparent; text-align: left; color: var(--ink);
+    }
+    .ds-image-item:hover { background: #f5f8ff; }
+    .ds-image-item.active { border-color: #b9cff8; background: #edf4ff; }
+    .ds-thumb { width: 54px; height: 54px; flex: 0 0 54px; border-radius: 7px; overflow: hidden; background: #e8ecf3; display: flex; align-items: center; justify-content: center; color: var(--muted); font-size: 11px; }
+    .ds-thumb img { width: 100%; height: 100%; object-fit: cover; }
+    .ds-image-copy { min-width: 0; display: flex; flex-direction: column; gap: 2px; }
+    .ds-image-copy strong { font-size: 12px; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+    .ds-image-copy small { font-size: 10px; color: var(--muted); overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+    .ds-stage { display: flex; flex-direction: column; min-height: 0; padding: 12px; }
+    .ds-stage-head { display: flex; justify-content: space-between; align-items: flex-start; gap: 12px; margin-bottom: 10px; }
+    .ds-stage-head h2 { margin: 0 0 2px; font-size: 16px; }
+    .ds-stage-head p { margin: 0; }
+    .ds-actions { display: flex; gap: 7px; flex-wrap: wrap; }
+    .ds-canvas-wrap { flex: 1; position: relative; min-height: 280px; background: #111827; border-radius: 10px; overflow: hidden; }
+    #dsCanvas { display: block; width: 100%; height: 100%; cursor: grab; }
+    #dsCanvas.picking { cursor: crosshair; }
+    .ds-empty { position: absolute; inset: 0; display: flex; align-items: center; justify-content: center; color: #9ca3af; font-size: 13px; text-align: center; padding: 20px; pointer-events: none; }
+    .ds-hint { margin-top: 8px; color: var(--muted); font-size: 12px; }
+    .ds-asset-strip { display: flex; gap: 6px; margin: 8px 0; }
+    .ds-asset-strip img { width: 50%; height: 86px; object-fit: contain; background: #f5f7fa; border: 1px solid var(--line); border-radius: 7px; }
+    .ds-dialog-check { display: flex; align-items: flex-start; gap: 8px; margin: 10px 0; font-size: 12px; }
+    .ds-dialog-check input { margin-top: 2px; }
+    .ds-danger { color: var(--red); border-color: #f0c7c7; }
+    .topbar a.btn { text-decoration: none; display: inline-flex; align-items: center; }
+    @media (max-width: 1100px) {
+      body { overflow: auto; }
+      .ds-workspace { grid-template-columns: 1fr; height: auto; }
+      .ds-canvas-wrap { height: 55vh; flex: none; }
+      .ds-left { max-height: 240px; }
+    }
+  </style>
+</head>
+<body>
+<header class="topbar">
+  <div class="brand"><span class="logo">◈</span><span>多砖标注工作台</span><span class="version">导出数据管理</span></div>
+  <div class="toolbar">
+    <a class="btn" href="/">← 返回标注工作台</a>
+    <button id="refreshBtn" class="btn" type="button">刷新</button>
+    <button id="reindexBtn" class="btn" type="button">重建索引</button>
+    <input id="searchInput" class="btn" style="width:220px" placeholder="搜索图片名 / image_id" autocomplete="off">
+    <select id="difficultyFilter" class="btn">
+      <option value="">全部难度</option>
+      <option value="L1">L1 多砖/强透视（最难）</option>
+      <option value="L2">L2 少砖/轻透视（中等）</option>
+      <option value="L3">L3 单砖特写（最简单）</option>
+    </select>
+    <span id="datasetSummary" class="top-hint"></span>
+  </div>
+</header>
+
+<main class="ds-workspace">
+  <aside class="ds-left card">
+    <h3>正式导出图片 <span id="imageCount" class="muted"></span></h3>
+    <div id="imageList" class="ds-image-list"><p class="muted">加载中…</p></div>
+  </aside>
+
+  <section class="ds-stage card">
+    <div class="ds-stage-head">
+      <div>
+        <h2 id="imageTitle">选择一张图片</h2>
+        <p id="imageMeta" class="muted">以图片为单位管理正式导出数据</p>
+      </div>
+      <div class="ds-actions">
+        <button id="addBrickBtn" class="btn" type="button" disabled>新增砖（点 4 点）</button>
+        <button id="cancelPickBtn" class="btn" type="button" hidden>取消画砖</button>
+        <button id="deleteImageBtn" class="btn danger-ghost" type="button" disabled>删除图片</button>
+      </div>
+    </div>
+    <div id="dsStage" class="ds-canvas-wrap">
+      <canvas id="dsCanvas"></canvas>
+      <div id="dsEmpty" class="ds-empty">左侧选择一张正式导出的图片开始管理</div>
+    </div>
+    <div class="ds-hint" id="dsHint">点击砖选中；拖动砖的角点可修改四点；新增砖按顺序点 4 个点（Ctrl+Z 撤销最后一个点）。</div>
+  </section>
+
+  <aside class="ds-right">
+    <section class="card">
+      <h3>图片属性</h3>
+      <div id="imageEditor" hidden>
+        <label class="field"><span>图片名</span><input id="sourceNameInput" maxlength="300"></label>
+        <label class="field"><span>难度（L3 最简单 / L1 最难）</span>
+          <select id="difficultySelect">
+            <option value="">未标</option>
+            <option value="L1">L1 · 多砖/强透视（最难）</option>
+            <option value="L2">L2 · 少砖/轻透视（中等）</option>
+            <option value="L3">L3 · 单砖特写（最简单）</option>
+          </select>
+        </label>
+        <p class="hint">L3 最简单、L2 中等、L1 最难；一张图一个难度。</p>
+        <button id="saveImageBtn" class="btn primary" type="button">保存图片属性</button>
+      </div>
+      <p id="imageEditorEmpty" class="muted">未选择图片</p>
+    </section>
+
+    <section class="card">
+      <h3>砖列表 <span id="brickCount" class="muted"></span></h3>
+      <div id="brickList" class="brick-list"><p class="muted">暂无砖</p></div>
+    </section>
+
+    <section class="card">
+      <h3>选中砖</h3>
+      <p id="brickEmpty" class="muted">在画布或列表选择一块砖</p>
+      <div id="brickEditor" hidden>
+        <div class="row"><span>砖 ID</span><code id="brickIdLabel"></code></div>
+        <label class="field"><span>值得清洗</span>
+          <select id="worthSelect"><option value="true">值得清洗</option><option value="false">不值得清洗</option></select>
+        </label>
+        <label class="field"><span>纹样类别</span>
+          <select id="patternSelect">
+            <option value="">未分类</option>
+            <option value="A">A · 红</option><option value="B">B · 蓝</option><option value="C">C · 绿</option>
+            <option value="D">D · 橙</option><option value="E">E · 紫</option><option value="F">F · 青</option>
+          </select>
+        </label>
+        <label class="field"><span>最终形状</span>
+          <select id="shapeSelect">
+            <option value="auto">自动建议</option><option value="square">正方形</option>
+            <option value="rect_2_1">2:1 长条</option><option value="rect_1_2">1:2 长条</option><option value="rect_custom">按原比例</option>
+          </select>
+        </label>
+        <label class="field"><span>备注</span><textarea id="notesInput" rows="3" maxlength="2000"></textarea></label>
+        <div class="ds-asset-strip"><img id="cropPreview" alt="裁切图"><img id="finalPreview" alt="成品图"></div>
+        <div class="row">
+          <button id="saveBrickBtn" class="btn primary" type="button">保存砖</button>
+          <button id="deleteBrickBtn" class="btn danger-ghost" type="button">删除砖</button>
+        </div>
+      </div>
+    </section>
+  </aside>
+</main>
+
+<div id="deleteImageDialog" class="modal" hidden>
+  <div class="modal-card" style="max-width:460px">
+    <div class="modal-head"><h2>删除图片（物理删除）</h2><button id="deleteImageCancel" class="btn" type="button">关闭</button></div>
+    <p id="deleteImageText" class="muted"></p>
+    <label class="ds-dialog-check">
+      <input id="deleteSourceCheck" type="checkbox">
+      <span>同时删除原图和草稿（<code>data/uploads</code>、<code>data/drafts</code>、<code>data/runs</code> 一并物理删除）</span>
+    </label>
+    <p class="hint">不勾选：只删除 <code>annotation_dataset</code> 中的正式导出；勾选：连原图和草稿一起删除，不可恢复。</p>
+    <div class="row" style="justify-content:flex-end;margin-top:12px">
+      <button id="deleteImageConfirm" class="btn danger-ghost" type="button">确认删除</button>
+    </div>
+  </div>
+</div>
+
+<div id="toast" class="toast" hidden></div>
+<script src="/annotate/static/dataset.js"></script>
+</body>
+</html>
