@@ -1,0 +1,4581 @@
+{
+ "003": {
+  "kuan": "003",
+  "n_images": 3,
+  "n_colorways": 1,
+  "colorways": [
+   "1"
+  ],
+  "places": [
+   "鼓浪屿·内厝澳路57-3"
+  ],
+  "codes": [
+   "003-1-000-00-0",
+   "003-1-001-01-2"
+  ],
+  "file": "0206_003-1-001-01-2（基准图）.png",
+  "base_code": "003-1-001-01-2",
+  "thumb_url": "/v1/thumb/003.jpg",
+  "role": [
+   "0",
+   "2"
+  ],
+  "levels": [
+   "A"
+  ],
+  "rights": [],
+  "sources": [
+   "导入",
+   "自采"
+  ],
+  "public_ok": false,
+  "notes": []
+ },
+ "004": {
+  "kuan": "004",
+  "n_images": 9,
+  "n_colorways": 1,
+  "colorways": [
+   "1"
+  ],
+  "places": [
+   "鼓浪屿·内厝澳路57-3"
+  ],
+  "codes": [
+   "004-1-000-00-0",
+   "004-1-001-02-1"
+  ],
+  "file": "0208_004-1-001-02-1（基准图）.png",
+  "base_code": "004-1-001-02-1",
+  "thumb_url": "/v1/thumb/004.jpg",
+  "role": [
+   "0",
+   "1"
+  ],
+  "levels": [
+   "A"
+  ],
+  "rights": [],
+  "sources": [
+   "导入",
+   "自采"
+  ],
+  "public_ok": false,
+  "notes": []
+ },
+ "008": {
+  "kuan": "008",
+  "n_images": 5,
+  "n_colorways": 2,
+  "colorways": [
+   "1",
+   "2"
+  ],
+  "places": [
+   "鼓浪屿·中华路57"
+  ],
+  "codes": [
+   "008-1-002-01-1",
+   "008-1-002-01-2",
+   "008-2-002-01-3"
+  ],
+  "file": "0003_MVIMG_20261018_114113_c00.png",
+  "base_code": "008-2-002-01-3",
+  "thumb_url": "/v1/thumb/008.jpg",
+  "role": [
+   "1",
+   "2",
+   "3"
+  ],
+  "levels": [
+   "A"
+  ],
+  "rights": [],
+  "sources": [
+   "导入",
+   "自采"
+  ],
+  "public_ok": false,
+  "notes": []
+ },
+ "009": {
+  "kuan": "009",
+  "n_images": 4,
+  "n_colorways": 1,
+  "colorways": [
+   "1"
+  ],
+  "places": [
+   "鼓浪屿·中华路57",
+   "鼓浪屿·龙头路·夏商民兴超市"
+  ],
+  "codes": [
+   "009-1-002-02-1",
+   "009-1-005-00-0"
+  ],
+  "file": "0219_009-1-005-00-0（基准图）.png",
+  "base_code": "009-1-005-00-0",
+  "thumb_url": "/v1/thumb/009.jpg",
+  "role": [
+   "0",
+   "1"
+  ],
+  "levels": [
+   "A"
+  ],
+  "rights": [
+   "可公开"
+  ],
+  "sources": [
+   "导入",
+   "自采"
+  ],
+  "public_ok": false,
+  "notes": []
+ },
+ "010": {
+  "kuan": "010",
+  "n_images": 2,
+  "n_colorways": 1,
+  "colorways": [
+   "1"
+  ],
+  "places": [
+   "鼓浪屿·安海路（门牌待定）"
+  ],
+  "codes": [
+   "010-1-003-01-1"
+  ],
+  "file": "0220_010-1-003-01-1（基准图）.png",
+  "base_code": "010-1-003-01-1",
+  "thumb_url": "/v1/thumb/010.jpg",
+  "role": [
+   "1"
+  ],
+  "levels": [
+   "A"
+  ],
+  "rights": [],
+  "sources": [
+   "自采"
+  ],
+  "public_ok": true,
+  "notes": []
+ },
+ "011": {
+  "kuan": "011",
+  "n_images": 2,
+  "n_colorways": 1,
+  "colorways": [
+   "1"
+  ],
+  "places": [
+   "鼓浪屿·安海路（门牌待定）"
+  ],
+  "codes": [
+   "011-1-003-01-1"
+  ],
+  "file": "0221_011-1-003-01-1（基准图）.png",
+  "base_code": "011-1-003-01-1",
+  "thumb_url": "/v1/thumb/011.jpg",
+  "role": [
+   "1"
+  ],
+  "levels": [
+   "A"
+  ],
+  "rights": [],
+  "sources": [
+   "自采"
+  ],
+  "public_ok": true,
+  "notes": []
+ },
+ "012": {
+  "kuan": "012",
+  "n_images": 2,
+  "n_colorways": 1,
+  "colorways": [
+   "1"
+  ],
+  "places": [
+   "鼓浪屿·安海路（门牌待定）"
+  ],
+  "codes": [
+   "012-1-003-01-1"
+  ],
+  "file": "0222_012-1-003-01-1（基准图）.png",
+  "base_code": "012-1-003-01-1",
+  "thumb_url": "/v1/thumb/012.jpg",
+  "role": [
+   "1"
+  ],
+  "levels": [
+   "A"
+  ],
+  "rights": [],
+  "sources": [
+   "自采"
+  ],
+  "public_ok": true,
+  "notes": []
+ },
+ "013": {
+  "kuan": "013",
+  "n_images": 2,
+  "n_colorways": 1,
+  "colorways": [
+   "1"
+  ],
+  "places": [
+   "鼓浪屿·安海路（门牌待定）"
+  ],
+  "codes": [
+   "013-1-003-01-1"
+  ],
+  "file": "0223_013-1-003-01-1（基准图）.png",
+  "base_code": "013-1-003-01-1",
+  "thumb_url": "/v1/thumb/013.jpg",
+  "role": [
+   "1"
+  ],
+  "levels": [
+   "A"
+  ],
+  "rights": [],
+  "sources": [
+   "自采"
+  ],
+  "public_ok": true,
+  "notes": []
+ },
+ "014": {
+  "kuan": "014",
+  "n_images": 2,
+  "n_colorways": 1,
+  "colorways": [
+   "1"
+  ],
+  "places": [
+   "鼓浪屿·安海路（门牌待定）"
+  ],
+  "codes": [
+   "014-1-003-01-1"
+  ],
+  "file": "0224_014-1-003-01-1（基准图）.png",
+  "base_code": "014-1-003-01-1",
+  "thumb_url": "/v1/thumb/014.jpg",
+  "role": [
+   "1"
+  ],
+  "levels": [
+   "A"
+  ],
+  "rights": [],
+  "sources": [
+   "自采"
+  ],
+  "public_ok": true,
+  "notes": []
+ },
+ "015": {
+  "kuan": "015",
+  "n_images": 2,
+  "n_colorways": 1,
+  "colorways": [
+   "1"
+  ],
+  "places": [
+   "鼓浪屿·安海路（门牌待定）"
+  ],
+  "codes": [
+   "015-1-003-01-1"
+  ],
+  "file": "0225_015-1-003-01-1（基准图）.png",
+  "base_code": "015-1-003-01-1",
+  "thumb_url": "/v1/thumb/015.jpg",
+  "role": [
+   "1"
+  ],
+  "levels": [
+   "A"
+  ],
+  "rights": [],
+  "sources": [
+   "自采"
+  ],
+  "public_ok": true,
+  "notes": []
+ },
+ "016": {
+  "kuan": "016",
+  "n_images": 2,
+  "n_colorways": 1,
+  "colorways": [
+   "1"
+  ],
+  "places": [
+   "鼓浪屿·安海路（门牌待定）"
+  ],
+  "codes": [
+   "016-1-003-01-1"
+  ],
+  "file": "0226_016-1-003-01-1（基准图）.png",
+  "base_code": "016-1-003-01-1",
+  "thumb_url": "/v1/thumb/016.jpg",
+  "role": [
+   "1"
+  ],
+  "levels": [
+   "A"
+  ],
+  "rights": [],
+  "sources": [
+   "自采"
+  ],
+  "public_ok": true,
+  "notes": []
+ },
+ "017": {
+  "kuan": "017",
+  "n_images": 2,
+  "n_colorways": 1,
+  "colorways": [
+   "1"
+  ],
+  "places": [
+   "鼓浪屿·安海路（门牌待定）"
+  ],
+  "codes": [
+   "017-1-003-01-1"
+  ],
+  "file": "0227_017-1-003-01-1（基准图）.png",
+  "base_code": "017-1-003-01-1",
+  "thumb_url": "/v1/thumb/017.jpg",
+  "role": [
+   "1"
+  ],
+  "levels": [
+   "A"
+  ],
+  "rights": [],
+  "sources": [
+   "自采"
+  ],
+  "public_ok": true,
+  "notes": []
+ },
+ "018": {
+  "kuan": "018",
+  "n_images": 2,
+  "n_colorways": 1,
+  "colorways": [
+   "1"
+  ],
+  "places": [
+   "鼓浪屿·安海路（门牌待定）"
+  ],
+  "codes": [
+   "018-1-003-01-1"
+  ],
+  "file": "0228_018-1-003-01-1（基准图）.png",
+  "base_code": "018-1-003-01-1",
+  "thumb_url": "/v1/thumb/018.jpg",
+  "role": [
+   "1"
+  ],
+  "levels": [
+   "A"
+  ],
+  "rights": [],
+  "sources": [
+   "自采"
+  ],
+  "public_ok": true,
+  "notes": []
+ },
+ "019": {
+  "kuan": "019",
+  "n_images": 2,
+  "n_colorways": 1,
+  "colorways": [
+   "1"
+  ],
+  "places": [
+   "鼓浪屿·杨家园（安海路25号/福州路）"
+  ],
+  "codes": [
+   "019-1-004-01-2"
+  ],
+  "file": "0229_019-1-004-01-2（基准图）.png",
+  "base_code": "019-1-004-01-2",
+  "thumb_url": "/v1/thumb/019.jpg",
+  "role": [
+   "2"
+  ],
+  "levels": [
+   "A"
+  ],
+  "rights": [],
+  "sources": [
+   "自采"
+  ],
+  "public_ok": true,
+  "notes": []
+ },
+ "022": {
+  "kuan": "022",
+  "n_images": 18,
+  "n_colorways": 1,
+  "colorways": [
+   "1"
+  ],
+  "places": [
+   "鼓浪屿·杨家园（安海路25号/福州路）"
+  ],
+  "codes": [
+   "022-1-004-00-1",
+   "022-1-004-02-1"
+  ],
+  "file": "0230_022-1-004-00-1（基准图）.png",
+  "base_code": "022-1-004-00-1",
+  "thumb_url": "/v1/thumb/022.jpg",
+  "role": [
+   "1"
+  ],
+  "levels": [
+   "A"
+  ],
+  "rights": [],
+  "sources": [
+   "导入",
+   "自采"
+  ],
+  "public_ok": false,
+  "notes": []
+ },
+ "024": {
+  "kuan": "024",
+  "n_images": 2,
+  "n_colorways": 1,
+  "colorways": [
+   "1"
+  ],
+  "places": [
+   "鼓浪屿·福建路·警察署旁"
+  ],
+  "codes": [
+   "024-1-006-01-1"
+  ],
+  "file": "0239_024-1-006-01-1（基准图）.png",
+  "base_code": "024-1-006-01-1",
+  "thumb_url": "/v1/thumb/024.jpg",
+  "role": [
+   "1"
+  ],
+  "levels": [
+   "A"
+  ],
+  "rights": [],
+  "sources": [
+   "自采"
+  ],
+  "public_ok": true,
+  "notes": []
+ },
+ "025": {
+  "kuan": "025",
+  "n_images": 51,
+  "n_colorways": 1,
+  "colorways": [
+   "1"
+  ],
+  "places": [
+   "鼓浪屿·福建路·海天堂构"
+  ],
+  "codes": [
+   "025-1-000-00-0",
+   "025-1-000-00-1",
+   "025-1-007-01-1"
+  ],
+  "file": "0245_基准图.png",
+  "base_code": "025-1-000-00-0",
+  "thumb_url": "/v1/thumb/025.jpg",
+  "role": [
+   "0",
+   "1"
+  ],
+  "levels": [
+   "A"
+  ],
+  "rights": [],
+  "sources": [
+   "导入",
+   "自采"
+  ],
+  "public_ok": false,
+  "notes": []
+ },
+ "026": {
+  "kuan": "026",
+  "n_images": 6,
+  "n_colorways": 1,
+  "colorways": [
+   "1"
+  ],
+  "places": [
+   "鼓浪屿·福建路·海天堂构"
+  ],
+  "codes": [
+   "026-1-007-02-1"
+  ],
+  "file": "0247_026-1-007-02-1_2（基准图）.png",
+  "base_code": "026-1-007-02-1",
+  "thumb_url": "/v1/thumb/026.jpg",
+  "role": [
+   "1"
+  ],
+  "levels": [
+   "A"
+  ],
+  "rights": [],
+  "sources": [
+   "导入",
+   "自采"
+  ],
+  "public_ok": false,
+  "notes": []
+ },
+ "027": {
+  "kuan": "027",
+  "n_images": 6,
+  "n_colorways": 2,
+  "colorways": [
+   "1",
+   "2"
+  ],
+  "places": [
+   "鼓浪屿·福建路·海天堂构",
+   "厦门·新华书店（地址待核）"
+  ],
+  "codes": [
+   "027-1-007-03-1",
+   "027-1-008-01-1",
+   "027-2-008-01-1"
+  ],
+  "file": "0251_027-1-008-01-1_2（基准图）.png",
+  "base_code": "027-1-008-01-1",
+  "thumb_url": "/v1/thumb/027.jpg",
+  "role": [
+   "1"
+  ],
+  "levels": [
+   "A"
+  ],
+  "rights": [],
+  "sources": [
+   "导入",
+   "自采"
+  ],
+  "public_ok": false,
+  "notes": []
+ },
+ "028": {
+  "kuan": "028",
+  "n_images": 6,
+  "n_colorways": 1,
+  "colorways": [
+   "1"
+  ],
+  "places": [
+   "鼓浪屿·福建路·海天堂构"
+  ],
+  "codes": [
+   "028-1-000-00-1",
+   "028-1-000-00-2",
+   "028-1-007-01-2"
+  ],
+  "file": "0252_028-1-007-01-2（基准图）.png",
+  "base_code": "028-1-007-01-2",
+  "thumb_url": "/v1/thumb/028.jpg",
+  "role": [
+   "1",
+   "2"
+  ],
+  "levels": [
+   "A"
+  ],
+  "rights": [],
+  "sources": [
+   "导入",
+   "自采"
+  ],
+  "public_ok": false,
+  "notes": []
+ },
+ "029": {
+  "kuan": "029",
+  "n_images": 10,
+  "n_colorways": 2,
+  "colorways": [
+   "1",
+   "2"
+  ],
+  "places": [
+   "鼓浪屿·福建路·海天堂构",
+   "晋江安海·灵水·灵霞南路52号 吴垂鋀大厝",
+   "厦门（来源声称）"
+  ],
+  "codes": [
+   "029-1-007-01-3",
+   "029-1-102-00-1",
+   "029-2-016-01-1"
+  ],
+  "file": "0062_1081_vlm_jpg.png",
+  "base_code": "029-2-016-01-1",
+  "thumb_url": "/v1/thumb/029.jpg",
+  "role": [
+   "1",
+   "3"
+  ],
+  "levels": [
+   "A",
+   "B"
+  ],
+  "rights": [
+   "仅内部"
+  ],
+  "sources": [
+   "外部参照",
+   "导入",
+   "自采"
+  ],
+  "public_ok": false,
+  "notes": []
+ },
+ "030": {
+  "kuan": "030",
+  "n_images": 2,
+  "n_colorways": 1,
+  "colorways": [
+   "1"
+  ],
+  "places": [
+   "鼓浪屿·福建路·海天堂构"
+  ],
+  "codes": [
+   "030-1-007-02-2"
+  ],
+  "file": "0257_030-1-007-02-2（基准图）.png",
+  "base_code": "030-1-007-02-2",
+  "thumb_url": "/v1/thumb/030.jpg",
+  "role": [
+   "2"
+  ],
+  "levels": [
+   "A"
+  ],
+  "rights": [],
+  "sources": [
+   "自采"
+  ],
+  "public_ok": true,
+  "notes": []
+ },
+ "031": {
+  "kuan": "031",
+  "n_images": 10,
+  "n_colorways": 3,
+  "colorways": [
+   "1",
+   "2",
+   "3"
+  ],
+  "places": [
+   "厦门·新华书店（地址待核）",
+   "陈慈黉故居（来源声称）"
+  ],
+  "codes": [
+   "031-1-008-01-1",
+   "031-2-104-00-1",
+   "031-3-000-00-1"
+  ],
+  "file": "0260_031-1-104-00-1（基准图）.png",
+  "base_code": "031-2-104-00-1",
+  "thumb_url": "/v1/thumb/031.jpg",
+  "role": [
+   "1"
+  ],
+  "levels": [
+   "A",
+   "B"
+  ],
+  "rights": [
+   "仅内部"
+  ],
+  "sources": [
+   "外部参照",
+   "导入",
+   "自采"
+  ],
+  "public_ok": false,
+  "notes": []
+ },
+ "032": {
+  "kuan": "032",
+  "n_images": 4,
+  "n_colorways": 1,
+  "colorways": [
+   "1"
+  ],
+  "places": [
+   "厦门·新华书店（地址待核）",
+   "陈慈黉故居（来源声称）"
+  ],
+  "codes": [
+   "032-1-008-01-1",
+   "032-1-104-00-1"
+  ],
+  "file": "0261_032-1-008-01-1（基准图）.png",
+  "base_code": "032-1-008-01-1",
+  "thumb_url": "/v1/thumb/032.jpg",
+  "role": [
+   "1"
+  ],
+  "levels": [
+   "A",
+   "B"
+  ],
+  "rights": [
+   "仅内部"
+  ],
+  "sources": [
+   "外部参照",
+   "导入",
+   "自采"
+  ],
+  "public_ok": false,
+  "notes": []
+ },
+ "033": {
+  "kuan": "033",
+  "n_images": 8,
+  "n_colorways": 1,
+  "colorways": [
+   "1"
+  ],
+  "places": [
+   "厦门·新华书店（地址待核）"
+  ],
+  "codes": [
+   "033-1-000-00-1",
+   "033-1-008-01-1"
+  ],
+  "file": "0263_033-1-008-01-1（基准图）.png",
+  "base_code": "033-1-008-01-1",
+  "thumb_url": "/v1/thumb/033.jpg",
+  "role": [
+   "1"
+  ],
+  "levels": [
+   "A"
+  ],
+  "rights": [],
+  "sources": [
+   "导入",
+   "自采"
+  ],
+  "public_ok": false,
+  "notes": []
+ },
+ "034": {
+  "kuan": "034",
+  "n_images": 2,
+  "n_colorways": 1,
+  "colorways": [
+   "1"
+  ],
+  "places": [
+   "厦门·新华书店（地址待核）"
+  ],
+  "codes": [
+   "034-1-008-01-1"
+  ],
+  "file": "0264_034-1-008-01-1（基准图）.png",
+  "base_code": "034-1-008-01-1",
+  "thumb_url": "/v1/thumb/034.jpg",
+  "role": [
+   "1"
+  ],
+  "levels": [
+   "A"
+  ],
+  "rights": [],
+  "sources": [
+   "自采"
+  ],
+  "public_ok": true,
+  "notes": []
+ },
+ "038": {
+  "kuan": "038",
+  "n_images": 2,
+  "n_colorways": 1,
+  "colorways": [
+   "1"
+  ],
+  "places": [
+   "晋江·五店市·喜园"
+  ],
+  "codes": [
+   "038-1-009-00-1"
+  ],
+  "file": "0265_037-1-009-00-1（基准图）.png",
+  "base_code": "038-1-009-00-1",
+  "thumb_url": "/v1/thumb/038.jpg",
+  "role": [
+   "1"
+  ],
+  "levels": [
+   "A"
+  ],
+  "rights": [],
+  "sources": [
+   "自采"
+  ],
+  "public_ok": true,
+  "notes": []
+ },
+ "039": {
+  "kuan": "039",
+  "n_images": 4,
+  "n_colorways": 1,
+  "colorways": [
+   "1"
+  ],
+  "places": [
+   "晋江·五店市·簪上头",
+   "泉州（来源声称）"
+  ],
+  "codes": [
+   "039-1-010-00-2",
+   "039-1-101-00-2"
+  ],
+  "file": "0266_039-1-010-00-2（基准图）.png",
+  "base_code": "039-1-010-00-2",
+  "thumb_url": "/v1/thumb/039.jpg",
+  "role": [
+   "2"
+  ],
+  "levels": [
+   "A",
+   "B"
+  ],
+  "rights": [
+   "仅内部"
+  ],
+  "sources": [
+   "外部参照",
+   "导入",
+   "自采"
+  ],
+  "public_ok": false,
+  "notes": []
+ },
+ "040": {
+  "kuan": "040",
+  "n_images": 8,
+  "n_colorways": 1,
+  "colorways": [
+   "1"
+  ],
+  "places": [
+   "晋江·五店市·簪上头",
+   "泉州（来源声称）"
+  ],
+  "codes": [
+   "040-1-010-00-1",
+   "040-1-101-00-1"
+  ],
+  "file": "0271_040-1-101-00-1_3（基准图）.png",
+  "base_code": "040-1-101-00-1",
+  "thumb_url": "/v1/thumb/040.jpg",
+  "role": [
+   "1"
+  ],
+  "levels": [
+   "A",
+   "B"
+  ],
+  "rights": [
+   "仅内部"
+  ],
+  "sources": [
+   "外部参照",
+   "导入",
+   "自采"
+  ],
+  "public_ok": false,
+  "notes": []
+ },
+ "041": {
+  "kuan": "041",
+  "n_images": 12,
+  "n_colorways": 3,
+  "colorways": [
+   "1",
+   "2",
+   "3"
+  ],
+  "places": [
+   "晋江·五店市·簪上头",
+   "中山路（来源声称）",
+   "陈慈黉故居（来源声称）"
+  ],
+  "codes": [
+   "041-1-010-00-1",
+   "041-1-103-00-1",
+   "041-1-900-00-1",
+   "041-2-104-00-1",
+   "041-3-000-00-1"
+  ],
+  "file": "0273_041-1-103-00-1（基准图）.png",
+  "base_code": "041-1-103-00-1",
+  "thumb_url": "/v1/thumb/041.jpg",
+  "role": [
+   "1"
+  ],
+  "levels": [
+   "A",
+   "B"
+  ],
+  "rights": [
+   "仅内部"
+  ],
+  "sources": [
+   "外部参照",
+   "导入",
+   "自采"
+  ],
+  "public_ok": false,
+  "notes": []
+ },
+ "042": {
+  "kuan": "042",
+  "n_images": 2,
+  "n_colorways": 1,
+  "colorways": [
+   "1"
+  ],
+  "places": [
+   "晋江·埔顶路33 1966番仔楼"
+  ],
+  "codes": [
+   "042-1-011-00-1"
+  ],
+  "file": "0276_042-1-011-00-1（基准图）.png",
+  "base_code": "042-1-011-00-1",
+  "thumb_url": "/v1/thumb/042.jpg",
+  "role": [
+   "1"
+  ],
+  "levels": [
+   "A"
+  ],
+  "rights": [],
+  "sources": [
+   "自采"
+  ],
+  "public_ok": true,
+  "notes": []
+ },
+ "043": {
+  "kuan": "043",
+  "n_images": 2,
+  "n_colorways": 1,
+  "colorways": [
+   "1"
+  ],
+  "places": [
+   "晋江东石·古檗山庄·景庵"
+  ],
+  "codes": [
+   "043-1-012-01-2"
+  ],
+  "file": "0277_043-1-012-01-2（基准图）.png",
+  "base_code": "043-1-012-01-2",
+  "thumb_url": "/v1/thumb/043.jpg",
+  "role": [
+   "2"
+  ],
+  "levels": [
+   "A"
+  ],
+  "rights": [],
+  "sources": [
+   "自采"
+  ],
+  "public_ok": true,
+  "notes": []
+ },
+ "044": {
+  "kuan": "044",
+  "n_images": 2,
+  "n_colorways": 1,
+  "colorways": [
+   "1"
+  ],
+  "places": [
+   "晋江东石·古檗山庄·景庵"
+  ],
+  "codes": [
+   "044-1-012-01-1"
+  ],
+  "file": "0278_044-1-012-01-1（基准图）.png",
+  "base_code": "044-1-012-01-1",
+  "thumb_url": "/v1/thumb/044.jpg",
+  "role": [
+   "1"
+  ],
+  "levels": [
+   "A"
+  ],
+  "rights": [],
+  "sources": [
+   "自采"
+  ],
+  "public_ok": true,
+  "notes": []
+ },
+ "045": {
+  "kuan": "045",
+  "n_images": 2,
+  "n_colorways": 1,
+  "colorways": [
+   "1"
+  ],
+  "places": [
+   "晋江·梧林古村落·华侨书屋"
+  ],
+  "codes": [
+   "045-1-013-01-1"
+  ],
+  "file": "0279_045-1-013-01-1（基准图）.png",
+  "base_code": "045-1-013-01-1",
+  "thumb_url": "/v1/thumb/045.jpg",
+  "role": [
+   "1"
+  ],
+  "levels": [
+   "A"
+  ],
+  "rights": [],
+  "sources": [
+   "自采"
+  ],
+  "public_ok": true,
+  "notes": []
+ },
+ "046": {
+  "kuan": "046",
+  "n_images": 2,
+  "n_colorways": 1,
+  "colorways": [
+   "1"
+  ],
+  "places": [
+   "南安水头·侨鲤小院旁番仔楼（程边村中南小区91号）"
+  ],
+  "codes": [
+   "046-1-014-01-1"
+  ],
+  "file": "0280_046-1-014-01-1（基准图）.png",
+  "base_code": "046-1-014-01-1",
+  "thumb_url": "/v1/thumb/046.jpg",
+  "role": [
+   "1"
+  ],
+  "levels": [
+   "A"
+  ],
+  "rights": [],
+  "sources": [
+   "自采"
+  ],
+  "public_ok": true,
+  "notes": []
+ },
+ "047": {
+  "kuan": "047",
+  "n_images": 2,
+  "n_colorways": 1,
+  "colorways": [
+   "1"
+  ],
+  "places": [
+   "南安水头·侨鲤小院旁番仔楼（程边村中南小区91号）"
+  ],
+  "codes": [
+   "047-1-014-01-2"
+  ],
+  "file": "0281_047-1-014-01-2（基准图）.png",
+  "base_code": "047-1-014-01-2",
+  "thumb_url": "/v1/thumb/047.jpg",
+  "role": [
+   "2"
+  ],
+  "levels": [
+   "A"
+  ],
+  "rights": [],
+  "sources": [
+   "自采"
+  ],
+  "public_ok": true,
+  "notes": []
+ },
+ "048": {
+  "kuan": "048",
+  "n_images": 4,
+  "n_colorways": 1,
+  "colorways": [
+   "1"
+  ],
+  "places": [
+   "晋江安海·灵水·埔顶路30 废弃古宅"
+  ],
+  "codes": [
+   "048-1-015-01-1"
+  ],
+  "file": "0283_048-1-015-01-1_2（基准图）.png",
+  "base_code": "048-1-015-01-1",
+  "thumb_url": "/v1/thumb/048.jpg",
+  "role": [
+   "1"
+  ],
+  "levels": [
+   "A"
+  ],
+  "rights": [],
+  "sources": [
+   "导入",
+   "自采"
+  ],
+  "public_ok": false,
+  "notes": []
+ },
+ "049": {
+  "kuan": "049",
+  "n_images": 2,
+  "n_colorways": 1,
+  "colorways": [
+   "1"
+  ],
+  "places": [
+   "晋江安海·灵水·埔顶路30 废弃古宅"
+  ],
+  "codes": [
+   "049-1-015-01-1"
+  ],
+  "file": "0284_049-1-015-01-1（基准图）.png",
+  "base_code": "049-1-015-01-1",
+  "thumb_url": "/v1/thumb/049.jpg",
+  "role": [
+   "1"
+  ],
+  "levels": [
+   "A"
+  ],
+  "rights": [],
+  "sources": [
+   "自采"
+  ],
+  "public_ok": true,
+  "notes": []
+ },
+ "051": {
+  "kuan": "051",
+  "n_images": 10,
+  "n_colorways": 3,
+  "colorways": [
+   "1",
+   "2",
+   "4"
+  ],
+  "places": [
+   "晋江安海·灵水·灵霞南路52号 吴垂鋀大厝",
+   "泉州（来源声称）"
+  ],
+  "codes": [
+   "051-1-016-01-1",
+   "051-2-101-00-1",
+   "051-2-900-00-1",
+   "051-4-900-00-1"
+  ],
+  "file": "0288_051-4-900-00-1（基准图）.png",
+  "base_code": "051-4-900-00-1",
+  "thumb_url": "/v1/thumb/051.jpg",
+  "role": [
+   "1"
+  ],
+  "levels": [
+   "A",
+   "B"
+  ],
+  "rights": [
+   "仅内部"
+  ],
+  "sources": [
+   "外部参照",
+   "导入",
+   "自采"
+  ],
+  "public_ok": false,
+  "notes": []
+ },
+ "052": {
+  "kuan": "052",
+  "n_images": 4,
+  "n_colorways": 1,
+  "colorways": [
+   "1"
+  ],
+  "places": [
+   "晋江安海·灵水·灵霞南路52号 吴垂鋀大厝",
+   "中山路（来源声称）"
+  ],
+  "codes": [
+   "052-1-016-01-1",
+   "052-1-103-00-0"
+  ],
+  "file": "0289_052-1-016-01-1（基准图）.png",
+  "base_code": "052-1-016-01-1",
+  "thumb_url": "/v1/thumb/052.jpg",
+  "role": [
+   "0",
+   "1"
+  ],
+  "levels": [
+   "A",
+   "B"
+  ],
+  "rights": [
+   "仅内部"
+  ],
+  "sources": [
+   "外部参照",
+   "导入",
+   "自采"
+  ],
+  "public_ok": false,
+  "notes": []
+ },
+ "053": {
+  "kuan": "053",
+  "n_images": 8,
+  "n_colorways": 4,
+  "colorways": [
+   "1",
+   "2",
+   "3",
+   "4"
+  ],
+  "places": [
+   "晋江金井·塘东村中西区82号"
+  ],
+  "codes": [
+   "053-1-017-01-1",
+   "053-2-017-01-1",
+   "053-3-017-01-1",
+   "053-4-017-01-1"
+  ],
+  "file": "0294_056-1-017-01-1（基准图）.png",
+  "base_code": "053-4-017-01-1",
+  "thumb_url": "/v1/thumb/053.jpg",
+  "role": [
+   "1"
+  ],
+  "levels": [
+   "A"
+  ],
+  "rights": [],
+  "sources": [
+   "自采"
+  ],
+  "public_ok": true,
+  "notes": []
+ },
+ "057": {
+  "kuan": "057",
+  "n_images": 2,
+  "n_colorways": 1,
+  "colorways": [
+   "1"
+  ],
+  "places": [
+   "晋江金井·塘东村中西区82号"
+  ],
+  "codes": [
+   "057-1-017-01-2"
+  ],
+  "file": "0295_057-1-017-01-2（基准图）.png",
+  "base_code": "057-1-017-01-2",
+  "thumb_url": "/v1/thumb/057.jpg",
+  "role": [
+   "2"
+  ],
+  "levels": [
+   "A"
+  ],
+  "rights": [],
+  "sources": [
+   "自采"
+  ],
+  "public_ok": true,
+  "notes": []
+ },
+ "058": {
+  "kuan": "058",
+  "n_images": 2,
+  "n_colorways": 1,
+  "colorways": [
+   "1"
+  ],
+  "places": [
+   "晋江金井·塘东村中西区82号"
+  ],
+  "codes": [
+   "058-1-017-01-1"
+  ],
+  "file": "0296_058-1-017-01-1（基准图）.png",
+  "base_code": "058-1-017-01-1",
+  "thumb_url": "/v1/thumb/058.jpg",
+  "role": [
+   "1"
+  ],
+  "levels": [
+   "A"
+  ],
+  "rights": [],
+  "sources": [
+   "自采"
+  ],
+  "public_ok": true,
+  "notes": []
+ },
+ "059": {
+  "kuan": "059",
+  "n_images": 2,
+  "n_colorways": 1,
+  "colorways": [
+   "1"
+  ],
+  "places": [
+   "晋江金井·塘东村中西区95号"
+  ],
+  "codes": [
+   "059-1-018-01-2"
+  ],
+  "file": "0297_059-1-018-01-2（基准图）.png",
+  "base_code": "059-1-018-01-2",
+  "thumb_url": "/v1/thumb/059.jpg",
+  "role": [
+   "2"
+  ],
+  "levels": [
+   "A"
+  ],
+  "rights": [],
+  "sources": [
+   "自采"
+  ],
+  "public_ok": true,
+  "notes": []
+ },
+ "060": {
+  "kuan": "060",
+  "n_images": 5,
+  "n_colorways": 2,
+  "colorways": [
+   "1",
+   "2"
+  ],
+  "places": [
+   "晋江金井·塘东村中西区95号"
+  ],
+  "codes": [
+   "060-1-018-01-1",
+   "060-2-000-00-1"
+  ],
+  "file": "0298_060-1-018-01-1（基准图）.png",
+  "base_code": "060-1-018-01-1",
+  "thumb_url": "/v1/thumb/060.jpg",
+  "role": [
+   "1"
+  ],
+  "levels": [
+   "A"
+  ],
+  "rights": [],
+  "sources": [
+   "导入",
+   "自采"
+  ],
+  "public_ok": false,
+  "notes": []
+ },
+ "061": {
+  "kuan": "061",
+  "n_images": 2,
+  "n_colorways": 1,
+  "colorways": [
+   "1"
+  ],
+  "places": [
+   "晋江金井·塘东村中西区95号"
+  ],
+  "codes": [
+   "061-1-018-01-2"
+  ],
+  "file": "0299_061-1-018-01-2（基准图）.png",
+  "base_code": "061-1-018-01-2",
+  "thumb_url": "/v1/thumb/061.jpg",
+  "role": [
+   "2"
+  ],
+  "levels": [
+   "A"
+  ],
+  "rights": [],
+  "sources": [
+   "自采"
+  ],
+  "public_ok": true,
+  "notes": []
+ },
+ "062": {
+  "kuan": "062",
+  "n_images": 2,
+  "n_colorways": 1,
+  "colorways": [
+   "1"
+  ],
+  "places": [
+   "晋江陈埭·紫峰里东升楼（现址：永和镇坂头村）"
+  ],
+  "codes": [
+   "062-1-019-01-1"
+  ],
+  "file": "0300_062-1-019-01-1（基准图）.png",
+  "base_code": "062-1-019-01-1",
+  "thumb_url": "/v1/thumb/062.jpg",
+  "role": [
+   "1"
+  ],
+  "levels": [
+   "A"
+  ],
+  "rights": [],
+  "sources": [
+   "自采"
+  ],
+  "public_ok": true,
+  "notes": []
+ },
+ "063": {
+  "kuan": "063",
+  "n_images": 2,
+  "n_colorways": 1,
+  "colorways": [
+   "1"
+  ],
+  "places": [
+   "晋江陈埭·紫峰里东升楼（现址：永和镇坂头村）"
+  ],
+  "codes": [
+   "063-1-019-01-2"
+  ],
+  "file": "0301_063-1-019-01-2（基准图）.png",
+  "base_code": "063-1-019-01-2",
+  "thumb_url": "/v1/thumb/063.jpg",
+  "role": [
+   "2"
+  ],
+  "levels": [
+   "A"
+  ],
+  "rights": [],
+  "sources": [
+   "自采"
+  ],
+  "public_ok": true,
+  "notes": []
+ },
+ "064": {
+  "kuan": "064",
+  "n_images": 2,
+  "n_colorways": 1,
+  "colorways": [
+   "1"
+  ],
+  "places": [
+   "泉州（来源声称）"
+  ],
+  "codes": [
+   "064-1-101-00-1"
+  ],
+  "file": "0302_064-1-101-00-1（基准图）.png",
+  "base_code": "064-1-101-00-1",
+  "thumb_url": "/v1/thumb/064.jpg",
+  "role": [
+   "1"
+  ],
+  "levels": [
+   "B"
+  ],
+  "rights": [
+   "仅内部"
+  ],
+  "sources": [
+   "外部参照"
+  ],
+  "public_ok": false,
+  "notes": []
+ },
+ "065": {
+  "kuan": "065",
+  "n_images": 2,
+  "n_colorways": 1,
+  "colorways": [
+   "1"
+  ],
+  "places": [
+   "泉州（来源声称）"
+  ],
+  "codes": [
+   "065-1-101-00-1"
+  ],
+  "file": "0303_065-1-101-00-1（基准图）.png",
+  "base_code": "065-1-101-00-1",
+  "thumb_url": "/v1/thumb/065.jpg",
+  "role": [
+   "1"
+  ],
+  "levels": [
+   "B"
+  ],
+  "rights": [
+   "仅内部"
+  ],
+  "sources": [
+   "外部参照"
+  ],
+  "public_ok": false,
+  "notes": []
+ },
+ "066": {
+  "kuan": "066",
+  "n_images": 2,
+  "n_colorways": 1,
+  "colorways": [
+   "1"
+  ],
+  "places": [
+   "泉州（来源声称）"
+  ],
+  "codes": [
+   "066-1-101-00-1"
+  ],
+  "file": "0304_066-1-101-00-1（基准图）.png",
+  "base_code": "066-1-101-00-1",
+  "thumb_url": "/v1/thumb/066.jpg",
+  "role": [
+   "1"
+  ],
+  "levels": [
+   "B"
+  ],
+  "rights": [
+   "仅内部"
+  ],
+  "sources": [
+   "外部参照"
+  ],
+  "public_ok": false,
+  "notes": []
+ },
+ "067": {
+  "kuan": "067",
+  "n_images": 6,
+  "n_colorways": 3,
+  "colorways": [
+   "1",
+   "2",
+   "3"
+  ],
+  "places": [
+   "泉州（来源声称）"
+  ],
+  "codes": [
+   "067-1-101-00-1",
+   "067-2-900-00-1",
+   "067-3-101-00-1"
+  ],
+  "file": "0326_076-1-101-00-1（基准图）.png",
+  "base_code": "067-3-101-00-1",
+  "thumb_url": "/v1/thumb/067.jpg",
+  "role": [
+   "1"
+  ],
+  "levels": [
+   "B"
+  ],
+  "rights": [
+   "仅内部"
+  ],
+  "sources": [
+   "外部参照"
+  ],
+  "public_ok": false,
+  "notes": []
+ },
+ "068": {
+  "kuan": "068",
+  "n_images": 2,
+  "n_colorways": 1,
+  "colorways": [
+   "1"
+  ],
+  "places": [
+   "泉州（来源声称）"
+  ],
+  "codes": [
+   "068-1-101-00-1"
+  ],
+  "file": "0306_068-1-101-00-1（基准图）.png",
+  "base_code": "068-1-101-00-1",
+  "thumb_url": "/v1/thumb/068.jpg",
+  "role": [
+   "1"
+  ],
+  "levels": [
+   "B"
+  ],
+  "rights": [
+   "仅内部"
+  ],
+  "sources": [
+   "外部参照"
+  ],
+  "public_ok": false,
+  "notes": []
+ },
+ "069": {
+  "kuan": "069",
+  "n_images": 6,
+  "n_colorways": 1,
+  "colorways": [
+   "1"
+  ],
+  "places": [
+   "泉州（来源声称）"
+  ],
+  "codes": [
+   "069-1-101-00-1",
+   "069-1-900-00-1"
+  ],
+  "file": "0309_069-1-900-00-1（基准图）.png",
+  "base_code": "069-1-900-00-1",
+  "thumb_url": "/v1/thumb/069.jpg",
+  "role": [
+   "1"
+  ],
+  "levels": [
+   "B"
+  ],
+  "rights": [
+   "仅内部"
+  ],
+  "sources": [
+   "外部参照",
+   "导入"
+  ],
+  "public_ok": false,
+  "notes": []
+ },
+ "070": {
+  "kuan": "070",
+  "n_images": 10,
+  "n_colorways": 3,
+  "colorways": [
+   "1",
+   "2",
+   "3"
+  ],
+  "places": [
+   "泉州（来源声称）"
+  ],
+  "codes": [
+   "070-1-101-00-1",
+   "070-2-101-00-2",
+   "070-2-900-00-2",
+   "070-3-000-00-1"
+  ],
+  "file": "0311_070-2-101-00-2（基准图）.png",
+  "base_code": "070-2-101-00-2",
+  "thumb_url": "/v1/thumb/070.jpg",
+  "role": [
+   "1",
+   "2"
+  ],
+  "levels": [
+   "B"
+  ],
+  "rights": [
+   "仅内部"
+  ],
+  "sources": [
+   "外部参照",
+   "导入"
+  ],
+  "public_ok": false,
+  "notes": []
+ },
+ "071": {
+  "kuan": "071",
+  "n_images": 4,
+  "n_colorways": 1,
+  "colorways": [
+   "1"
+  ],
+  "places": [
+   "泉州（来源声称）"
+  ],
+  "codes": [
+   "071-1-101-00-1",
+   "071-1-900-00-1"
+  ],
+  "file": "0313_071-1-101-00-1（基准图）.png",
+  "base_code": "071-1-101-00-1",
+  "thumb_url": "/v1/thumb/071.jpg",
+  "role": [
+   "1"
+  ],
+  "levels": [
+   "B"
+  ],
+  "rights": [
+   "仅内部"
+  ],
+  "sources": [
+   "外部参照",
+   "导入"
+  ],
+  "public_ok": false,
+  "notes": []
+ },
+ "073": {
+  "kuan": "073",
+  "n_images": 6,
+  "n_colorways": 1,
+  "colorways": [
+   "1"
+  ],
+  "places": [
+   "泉州（来源声称）"
+  ],
+  "codes": [
+   "073-1-101-00-1",
+   "073-1-900-00-1"
+  ],
+  "file": "0317_073-1-900-00-1_2（基准图）.png",
+  "base_code": "073-1-900-00-1",
+  "thumb_url": "/v1/thumb/073.jpg",
+  "role": [
+   "1"
+  ],
+  "levels": [
+   "B"
+  ],
+  "rights": [
+   "仅内部"
+  ],
+  "sources": [
+   "外部参照",
+   "导入"
+  ],
+  "public_ok": false,
+  "notes": []
+ },
+ "074": {
+  "kuan": "074",
+  "n_images": 2,
+  "n_colorways": 1,
+  "colorways": [
+   "1"
+  ],
+  "places": [
+   "泉州（来源声称）"
+  ],
+  "codes": [
+   "074-1-101-00-1"
+  ],
+  "file": "0318_074-1-101-00-1（基准图）.png",
+  "base_code": "074-1-101-00-1",
+  "thumb_url": "/v1/thumb/074.jpg",
+  "role": [
+   "1"
+  ],
+  "levels": [
+   "B"
+  ],
+  "rights": [
+   "仅内部"
+  ],
+  "sources": [
+   "外部参照"
+  ],
+  "public_ok": false,
+  "notes": []
+ },
+ "075": {
+  "kuan": "075",
+  "n_images": 14,
+  "n_colorways": 1,
+  "colorways": [
+   "1"
+  ],
+  "places": [
+   "泉州（来源声称）"
+  ],
+  "codes": [
+   "075-1-101-00-2",
+   "075-1-900-00-1",
+   "075-1-900-00-2"
+  ],
+  "file": "0324_075-1-900-00-2_4（基准图）.png",
+  "base_code": "075-1-900-00-2",
+  "thumb_url": "/v1/thumb/075.jpg",
+  "role": [
+   "1",
+   "2"
+  ],
+  "levels": [
+   "B"
+  ],
+  "rights": [
+   "仅内部"
+  ],
+  "sources": [
+   "外部参照",
+   "导入"
+  ],
+  "public_ok": false,
+  "notes": []
+ },
+ "077": {
+  "kuan": "077",
+  "n_images": 2,
+  "n_colorways": 1,
+  "colorways": [
+   "1"
+  ],
+  "places": [
+   "泉州（来源声称）"
+  ],
+  "codes": [
+   "077-1-101-00-1"
+  ],
+  "file": "0327_077-1-101-00-1（基准图）.png",
+  "base_code": "077-1-101-00-1",
+  "thumb_url": "/v1/thumb/077.jpg",
+  "role": [
+   "1"
+  ],
+  "levels": [
+   "B"
+  ],
+  "rights": [
+   "仅内部"
+  ],
+  "sources": [
+   "外部参照"
+  ],
+  "public_ok": false,
+  "notes": []
+ },
+ "078": {
+  "kuan": "078",
+  "n_images": 2,
+  "n_colorways": 1,
+  "colorways": [
+   "1"
+  ],
+  "places": [
+   "泉州（来源声称）"
+  ],
+  "codes": [
+   "078-1-101-00-1"
+  ],
+  "file": "0328_078-1-101-00-1（基准图）.png",
+  "base_code": "078-1-101-00-1",
+  "thumb_url": "/v1/thumb/078.jpg",
+  "role": [
+   "1"
+  ],
+  "levels": [
+   "B"
+  ],
+  "rights": [
+   "仅内部"
+  ],
+  "sources": [
+   "外部参照"
+  ],
+  "public_ok": false,
+  "notes": []
+ },
+ "079": {
+  "kuan": "079",
+  "n_images": 4,
+  "n_colorways": 1,
+  "colorways": [
+   "1"
+  ],
+  "places": [
+   "泉州（来源声称）"
+  ],
+  "codes": [
+   "079-1-101-00-1",
+   "079-1-900-00-1"
+  ],
+  "file": "0330_079-1-900-00-1（基准图）.png",
+  "base_code": "079-1-900-00-1",
+  "thumb_url": "/v1/thumb/079.jpg",
+  "role": [
+   "1"
+  ],
+  "levels": [
+   "B"
+  ],
+  "rights": [
+   "仅内部"
+  ],
+  "sources": [
+   "外部参照",
+   "导入"
+  ],
+  "public_ok": false,
+  "notes": []
+ },
+ "080": {
+  "kuan": "080",
+  "n_images": 11,
+  "n_colorways": 3,
+  "colorways": [
+   "1",
+   "2",
+   "3"
+  ],
+  "places": [
+   "泉州（来源声称）"
+  ],
+  "codes": [
+   "080-1-101-00-1",
+   "080-1-900-00-1",
+   "080-2-101-00-1",
+   "080-2-900-00-1",
+   "080-3-000-00-1"
+  ],
+  "file": "0599_242-04（清洗前）_quad_3.png",
+  "base_code": "080-3-000-00-1",
+  "thumb_url": "/v1/thumb/080.jpg",
+  "role": [
+   "1"
+  ],
+  "levels": [
+   "B"
+  ],
+  "rights": [
+   "仅内部"
+  ],
+  "sources": [
+   "外部参照",
+   "导入"
+  ],
+  "public_ok": false,
+  "notes": []
+ },
+ "081": {
+  "kuan": "081",
+  "n_images": 4,
+  "n_colorways": 1,
+  "colorways": [
+   "1"
+  ],
+  "places": [
+   "泉州（来源声称）"
+  ],
+  "codes": [
+   "081-1-101-00-1",
+   "081-1-900-00-1"
+  ],
+  "file": "0335_081-1-101-00-1（基准图）.png",
+  "base_code": "081-1-101-00-1",
+  "thumb_url": "/v1/thumb/081.jpg",
+  "role": [
+   "1"
+  ],
+  "levels": [
+   "B"
+  ],
+  "rights": [
+   "仅内部"
+  ],
+  "sources": [
+   "外部参照",
+   "导入"
+  ],
+  "public_ok": false,
+  "notes": []
+ },
+ "082": {
+  "kuan": "082",
+  "n_images": 4,
+  "n_colorways": 1,
+  "colorways": [
+   "1"
+  ],
+  "places": [
+   "泉州（来源声称）"
+  ],
+  "codes": [
+   "082-1-101-00-1",
+   "082-1-900-00-1"
+  ],
+  "file": "0338_082-1-900-00-1（基准图）.png",
+  "base_code": "082-1-900-00-1",
+  "thumb_url": "/v1/thumb/082.jpg",
+  "role": [
+   "1"
+  ],
+  "levels": [
+   "B"
+  ],
+  "rights": [
+   "仅内部"
+  ],
+  "sources": [
+   "外部参照",
+   "导入"
+  ],
+  "public_ok": false,
+  "notes": []
+ },
+ "083": {
+  "kuan": "083",
+  "n_images": 6,
+  "n_colorways": 1,
+  "colorways": [
+   "1"
+  ],
+  "places": [
+   "陈慈黉故居（来源声称）"
+  ],
+  "codes": [
+   "083-1-000-00-1",
+   "083-1-104-00-1",
+   "083-1-900-00-1"
+  ],
+  "file": "0340_083-1-900-00-1（基准图）.png",
+  "base_code": "083-1-900-00-1",
+  "thumb_url": "/v1/thumb/083.jpg",
+  "role": [
+   "1"
+  ],
+  "levels": [
+   "B"
+  ],
+  "rights": [
+   "仅内部"
+  ],
+  "sources": [
+   "外部参照",
+   "导入"
+  ],
+  "public_ok": false,
+  "notes": []
+ },
+ "084": {
+  "kuan": "084",
+  "n_images": 6,
+  "n_colorways": 1,
+  "colorways": [
+   "1"
+  ],
+  "places": [
+   "陈慈黉故居（来源声称）"
+  ],
+  "codes": [
+   "084-1-000-00-1",
+   "084-1-104-00-1"
+  ],
+  "file": "0341_084-1-104-00-1（基准图）.jpg",
+  "base_code": "084-1-104-00-1",
+  "thumb_url": "/v1/thumb/084.jpg",
+  "role": [
+   "1"
+  ],
+  "levels": [
+   "B"
+  ],
+  "rights": [
+   "仅内部"
+  ],
+  "sources": [
+   "外部参照",
+   "导入"
+  ],
+  "public_ok": false,
+  "notes": []
+ },
+ "085": {
+  "kuan": "085",
+  "n_images": 6,
+  "n_colorways": 1,
+  "colorways": [
+   "1"
+  ],
+  "places": [
+   "陈慈黉故居（来源声称）"
+  ],
+  "codes": [
+   "085-1-000-00-1",
+   "085-1-104-00-1"
+  ],
+  "file": "0342_085-1-104-00-1（基准图）.jpg",
+  "base_code": "085-1-104-00-1",
+  "thumb_url": "/v1/thumb/085.jpg",
+  "role": [
+   "1"
+  ],
+  "levels": [
+   "B"
+  ],
+  "rights": [
+   "仅内部"
+  ],
+  "sources": [
+   "外部参照",
+   "导入"
+  ],
+  "public_ok": false,
+  "notes": []
+ },
+ "086": {
+  "kuan": "086",
+  "n_images": 2,
+  "n_colorways": 1,
+  "colorways": [
+   "1"
+  ],
+  "places": [
+   "陈慈黉故居（来源声称）"
+  ],
+  "codes": [
+   "086-1-104-00-1"
+  ],
+  "file": "0343_086-1-104-00-1（基准图）.jpg",
+  "base_code": "086-1-104-00-1",
+  "thumb_url": "/v1/thumb/086.jpg",
+  "role": [
+   "1"
+  ],
+  "levels": [
+   "B"
+  ],
+  "rights": [
+   "仅内部"
+  ],
+  "sources": [
+   "外部参照"
+  ],
+  "public_ok": false,
+  "notes": []
+ },
+ "087": {
+  "kuan": "087",
+  "n_images": 8,
+  "n_colorways": 1,
+  "colorways": [
+   "1"
+  ],
+  "places": [
+   "陈慈黉故居（来源声称）",
+   "厦门（来源声称）"
+  ],
+  "codes": [
+   "087-1-102-00-1",
+   "087-1-104-00-1",
+   "087-1-900-00-1"
+  ],
+  "file": "0345_087-1-102-00-1_2（（基准图））.png",
+  "base_code": "087-1-102-00-1",
+  "thumb_url": "/v1/thumb/087.jpg",
+  "role": [
+   "1"
+  ],
+  "levels": [
+   "B"
+  ],
+  "rights": [
+   "仅内部"
+  ],
+  "sources": [
+   "外部参照",
+   "导入"
+  ],
+  "public_ok": false,
+  "notes": []
+ },
+ "091": {
+  "kuan": "091",
+  "n_images": 6,
+  "n_colorways": 2,
+  "colorways": [
+   "1",
+   "2"
+  ],
+  "places": [
+   "陈慈黉故居（来源声称）"
+  ],
+  "codes": [
+   "091-1-104-00-1",
+   "091-2-000-00-1"
+  ],
+  "file": "0348_091-1-104-00-1（基准图）.png",
+  "base_code": "091-1-104-00-1",
+  "thumb_url": "/v1/thumb/091.jpg",
+  "role": [
+   "1"
+  ],
+  "levels": [
+   "B"
+  ],
+  "rights": [
+   "仅内部"
+  ],
+  "sources": [
+   "外部参照",
+   "导入"
+  ],
+  "public_ok": false,
+  "notes": []
+ },
+ "092": {
+  "kuan": "092",
+  "n_images": 2,
+  "n_colorways": 1,
+  "colorways": [
+   "1"
+  ],
+  "places": [
+   "厦门（来源声称）"
+  ],
+  "codes": [
+   "092-1-102-00-2"
+  ],
+  "file": "0349_092-1-102-00-2（基准图）.png",
+  "base_code": "092-1-102-00-2",
+  "thumb_url": "/v1/thumb/092.jpg",
+  "role": [
+   "2"
+  ],
+  "levels": [
+   "B"
+  ],
+  "rights": [
+   "仅内部"
+  ],
+  "sources": [
+   "外部参照"
+  ],
+  "public_ok": false,
+  "notes": []
+ },
+ "093": {
+  "kuan": "093",
+  "n_images": 2,
+  "n_colorways": 1,
+  "colorways": [
+   "1"
+  ],
+  "places": [
+   "厦门（来源声称）"
+  ],
+  "codes": [
+   "093-1-102-00-0"
+  ],
+  "file": "0350_093-1-102-00-0（基准图）.png",
+  "base_code": "093-1-102-00-0",
+  "thumb_url": "/v1/thumb/093.jpg",
+  "role": [
+   "0"
+  ],
+  "levels": [
+   "B"
+  ],
+  "rights": [
+   "仅内部"
+  ],
+  "sources": [
+   "外部参照"
+  ],
+  "public_ok": false,
+  "notes": []
+ },
+ "094": {
+  "kuan": "094",
+  "n_images": 4,
+  "n_colorways": 1,
+  "colorways": [
+   "1"
+  ],
+  "places": [
+   "厦门（来源声称）"
+  ],
+  "codes": [
+   "094-1-102-00-1",
+   "094-1-900-00-1"
+  ],
+  "file": "0351_094-1-102-00-1（基准图）.png",
+  "base_code": "094-1-102-00-1",
+  "thumb_url": "/v1/thumb/094.jpg",
+  "role": [
+   "1"
+  ],
+  "levels": [
+   "B"
+  ],
+  "rights": [
+   "仅内部"
+  ],
+  "sources": [
+   "外部参照",
+   "导入"
+  ],
+  "public_ok": false,
+  "notes": []
+ },
+ "095": {
+  "kuan": "095",
+  "n_images": 2,
+  "n_colorways": 1,
+  "colorways": [
+   "1"
+  ],
+  "places": [
+   "厦门（来源声称）"
+  ],
+  "codes": [
+   "095-1-102-00-0"
+  ],
+  "file": "0353_095-1-102-00-0（基准图）.png",
+  "base_code": "095-1-102-00-0",
+  "thumb_url": "/v1/thumb/095.jpg",
+  "role": [
+   "0"
+  ],
+  "levels": [
+   "B"
+  ],
+  "rights": [
+   "仅内部"
+  ],
+  "sources": [
+   "外部参照"
+  ],
+  "public_ok": false,
+  "notes": []
+ },
+ "096": {
+  "kuan": "096",
+  "n_images": 2,
+  "n_colorways": 1,
+  "colorways": [
+   "1"
+  ],
+  "places": [
+   "厦门（来源声称）"
+  ],
+  "codes": [
+   "096-1-102-00-0"
+  ],
+  "file": "0354_096-1-102-00-0（基准图）.png",
+  "base_code": "096-1-102-00-0",
+  "thumb_url": "/v1/thumb/096.jpg",
+  "role": [
+   "0"
+  ],
+  "levels": [
+   "B"
+  ],
+  "rights": [
+   "仅内部"
+  ],
+  "sources": [
+   "外部参照"
+  ],
+  "public_ok": false,
+  "notes": []
+ },
+ "097": {
+  "kuan": "097",
+  "n_images": 2,
+  "n_colorways": 1,
+  "colorways": [
+   "1"
+  ],
+  "places": [
+   "厦门（来源声称）"
+  ],
+  "codes": [
+   "097-1-102-00-0"
+  ],
+  "file": "0355_097-1-102-00-0（基准图）.png",
+  "base_code": "097-1-102-00-0",
+  "thumb_url": "/v1/thumb/097.jpg",
+  "role": [
+   "0"
+  ],
+  "levels": [
+   "B"
+  ],
+  "rights": [
+   "仅内部"
+  ],
+  "sources": [
+   "外部参照"
+  ],
+  "public_ok": false,
+  "notes": []
+ },
+ "098": {
+  "kuan": "098",
+  "n_images": 2,
+  "n_colorways": 1,
+  "colorways": [
+   "1"
+  ],
+  "places": [
+   "中山路（来源声称）"
+  ],
+  "codes": [
+   "098-1-103-00-1"
+  ],
+  "file": "0356_098-1-103-00-1（基准图）.png",
+  "base_code": "098-1-103-00-1",
+  "thumb_url": "/v1/thumb/098.jpg",
+  "role": [
+   "1"
+  ],
+  "levels": [
+   "B"
+  ],
+  "rights": [
+   "仅内部"
+  ],
+  "sources": [
+   "外部参照"
+  ],
+  "public_ok": false,
+  "notes": []
+ },
+ "099": {
+  "kuan": "099",
+  "n_images": 2,
+  "n_colorways": 1,
+  "colorways": [
+   "1"
+  ],
+  "places": [
+   "中山路（来源声称）"
+  ],
+  "codes": [
+   "099-1-103-00-1"
+  ],
+  "file": "0357_099-1-103-00-1（基准图）.png",
+  "base_code": "099-1-103-00-1",
+  "thumb_url": "/v1/thumb/099.jpg",
+  "role": [
+   "1"
+  ],
+  "levels": [
+   "B"
+  ],
+  "rights": [
+   "仅内部"
+  ],
+  "sources": [
+   "外部参照"
+  ],
+  "public_ok": false,
+  "notes": []
+ },
+ "100": {
+  "kuan": "100",
+  "n_images": 2,
+  "n_colorways": 1,
+  "colorways": [
+   "1"
+  ],
+  "places": [
+   "中山路（来源声称）"
+  ],
+  "codes": [
+   "100-1-103-00-1"
+  ],
+  "file": "0358_100-1-103-00-1（基准图）.png",
+  "base_code": "100-1-103-00-1",
+  "thumb_url": "/v1/thumb/100.jpg",
+  "role": [
+   "1"
+  ],
+  "levels": [
+   "B"
+  ],
+  "rights": [
+   "仅内部"
+  ],
+  "sources": [
+   "外部参照"
+  ],
+  "public_ok": false,
+  "notes": []
+ },
+ "101": {
+  "kuan": "101",
+  "n_images": 2,
+  "n_colorways": 1,
+  "colorways": [
+   "1"
+  ],
+  "places": [
+   "中山路（来源声称）"
+  ],
+  "codes": [
+   "101-1-103-00-1"
+  ],
+  "file": "0359_101-1-103-00-1（基准图）.png",
+  "base_code": "101-1-103-00-1",
+  "thumb_url": "/v1/thumb/101.jpg",
+  "role": [
+   "1"
+  ],
+  "levels": [
+   "B"
+  ],
+  "rights": [
+   "仅内部"
+  ],
+  "sources": [
+   "外部参照"
+  ],
+  "public_ok": false,
+  "notes": []
+ },
+ "102": {
+  "kuan": "102",
+  "n_images": 2,
+  "n_colorways": 1,
+  "colorways": [
+   "1"
+  ],
+  "places": [
+   "中山路（来源声称）"
+  ],
+  "codes": [
+   "102-1-103-00-1"
+  ],
+  "file": "0360_102-1-103-00-1（基准图）.png",
+  "base_code": "102-1-103-00-1",
+  "thumb_url": "/v1/thumb/102.jpg",
+  "role": [
+   "1"
+  ],
+  "levels": [
+   "B"
+  ],
+  "rights": [
+   "仅内部"
+  ],
+  "sources": [
+   "外部参照"
+  ],
+  "public_ok": false,
+  "notes": []
+ },
+ "105": {
+  "kuan": "105",
+  "n_images": 2,
+  "n_colorways": 1,
+  "colorways": [
+   "1"
+  ],
+  "places": [
+   "中山路（来源声称）"
+  ],
+  "codes": [
+   "105-1-103-00-1"
+  ],
+  "file": "0361_105-1-103-00-1（基准图）.png",
+  "base_code": "105-1-103-00-1",
+  "thumb_url": "/v1/thumb/105.jpg",
+  "role": [
+   "1"
+  ],
+  "levels": [
+   "B"
+  ],
+  "rights": [
+   "仅内部"
+  ],
+  "sources": [
+   "外部参照"
+  ],
+  "public_ok": false,
+  "notes": []
+ },
+ "106": {
+  "kuan": "106",
+  "n_images": 2,
+  "n_colorways": 1,
+  "colorways": [
+   "1"
+  ],
+  "places": [
+   "中山路（来源声称）"
+  ],
+  "codes": [
+   "106-1-103-00-0"
+  ],
+  "file": "0362_106-1-103-00-0（基准图）.png",
+  "base_code": "106-1-103-00-0",
+  "thumb_url": "/v1/thumb/106.jpg",
+  "role": [
+   "0"
+  ],
+  "levels": [
+   "B"
+  ],
+  "rights": [
+   "仅内部"
+  ],
+  "sources": [
+   "外部参照"
+  ],
+  "public_ok": false,
+  "notes": []
+ },
+ "108": {
+  "kuan": "108",
+  "n_images": 4,
+  "n_colorways": 1,
+  "colorways": [
+   "1"
+  ],
+  "places": [
+   "晋江金井·塘东村中西区95号",
+   "中山路（来源声称）"
+  ],
+  "codes": [
+   "108-1-018-00-0",
+   "108-1-103-00-1"
+  ],
+  "file": "0363_108-1-018-00-0（基准图）.png",
+  "base_code": "108-1-018-00-0",
+  "thumb_url": "/v1/thumb/108.jpg",
+  "role": [
+   "0",
+   "1"
+  ],
+  "levels": [
+   "A",
+   "B"
+  ],
+  "rights": [
+   "仅内部",
+   "可公开"
+  ],
+  "sources": [
+   "外部参照",
+   "导入",
+   "自采"
+  ],
+  "public_ok": false,
+  "notes": []
+ },
+ "109": {
+  "kuan": "109",
+  "n_images": 5,
+  "n_colorways": 3,
+  "colorways": [
+   "1",
+   "2",
+   "3"
+  ],
+  "places": [
+   "陈慈黉故居（来源声称）"
+  ],
+  "codes": [
+   "109-1-104-00-1",
+   "109-2-900-00-1",
+   "109-3-000-00-1"
+  ],
+  "file": "0367_IMG_20261016_094202（基准图）.jpg",
+  "base_code": "109-3-000-00-1",
+  "thumb_url": "/v1/thumb/109.jpg",
+  "role": [
+   "1"
+  ],
+  "levels": [
+   "B"
+  ],
+  "rights": [
+   "仅内部"
+  ],
+  "sources": [
+   "外部参照"
+  ],
+  "public_ok": false,
+  "notes": []
+ },
+ "110": {
+  "kuan": "110",
+  "n_images": 2,
+  "n_colorways": 1,
+  "colorways": [
+   "1"
+  ],
+  "places": [
+   "陈慈黉故居（来源声称）"
+  ],
+  "codes": [
+   "110-1-104-00-1"
+  ],
+  "file": "0368_110-1-104-00-1（基准图）.png",
+  "base_code": "110-1-104-00-1",
+  "thumb_url": "/v1/thumb/110.jpg",
+  "role": [
+   "1"
+  ],
+  "levels": [
+   "B"
+  ],
+  "rights": [
+   "仅内部"
+  ],
+  "sources": [
+   "外部参照"
+  ],
+  "public_ok": false,
+  "notes": []
+ },
+ "111": {
+  "kuan": "111",
+  "n_images": 2,
+  "n_colorways": 1,
+  "colorways": [
+   "1"
+  ],
+  "places": [
+   "陈慈黉故居（来源声称）"
+  ],
+  "codes": [
+   "111-1-104-00-1"
+  ],
+  "file": "0369_111-1-104-00-1（基准图）.png",
+  "base_code": "111-1-104-00-1",
+  "thumb_url": "/v1/thumb/111.jpg",
+  "role": [
+   "1"
+  ],
+  "levels": [
+   "B"
+  ],
+  "rights": [
+   "仅内部"
+  ],
+  "sources": [
+   "外部参照"
+  ],
+  "public_ok": false,
+  "notes": []
+ },
+ "112": {
+  "kuan": "112",
+  "n_images": 2,
+  "n_colorways": 1,
+  "colorways": [
+   "1"
+  ],
+  "places": [
+   "陈慈黉故居（来源声称）"
+  ],
+  "codes": [
+   "112-1-104-00-1"
+  ],
+  "file": "0370_112-1-104-00-1（基准图）.png",
+  "base_code": "112-1-104-00-1",
+  "thumb_url": "/v1/thumb/112.jpg",
+  "role": [
+   "1"
+  ],
+  "levels": [
+   "B"
+  ],
+  "rights": [
+   "仅内部"
+  ],
+  "sources": [
+   "外部参照"
+  ],
+  "public_ok": false,
+  "notes": []
+ },
+ "113": {
+  "kuan": "113",
+  "n_images": 2,
+  "n_colorways": 1,
+  "colorways": [
+   "1"
+  ],
+  "places": [
+   "陈慈黉故居（来源声称）"
+  ],
+  "codes": [
+   "113-1-104-00-1"
+  ],
+  "file": "0371_113-1-104-00-1（基准图）.png",
+  "base_code": "113-1-104-00-1",
+  "thumb_url": "/v1/thumb/113.jpg",
+  "role": [
+   "1"
+  ],
+  "levels": [
+   "B"
+  ],
+  "rights": [
+   "仅内部"
+  ],
+  "sources": [
+   "外部参照"
+  ],
+  "public_ok": false,
+  "notes": []
+ },
+ "114": {
+  "kuan": "114",
+  "n_images": 2,
+  "n_colorways": 1,
+  "colorways": [
+   "1"
+  ],
+  "places": [
+   "陈慈黉故居（来源声称）"
+  ],
+  "codes": [
+   "114-1-104-00-1"
+  ],
+  "file": "0372_114-1-104-00-1（基准图）.png",
+  "base_code": "114-1-104-00-1",
+  "thumb_url": "/v1/thumb/114.jpg",
+  "role": [
+   "1"
+  ],
+  "levels": [
+   "B"
+  ],
+  "rights": [
+   "仅内部"
+  ],
+  "sources": [
+   "外部参照"
+  ],
+  "public_ok": false,
+  "notes": []
+ },
+ "115": {
+  "kuan": "115",
+  "n_images": 2,
+  "n_colorways": 1,
+  "colorways": [
+   "1"
+  ],
+  "places": [
+   "陈慈黉故居（来源声称）"
+  ],
+  "codes": [
+   "115-1-104-00-1"
+  ],
+  "file": "0373_115-1-104-00-1（基准图）.png",
+  "base_code": "115-1-104-00-1",
+  "thumb_url": "/v1/thumb/115.jpg",
+  "role": [
+   "1"
+  ],
+  "levels": [
+   "B"
+  ],
+  "rights": [
+   "仅内部"
+  ],
+  "sources": [
+   "外部参照"
+  ],
+  "public_ok": false,
+  "notes": []
+ },
+ "116": {
+  "kuan": "116",
+  "n_images": 2,
+  "n_colorways": 1,
+  "colorways": [
+   "1"
+  ],
+  "places": [
+   "陈慈黉故居（来源声称）"
+  ],
+  "codes": [
+   "116-1-104-00-1"
+  ],
+  "file": "0374_116-1-104-00-1（基准图）.png",
+  "base_code": "116-1-104-00-1",
+  "thumb_url": "/v1/thumb/116.jpg",
+  "role": [
+   "1"
+  ],
+  "levels": [
+   "B"
+  ],
+  "rights": [
+   "仅内部"
+  ],
+  "sources": [
+   "外部参照"
+  ],
+  "public_ok": false,
+  "notes": []
+ },
+ "117": {
+  "kuan": "117",
+  "n_images": 2,
+  "n_colorways": 1,
+  "colorways": [
+   "1"
+  ],
+  "places": [
+   "陈慈黉故居（来源声称）"
+  ],
+  "codes": [
+   "117-1-104-00-1"
+  ],
+  "file": "0375_117-1-104-00-1（基准图）.png",
+  "base_code": "117-1-104-00-1",
+  "thumb_url": "/v1/thumb/117.jpg",
+  "role": [
+   "1"
+  ],
+  "levels": [
+   "B"
+  ],
+  "rights": [
+   "仅内部"
+  ],
+  "sources": [
+   "外部参照"
+  ],
+  "public_ok": false,
+  "notes": []
+ },
+ "118": {
+  "kuan": "118",
+  "n_images": 2,
+  "n_colorways": 1,
+  "colorways": [
+   "1"
+  ],
+  "places": [
+   "槟城（来源声称）"
+  ],
+  "codes": [
+   "118-1-105-00-1"
+  ],
+  "file": "0376_118-1-105-00-1（基准图）.png",
+  "base_code": "118-1-105-00-1",
+  "thumb_url": "/v1/thumb/118.jpg",
+  "role": [
+   "1"
+  ],
+  "levels": [
+   "B"
+  ],
+  "rights": [
+   "仅内部"
+  ],
+  "sources": [
+   "外部参照"
+  ],
+  "public_ok": false,
+  "notes": []
+ },
+ "119": {
+  "kuan": "119",
+  "n_images": 2,
+  "n_colorways": 1,
+  "colorways": [
+   "1"
+  ],
+  "places": [
+   "槟城（来源声称）"
+  ],
+  "codes": [
+   "119-1-105-00-1"
+  ],
+  "file": "0377_119-1-105-00-1（基准图）.png",
+  "base_code": "119-1-105-00-1",
+  "thumb_url": "/v1/thumb/119.jpg",
+  "role": [
+   "1"
+  ],
+  "levels": [
+   "B"
+  ],
+  "rights": [
+   "仅内部"
+  ],
+  "sources": [
+   "外部参照"
+  ],
+  "public_ok": false,
+  "notes": []
+ },
+ "120": {
+  "kuan": "120",
+  "n_images": 2,
+  "n_colorways": 1,
+  "colorways": [
+   "1"
+  ],
+  "places": [
+   "槟城（来源声称）"
+  ],
+  "codes": [
+   "120-1-105-00-1"
+  ],
+  "file": "0378_120-1-105-00-1（基准图）.jpg",
+  "base_code": "120-1-105-00-1",
+  "thumb_url": "/v1/thumb/120.jpg",
+  "role": [
+   "1"
+  ],
+  "levels": [
+   "B"
+  ],
+  "rights": [
+   "仅内部"
+  ],
+  "sources": [
+   "外部参照"
+  ],
+  "public_ok": false,
+  "notes": []
+ },
+ "121": {
+  "kuan": "121",
+  "n_images": 2,
+  "n_colorways": 1,
+  "colorways": [
+   "1"
+  ],
+  "places": [
+   "槟城（来源声称）"
+  ],
+  "codes": [
+   "121-1-105-00-1"
+  ],
+  "file": "0379_121-1-105-00-1（基准图）.png",
+  "base_code": "121-1-105-00-1",
+  "thumb_url": "/v1/thumb/121.jpg",
+  "role": [
+   "1"
+  ],
+  "levels": [
+   "B"
+  ],
+  "rights": [
+   "仅内部"
+  ],
+  "sources": [
+   "外部参照"
+  ],
+  "public_ok": false,
+  "notes": []
+ },
+ "122": {
+  "kuan": "122",
+  "n_images": 2,
+  "n_colorways": 1,
+  "colorways": [
+   "1"
+  ],
+  "places": [
+   "槟城（来源声称）"
+  ],
+  "codes": [
+   "122-1-105-00-1"
+  ],
+  "file": "0380_122-1-105-00-1（基准图）.png",
+  "base_code": "122-1-105-00-1",
+  "thumb_url": "/v1/thumb/122.jpg",
+  "role": [
+   "1"
+  ],
+  "levels": [
+   "B"
+  ],
+  "rights": [
+   "仅内部"
+  ],
+  "sources": [
+   "外部参照"
+  ],
+  "public_ok": false,
+  "notes": []
+ },
+ "123": {
+  "kuan": "123",
+  "n_images": 2,
+  "n_colorways": 1,
+  "colorways": [
+   "1"
+  ],
+  "places": [
+   "槟城（来源声称）"
+  ],
+  "codes": [
+   "123-1-105-00-1"
+  ],
+  "file": "0381_123-1-105-00-1（基准图）.png",
+  "base_code": "123-1-105-00-1",
+  "thumb_url": "/v1/thumb/123.jpg",
+  "role": [
+   "1"
+  ],
+  "levels": [
+   "B"
+  ],
+  "rights": [
+   "仅内部"
+  ],
+  "sources": [
+   "外部参照"
+  ],
+  "public_ok": false,
+  "notes": []
+ },
+ "124": {
+  "kuan": "124",
+  "n_images": 2,
+  "n_colorways": 1,
+  "colorways": [
+   "1"
+  ],
+  "places": [
+   "槟城（来源声称）"
+  ],
+  "codes": [
+   "124-1-105-00-1"
+  ],
+  "file": "0382_124-1-105-00-1（基准图）.jpg",
+  "base_code": "124-1-105-00-1",
+  "thumb_url": "/v1/thumb/124.jpg",
+  "role": [
+   "1"
+  ],
+  "levels": [
+   "B"
+  ],
+  "rights": [
+   "仅内部"
+  ],
+  "sources": [
+   "外部参照"
+  ],
+  "public_ok": false,
+  "notes": []
+ },
+ "125": {
+  "kuan": "125",
+  "n_images": 2,
+  "n_colorways": 1,
+  "colorways": [
+   "1"
+  ],
+  "places": [
+   "槟城（来源声称）"
+  ],
+  "codes": [
+   "125-1-105-00-2"
+  ],
+  "file": "0383_125-1-105-00-2（基准图）.png",
+  "base_code": "125-1-105-00-2",
+  "thumb_url": "/v1/thumb/125.jpg",
+  "role": [
+   "2"
+  ],
+  "levels": [
+   "B"
+  ],
+  "rights": [
+   "仅内部"
+  ],
+  "sources": [
+   "外部参照"
+  ],
+  "public_ok": false,
+  "notes": []
+ },
+ "126": {
+  "kuan": "126",
+  "n_images": 2,
+  "n_colorways": 1,
+  "colorways": [
+   "1"
+  ],
+  "places": [
+   "槟城（来源声称）"
+  ],
+  "codes": [
+   "126-1-105-00-2"
+  ],
+  "file": "0384_126-1-105-00-2（基准图）.jpg",
+  "base_code": "126-1-105-00-2",
+  "thumb_url": "/v1/thumb/126.jpg",
+  "role": [
+   "2"
+  ],
+  "levels": [
+   "B"
+  ],
+  "rights": [
+   "仅内部"
+  ],
+  "sources": [
+   "外部参照"
+  ],
+  "public_ok": false,
+  "notes": []
+ },
+ "127": {
+  "kuan": "127",
+  "n_images": 2,
+  "n_colorways": 1,
+  "colorways": [
+   "1"
+  ],
+  "places": [],
+  "codes": [
+   "127-1-900-00-1"
+  ],
+  "file": "0385_127-1-900-00-1（基准图）.png",
+  "base_code": "127-1-900-00-1",
+  "thumb_url": "/v1/thumb/127.jpg",
+  "role": [
+   "1"
+  ],
+  "levels": [
+   "B"
+  ],
+  "rights": [
+   "仅内部"
+  ],
+  "sources": [
+   "外部参照"
+  ],
+  "public_ok": false,
+  "notes": []
+ },
+ "128": {
+  "kuan": "128",
+  "n_images": 2,
+  "n_colorways": 1,
+  "colorways": [
+   "1"
+  ],
+  "places": [],
+  "codes": [
+   "128-1-900-00-2"
+  ],
+  "file": "0386_128-1-900-00-2（基准图）.png",
+  "base_code": "128-1-900-00-2",
+  "thumb_url": "/v1/thumb/128.jpg",
+  "role": [
+   "2"
+  ],
+  "levels": [
+   "B"
+  ],
+  "rights": [
+   "仅内部"
+  ],
+  "sources": [
+   "外部参照"
+  ],
+  "public_ok": false,
+  "notes": []
+ },
+ "129": {
+  "kuan": "129",
+  "n_images": 2,
+  "n_colorways": 1,
+  "colorways": [
+   "1"
+  ],
+  "places": [],
+  "codes": [
+   "129-1-900-00-1"
+  ],
+  "file": "0387_129-1-900-00-1（基准图）.png",
+  "base_code": "129-1-900-00-1",
+  "thumb_url": "/v1/thumb/129.jpg",
+  "role": [
+   "1"
+  ],
+  "levels": [
+   "B"
+  ],
+  "rights": [
+   "仅内部"
+  ],
+  "sources": [
+   "外部参照"
+  ],
+  "public_ok": false,
+  "notes": []
+ },
+ "130": {
+  "kuan": "130",
+  "n_images": 2,
+  "n_colorways": 1,
+  "colorways": [
+   "1"
+  ],
+  "places": [],
+  "codes": [
+   "130-1-900-00-1"
+  ],
+  "file": "0388_130-1-900-00-1（基准图）.png",
+  "base_code": "130-1-900-00-1",
+  "thumb_url": "/v1/thumb/130.jpg",
+  "role": [
+   "1"
+  ],
+  "levels": [
+   "B"
+  ],
+  "rights": [
+   "仅内部"
+  ],
+  "sources": [
+   "外部参照"
+  ],
+  "public_ok": false,
+  "notes": []
+ },
+ "131": {
+  "kuan": "131",
+  "n_images": 2,
+  "n_colorways": 1,
+  "colorways": [
+   "1"
+  ],
+  "places": [],
+  "codes": [
+   "131-1-900-00-1"
+  ],
+  "file": "0389_131-1-900-00-1（基准图）.png",
+  "base_code": "131-1-900-00-1",
+  "thumb_url": "/v1/thumb/131.jpg",
+  "role": [
+   "1"
+  ],
+  "levels": [
+   "B"
+  ],
+  "rights": [
+   "仅内部"
+  ],
+  "sources": [
+   "外部参照"
+  ],
+  "public_ok": false,
+  "notes": []
+ },
+ "132": {
+  "kuan": "132",
+  "n_images": 2,
+  "n_colorways": 1,
+  "colorways": [
+   "1"
+  ],
+  "places": [],
+  "codes": [
+   "132-1-900-00-1"
+  ],
+  "file": "0390_132-1-900-00-1（基准图）.png",
+  "base_code": "132-1-900-00-1",
+  "thumb_url": "/v1/thumb/132.jpg",
+  "role": [
+   "1"
+  ],
+  "levels": [
+   "B"
+  ],
+  "rights": [
+   "仅内部"
+  ],
+  "sources": [
+   "外部参照"
+  ],
+  "public_ok": false,
+  "notes": []
+ },
+ "133": {
+  "kuan": "133",
+  "n_images": 2,
+  "n_colorways": 1,
+  "colorways": [
+   "1"
+  ],
+  "places": [],
+  "codes": [
+   "133-1-900-00-1"
+  ],
+  "file": "0391_133-1-900-00-1（基准图）.png",
+  "base_code": "133-1-900-00-1",
+  "thumb_url": "/v1/thumb/133.jpg",
+  "role": [
+   "1"
+  ],
+  "levels": [
+   "B"
+  ],
+  "rights": [
+   "仅内部"
+  ],
+  "sources": [
+   "外部参照"
+  ],
+  "public_ok": false,
+  "notes": []
+ },
+ "134": {
+  "kuan": "134",
+  "n_images": 2,
+  "n_colorways": 1,
+  "colorways": [
+   "1"
+  ],
+  "places": [],
+  "codes": [
+   "134-1-900-00-1"
+  ],
+  "file": "0392_134-1-900-00-1（基准图）.png",
+  "base_code": "134-1-900-00-1",
+  "thumb_url": "/v1/thumb/134.jpg",
+  "role": [
+   "1"
+  ],
+  "levels": [
+   "B"
+  ],
+  "rights": [
+   "仅内部"
+  ],
+  "sources": [
+   "外部参照"
+  ],
+  "public_ok": false,
+  "notes": []
+ },
+ "135": {
+  "kuan": "135",
+  "n_images": 2,
+  "n_colorways": 1,
+  "colorways": [
+   "1"
+  ],
+  "places": [],
+  "codes": [
+   "135-1-900-00-1"
+  ],
+  "file": "0393_135-1-900-00-1（基准图）.png",
+  "base_code": "135-1-900-00-1",
+  "thumb_url": "/v1/thumb/135.jpg",
+  "role": [
+   "1"
+  ],
+  "levels": [
+   "B"
+  ],
+  "rights": [
+   "仅内部"
+  ],
+  "sources": [
+   "外部参照"
+  ],
+  "public_ok": false,
+  "notes": []
+ },
+ "137": {
+  "kuan": "137",
+  "n_images": 2,
+  "n_colorways": 1,
+  "colorways": [
+   "1"
+  ],
+  "places": [],
+  "codes": [
+   "137-1-900-00-1"
+  ],
+  "file": "0394_137-1-900-00-1（基准图）.png",
+  "base_code": "137-1-900-00-1",
+  "thumb_url": "/v1/thumb/137.jpg",
+  "role": [
+   "1"
+  ],
+  "levels": [
+   "B"
+  ],
+  "rights": [
+   "仅内部"
+  ],
+  "sources": [
+   "外部参照"
+  ],
+  "public_ok": false,
+  "notes": []
+ },
+ "138": {
+  "kuan": "138",
+  "n_images": 2,
+  "n_colorways": 1,
+  "colorways": [
+   "1"
+  ],
+  "places": [],
+  "codes": [
+   "138-1-900-00-1"
+  ],
+  "file": "0395_138-1-900-00-1（基准图）.png",
+  "base_code": "138-1-900-00-1",
+  "thumb_url": "/v1/thumb/138.jpg",
+  "role": [
+   "1"
+  ],
+  "levels": [
+   "B"
+  ],
+  "rights": [
+   "仅内部"
+  ],
+  "sources": [
+   "外部参照"
+  ],
+  "public_ok": false,
+  "notes": []
+ },
+ "139": {
+  "kuan": "139",
+  "n_images": 2,
+  "n_colorways": 1,
+  "colorways": [
+   "1"
+  ],
+  "places": [],
+  "codes": [
+   "139-1-900-00-1"
+  ],
+  "file": "0396_139-1-900-00-1（基准图）.png",
+  "base_code": "139-1-900-00-1",
+  "thumb_url": "/v1/thumb/139.jpg",
+  "role": [
+   "1"
+  ],
+  "levels": [
+   "B"
+  ],
+  "rights": [
+   "仅内部"
+  ],
+  "sources": [
+   "外部参照"
+  ],
+  "public_ok": false,
+  "notes": []
+ },
+ "140": {
+  "kuan": "140",
+  "n_images": 2,
+  "n_colorways": 1,
+  "colorways": [
+   "1"
+  ],
+  "places": [],
+  "codes": [
+   "140-1-900-00-1"
+  ],
+  "file": "0397_140-1-900-00-1（基准图）.png",
+  "base_code": "140-1-900-00-1",
+  "thumb_url": "/v1/thumb/140.jpg",
+  "role": [
+   "1"
+  ],
+  "levels": [
+   "B"
+  ],
+  "rights": [
+   "仅内部"
+  ],
+  "sources": [
+   "外部参照"
+  ],
+  "public_ok": false,
+  "notes": []
+ },
+ "142": {
+  "kuan": "142",
+  "n_images": 2,
+  "n_colorways": 1,
+  "colorways": [
+   "1"
+  ],
+  "places": [],
+  "codes": [
+   "142-1-900-00-1"
+  ],
+  "file": "0398_142-1-900-00-1（基准图）.png",
+  "base_code": "142-1-900-00-1",
+  "thumb_url": "/v1/thumb/142.jpg",
+  "role": [
+   "1"
+  ],
+  "levels": [
+   "B"
+  ],
+  "rights": [
+   "仅内部"
+  ],
+  "sources": [
+   "外部参照"
+  ],
+  "public_ok": false,
+  "notes": []
+ },
+ "144": {
+  "kuan": "144",
+  "n_images": 2,
+  "n_colorways": 1,
+  "colorways": [
+   "1"
+  ],
+  "places": [],
+  "codes": [
+   "144-1-900-00-1"
+  ],
+  "file": "0399_144-1-900-00-1（基准图）.png",
+  "base_code": "144-1-900-00-1",
+  "thumb_url": "/v1/thumb/144.jpg",
+  "role": [
+   "1"
+  ],
+  "levels": [
+   "B"
+  ],
+  "rights": [
+   "仅内部"
+  ],
+  "sources": [
+   "外部参照"
+  ],
+  "public_ok": false,
+  "notes": []
+ },
+ "145": {
+  "kuan": "145",
+  "n_images": 4,
+  "n_colorways": 1,
+  "colorways": [
+   "1"
+  ],
+  "places": [],
+  "codes": [
+   "145-1-000-00-1",
+   "145-1-900-00-1"
+  ],
+  "file": "0400_145-1-900-00-1（基准图）.png",
+  "base_code": "145-1-900-00-1",
+  "thumb_url": "/v1/thumb/145.jpg",
+  "role": [
+   "1"
+  ],
+  "levels": [
+   "B"
+  ],
+  "rights": [
+   "仅内部"
+  ],
+  "sources": [
+   "外部参照",
+   "导入"
+  ],
+  "public_ok": false,
+  "notes": []
+ },
+ "146": {
+  "kuan": "146",
+  "n_images": 2,
+  "n_colorways": 1,
+  "colorways": [
+   "1"
+  ],
+  "places": [],
+  "codes": [
+   "146-1-900-00-1"
+  ],
+  "file": "0401_146-1-900-00-1（基准图）.png",
+  "base_code": "146-1-900-00-1",
+  "thumb_url": "/v1/thumb/146.jpg",
+  "role": [
+   "1"
+  ],
+  "levels": [
+   "B"
+  ],
+  "rights": [
+   "仅内部"
+  ],
+  "sources": [
+   "外部参照"
+  ],
+  "public_ok": false,
+  "notes": []
+ },
+ "151": {
+  "kuan": "151",
+  "n_images": 2,
+  "n_colorways": 1,
+  "colorways": [
+   "1"
+  ],
+  "places": [],
+  "codes": [
+   "151-1-900-00-1"
+  ],
+  "file": "0402_151-1-900-00-1（基准图）.png",
+  "base_code": "151-1-900-00-1",
+  "thumb_url": "/v1/thumb/151.jpg",
+  "role": [
+   "1"
+  ],
+  "levels": [
+   "B"
+  ],
+  "rights": [
+   "仅内部"
+  ],
+  "sources": [
+   "外部参照"
+  ],
+  "public_ok": false,
+  "notes": []
+ },
+ "152": {
+  "kuan": "152",
+  "n_images": 2,
+  "n_colorways": 1,
+  "colorways": [
+   "1"
+  ],
+  "places": [],
+  "codes": [
+   "152-1-900-00-1"
+  ],
+  "file": "0403_152-1-900-00-1（基准图）.png",
+  "base_code": "152-1-900-00-1",
+  "thumb_url": "/v1/thumb/152.jpg",
+  "role": [
+   "1"
+  ],
+  "levels": [
+   "B"
+  ],
+  "rights": [
+   "仅内部"
+  ],
+  "sources": [
+   "外部参照"
+  ],
+  "public_ok": false,
+  "notes": []
+ },
+ "153": {
+  "kuan": "153",
+  "n_images": 2,
+  "n_colorways": 1,
+  "colorways": [
+   "1"
+  ],
+  "places": [],
+  "codes": [
+   "153-1-900-00-1"
+  ],
+  "file": "0404_153-1-900-00-1（基准图）.png",
+  "base_code": "153-1-900-00-1",
+  "thumb_url": "/v1/thumb/153.jpg",
+  "role": [
+   "1"
+  ],
+  "levels": [
+   "B"
+  ],
+  "rights": [
+   "仅内部"
+  ],
+  "sources": [
+   "外部参照"
+  ],
+  "public_ok": false,
+  "notes": []
+ },
+ "154": {
+  "kuan": "154",
+  "n_images": 2,
+  "n_colorways": 1,
+  "colorways": [
+   "1"
+  ],
+  "places": [],
+  "codes": [
+   "154-1-900-00-1"
+  ],
+  "file": "0405_154-1-900-00-1（基准图）.png",
+  "base_code": "154-1-900-00-1",
+  "thumb_url": "/v1/thumb/154.jpg",
+  "role": [
+   "1"
+  ],
+  "levels": [
+   "B"
+  ],
+  "rights": [
+   "仅内部"
+  ],
+  "sources": [
+   "外部参照"
+  ],
+  "public_ok": false,
+  "notes": []
+ },
+ "156": {
+  "kuan": "156",
+  "n_images": 10,
+  "n_colorways": 1,
+  "colorways": [
+   "1"
+  ],
+  "places": [],
+  "codes": [
+   "156-1-000-00-1",
+   "156-1-900-00-1"
+  ],
+  "file": "0406_156-1-900-00-1（基准图）.png",
+  "base_code": "156-1-900-00-1",
+  "thumb_url": "/v1/thumb/156.jpg",
+  "role": [
+   "1"
+  ],
+  "levels": [
+   "B"
+  ],
+  "rights": [
+   "仅内部"
+  ],
+  "sources": [
+   "外部参照",
+   "导入"
+  ],
+  "public_ok": false,
+  "notes": []
+ },
+ "157": {
+  "kuan": "157",
+  "n_images": 2,
+  "n_colorways": 1,
+  "colorways": [
+   "1"
+  ],
+  "places": [],
+  "codes": [
+   "157-1-900-00-1"
+  ],
+  "file": "0407_157-1-900-00-1（基准图）.png",
+  "base_code": "157-1-900-00-1",
+  "thumb_url": "/v1/thumb/157.jpg",
+  "role": [
+   "1"
+  ],
+  "levels": [
+   "B"
+  ],
+  "rights": [
+   "仅内部"
+  ],
+  "sources": [
+   "外部参照"
+  ],
+  "public_ok": false,
+  "notes": []
+ },
+ "158": {
+  "kuan": "158",
+  "n_images": 2,
+  "n_colorways": 1,
+  "colorways": [
+   "1"
+  ],
+  "places": [],
+  "codes": [
+   "158-1-900-00-1"
+  ],
+  "file": "0408_158-1-900-00-1（基准图）.png",
+  "base_code": "158-1-900-00-1",
+  "thumb_url": "/v1/thumb/158.jpg",
+  "role": [
+   "1"
+  ],
+  "levels": [
+   "B"
+  ],
+  "rights": [
+   "仅内部"
+  ],
+  "sources": [
+   "外部参照"
+  ],
+  "public_ok": false,
+  "notes": []
+ },
+ "159": {
+  "kuan": "159",
+  "n_images": 2,
+  "n_colorways": 1,
+  "colorways": [
+   "1"
+  ],
+  "places": [],
+  "codes": [
+   "159-1-900-00-2"
+  ],
+  "file": "0409_159-1-900-00-2（基准图）.jpg",
+  "base_code": "159-1-900-00-2",
+  "thumb_url": "/v1/thumb/159.jpg",
+  "role": [
+   "2"
+  ],
+  "levels": [
+   "B"
+  ],
+  "rights": [
+   "仅内部"
+  ],
+  "sources": [
+   "外部参照"
+  ],
+  "public_ok": false,
+  "notes": []
+ },
+ "160": {
+  "kuan": "160",
+  "n_images": 2,
+  "n_colorways": 1,
+  "colorways": [
+   "1"
+  ],
+  "places": [],
+  "codes": [
+   "160-1-900-00-1"
+  ],
+  "file": "0410_160-1-900-00-1（基准图）.png",
+  "base_code": "160-1-900-00-1",
+  "thumb_url": "/v1/thumb/160.jpg",
+  "role": [
+   "1"
+  ],
+  "levels": [
+   "B"
+  ],
+  "rights": [
+   "仅内部"
+  ],
+  "sources": [
+   "外部参照"
+  ],
+  "public_ok": false,
+  "notes": []
+ },
+ "161": {
+  "kuan": "161",
+  "n_images": 2,
+  "n_colorways": 1,
+  "colorways": [
+   "1"
+  ],
+  "places": [],
+  "codes": [
+   "161-1-900-00-1"
+  ],
+  "file": "0411_161-1-900-00-1（基准图）.jpg",
+  "base_code": "161-1-900-00-1",
+  "thumb_url": "/v1/thumb/161.jpg",
+  "role": [
+   "1"
+  ],
+  "levels": [
+   "B"
+  ],
+  "rights": [
+   "仅内部"
+  ],
+  "sources": [
+   "外部参照"
+  ],
+  "public_ok": false,
+  "notes": []
+ },
+ "169": {
+  "kuan": "169",
+  "n_images": 2,
+  "n_colorways": 1,
+  "colorways": [
+   "1"
+  ],
+  "places": [],
+  "codes": [
+   "169-1-900-00-1"
+  ],
+  "file": "0412_169-1-900-00-1（基准图）.png",
+  "base_code": "169-1-900-00-1",
+  "thumb_url": "/v1/thumb/169.jpg",
+  "role": [
+   "1"
+  ],
+  "levels": [
+   "B"
+  ],
+  "rights": [
+   "仅内部"
+  ],
+  "sources": [
+   "外部参照"
+  ],
+  "public_ok": false,
+  "notes": []
+ },
+ "171": {
+  "kuan": "171",
+  "n_images": 2,
+  "n_colorways": 1,
+  "colorways": [
+   "1"
+  ],
+  "places": [
+   "晋江金井·塘东村中西区82号"
+  ],
+  "codes": [
+   "171-1-017-00-0"
+  ],
+  "file": "0413_171-1-017-00-0（基准图）.png",
+  "base_code": "171-1-017-00-0",
+  "thumb_url": "/v1/thumb/171.jpg",
+  "role": [
+   "0"
+  ],
+  "levels": [
+   "A"
+  ],
+  "rights": [
+   "可公开"
+  ],
+  "sources": [
+   "自采"
+  ],
+  "public_ok": true,
+  "notes": []
+ },
+ "174": {
+  "kuan": "174",
+  "n_images": 6,
+  "n_colorways": 1,
+  "colorways": [
+   "1"
+  ],
+  "places": [],
+  "codes": [
+   "174-1-000-00-1"
+  ],
+  "file": "0423_184-02（清洗前）_quad_14.png",
+  "base_code": "174-1-000-00-1",
+  "thumb_url": "/v1/thumb/174.jpg",
+  "role": [
+   "1"
+  ],
+  "levels": [],
+  "rights": [],
+  "sources": [
+   "导入"
+  ],
+  "public_ok": false,
+  "notes": []
+ },
+ "175": {
+  "kuan": "175",
+  "n_images": 6,
+  "n_colorways": 2,
+  "colorways": [
+   "1",
+   "2"
+  ],
+  "places": [],
+  "codes": [
+   "175-1-000-00-1",
+   "175-2-000-00-1"
+  ],
+  "file": "0452_184-02（清洗前）_quad_40.png",
+  "base_code": "175-2-000-00-1",
+  "thumb_url": "/v1/thumb/175.jpg",
+  "role": [
+   "1"
+  ],
+  "levels": [],
+  "rights": [],
+  "sources": [
+   "导入"
+  ],
+  "public_ok": false,
+  "notes": []
+ },
+ "176": {
+  "kuan": "176",
+  "n_images": 8,
+  "n_colorways": 1,
+  "colorways": [
+   "1"
+  ],
+  "places": [],
+  "codes": [
+   "176-1-000-00-1"
+  ],
+  "file": "0437_184-02（清洗前）_quad_27.png",
+  "base_code": "176-1-000-00-1",
+  "thumb_url": "/v1/thumb/176.jpg",
+  "role": [
+   "1"
+  ],
+  "levels": [],
+  "rights": [],
+  "sources": [
+   "导入"
+  ],
+  "public_ok": false,
+  "notes": []
+ },
+ "177": {
+  "kuan": "177",
+  "n_images": 1,
+  "n_colorways": 1,
+  "colorways": [
+   "1"
+  ],
+  "places": [],
+  "codes": [
+   "177-1-000-00-1"
+  ],
+  "file": "0453_184-02（清洗前）_quad_41.png",
+  "base_code": "177-1-000-00-1",
+  "thumb_url": "/v1/thumb/177.jpg",
+  "role": [
+   "1"
+  ],
+  "levels": [],
+  "rights": [],
+  "sources": [
+   "导入"
+  ],
+  "public_ok": false,
+  "notes": []
+ },
+ "178": {
+  "kuan": "178",
+  "n_images": 4,
+  "n_colorways": 1,
+  "colorways": [
+   "1"
+  ],
+  "places": [],
+  "codes": [
+   "178-1-000-00-1"
+  ],
+  "file": "0458_184-02（清洗前）_quad_46.png",
+  "base_code": "178-1-000-00-1",
+  "thumb_url": "/v1/thumb/178.jpg",
+  "role": [
+   "1"
+  ],
+  "levels": [],
+  "rights": [],
+  "sources": [
+   "导入"
+  ],
+  "public_ok": false,
+  "notes": []
+ },
+ "179": {
+  "kuan": "179",
+  "n_images": 4,
+  "n_colorways": 1,
+  "colorways": [
+   "1"
+  ],
+  "places": [],
+  "codes": [
+   "179-1-000-00-1"
+  ],
+  "file": "0464_184-02（清洗前）_quad_51.png",
+  "base_code": "179-1-000-00-1",
+  "thumb_url": "/v1/thumb/179.jpg",
+  "role": [
+   "1"
+  ],
+  "levels": [],
+  "rights": [],
+  "sources": [
+   "导入"
+  ],
+  "public_ok": false,
+  "notes": []
+ },
+ "180": {
+  "kuan": "180",
+  "n_images": 4,
+  "n_colorways": 1,
+  "colorways": [
+   "1"
+  ],
+  "places": [],
+  "codes": [
+   "180-1-000-00-1"
+  ],
+  "file": "0473_184-02（清洗前）_quad_6.png",
+  "base_code": "180-1-000-00-1",
+  "thumb_url": "/v1/thumb/180.jpg",
+  "role": [
+   "1"
+  ],
+  "levels": [],
+  "rights": [],
+  "sources": [
+   "导入"
+  ],
+  "public_ok": false,
+  "notes": []
+ },
+ "181": {
+  "kuan": "181",
+  "n_images": 4,
+  "n_colorways": 2,
+  "colorways": [
+   "1",
+   "2"
+  ],
+  "places": [],
+  "codes": [
+   "181-1-000-00-1",
+   "181-2-000-00-1"
+  ],
+  "file": "0468_184-02（清洗前）_quad_55.png",
+  "base_code": "181-2-000-00-1",
+  "thumb_url": "/v1/thumb/181.jpg",
+  "role": [
+   "1"
+  ],
+  "levels": [],
+  "rights": [],
+  "sources": [
+   "导入"
+  ],
+  "public_ok": false,
+  "notes": []
+ },
+ "182": {
+  "kuan": "182",
+  "n_images": 4,
+  "n_colorways": 1,
+  "colorways": [
+   "1"
+  ],
+  "places": [],
+  "codes": [
+   "182-1-000-00-1"
+  ],
+  "file": "0475_184-02（清洗前）_quad_61.png",
+  "base_code": "182-1-000-00-1",
+  "thumb_url": "/v1/thumb/182.jpg",
+  "role": [
+   "1"
+  ],
+  "levels": [],
+  "rights": [],
+  "sources": [
+   "导入"
+  ],
+  "public_ok": false,
+  "notes": []
+ },
+ "183": {
+  "kuan": "183",
+  "n_images": 4,
+  "n_colorways": 1,
+  "colorways": [
+   "1"
+  ],
+  "places": [],
+  "codes": [
+   "183-1-000-00-1"
+  ],
+  "file": "0482_184-02（清洗前）_quad_68.png",
+  "base_code": "183-1-000-00-1",
+  "thumb_url": "/v1/thumb/183.jpg",
+  "role": [
+   "1"
+  ],
+  "levels": [],
+  "rights": [],
+  "sources": [
+   "导入"
+  ],
+  "public_ok": false,
+  "notes": []
+ },
+ "184": {
+  "kuan": "184",
+  "n_images": 4,
+  "n_colorways": 1,
+  "colorways": [
+   "1"
+  ],
+  "places": [],
+  "codes": [
+   "184-1-000-00-1"
+  ],
+  "file": "0499_184-02（清洗前）_quad_84.png",
+  "base_code": "184-1-000-00-1",
+  "thumb_url": "/v1/thumb/184.jpg",
+  "role": [
+   "1"
+  ],
+  "levels": [],
+  "rights": [],
+  "sources": [
+   "导入"
+  ],
+  "public_ok": false,
+  "notes": []
+ },
+ "185": {
+  "kuan": "185",
+  "n_images": 4,
+  "n_colorways": 1,
+  "colorways": [
+   "1"
+  ],
+  "places": [],
+  "codes": [
+   "185-1-000-00-1"
+  ],
+  "file": "0502_184-02（清洗前）_quad_87.png",
+  "base_code": "185-1-000-00-1",
+  "thumb_url": "/v1/thumb/185.jpg",
+  "role": [
+   "1"
+  ],
+  "levels": [],
+  "rights": [],
+  "sources": [
+   "导入"
+  ],
+  "public_ok": false,
+  "notes": []
+ },
+ "186": {
+  "kuan": "186",
+  "n_images": 3,
+  "n_colorways": 1,
+  "colorways": [
+   "1"
+  ],
+  "places": [],
+  "codes": [
+   "186-1-000-00-1"
+  ],
+  "file": "0506_184-02（清洗前）_quad_90.png",
+  "base_code": "186-1-000-00-1",
+  "thumb_url": "/v1/thumb/186.jpg",
+  "role": [
+   "1"
+  ],
+  "levels": [],
+  "rights": [],
+  "sources": [
+   "导入"
+  ],
+  "public_ok": false,
+  "notes": []
+ },
+ "187": {
+  "kuan": "187",
+  "n_images": 6,
+  "n_colorways": 1,
+  "colorways": [
+   "1"
+  ],
+  "places": [],
+  "codes": [
+   "187-1-000-00-1"
+  ],
+  "file": "0509_186-03（清洗前）_quad.png",
+  "base_code": "187-1-000-00-1",
+  "thumb_url": "/v1/thumb/187.jpg",
+  "role": [
+   "1"
+  ],
+  "levels": [],
+  "rights": [],
+  "sources": [
+   "导入"
+  ],
+  "public_ok": false,
+  "notes": []
+ },
+ "188": {
+  "kuan": "188",
+  "n_images": 10,
+  "n_colorways": 1,
+  "colorways": [
+   "1"
+  ],
+  "places": [],
+  "codes": [
+   "188-1-000-00-1"
+  ],
+  "file": "0541_186-03（清洗前）_quad_7.png",
+  "base_code": "188-1-000-00-1",
+  "thumb_url": "/v1/thumb/188.jpg",
+  "role": [
+   "1"
+  ],
+  "levels": [],
+  "rights": [],
+  "sources": [
+   "导入"
+  ],
+  "public_ok": false,
+  "notes": []
+ },
+ "189": {
+  "kuan": "189",
+  "n_images": 7,
+  "n_colorways": 1,
+  "colorways": [
+   "1"
+  ],
+  "places": [],
+  "codes": [
+   "189-1-000-00-1"
+  ],
+  "file": "0526_186-03（清洗前）_quad_25.png",
+  "base_code": "189-1-000-00-1",
+  "thumb_url": "/v1/thumb/189.jpg",
+  "role": [
+   "1"
+  ],
+  "levels": [],
+  "rights": [],
+  "sources": [
+   "导入"
+  ],
+  "public_ok": false,
+  "notes": []
+ },
+ "190": {
+  "kuan": "190",
+  "n_images": 6,
+  "n_colorways": 1,
+  "colorways": [
+   "1"
+  ],
+  "places": [],
+  "codes": [
+   "190-1-000-00-1"
+  ],
+  "file": "0532_186-03（清洗前）_quad_30.png",
+  "base_code": "190-1-000-00-1",
+  "thumb_url": "/v1/thumb/190.jpg",
+  "role": [
+   "1"
+  ],
+  "levels": [],
+  "rights": [],
+  "sources": [
+   "导入"
+  ],
+  "public_ok": false,
+  "notes": []
+ },
+ "192": {
+  "kuan": "192",
+  "n_images": 7,
+  "n_colorways": 1,
+  "colorways": [
+   "1"
+  ],
+  "places": [],
+  "codes": [
+   "192-1-000-00-1"
+  ],
+  "file": "0603_242-04（清洗前）_quad_7.png",
+  "base_code": "192-1-000-00-1",
+  "thumb_url": "/v1/thumb/192.jpg",
+  "role": [
+   "1"
+  ],
+  "levels": [],
+  "rights": [],
+  "sources": [
+   "导入"
+  ],
+  "public_ok": false,
+  "notes": []
+ }
+}

@@ -1,0 +1,6 @@
+这是一张花砖墙照片。先找整块砖的四条外边（含四周的边框、角花、三角形边饰，到砖缝），分别估计 left/right/top/bottom 的 0-1 坐标；再给整块砖四角 quad。
+如果砖几乎占满画面，四边可以接近 0/1，这是正常的。
+只输出 JSON：
+{"edges":{"left":0.0,"right":1.0,"top":0.0,"bottom":1.0},
+ "quad":[[x1,y1],[x2,y2],[x3,y3],[x4,y4]],
+ "complete":true,"confidence":0..1,"note":"..."}

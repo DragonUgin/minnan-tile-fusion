@@ -1,0 +1,5 @@
+﻿版本：v1.1
+日期：2026-11-23
+内容：清洗层核心（service / pipeline / src / client / prompts / deploy / docs / tests / web）
+不含：人工四点网页版、tools/ 人工辅助脚本、.venv/data/out/third_party、真实 Key
+结构：见 LAYER_TUI.txt

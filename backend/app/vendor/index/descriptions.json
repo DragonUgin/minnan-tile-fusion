@@ -1,0 +1,5446 @@
+{
+ "003": {
+  "kuan": "003",
+  "name": "绿万字回纹",
+  "subject": "几何",
+  "motif": "回纹",
+  "colors": [
+   "绿",
+   "灰"
+  ],
+  "family": "暖",
+  "symmetry": "pm",
+  "border": true,
+  "layout": [
+   "带边框",
+   "对称"
+  ],
+  "line": "直线为主",
+  "density": "中等",
+  "entropy": 0.9,
+  "complexity": 0.342,
+  "n_images": 3,
+  "places": [
+   "鼓浪屿·内厝澳路57-3"
+  ],
+  "sentence": "003 号款：绿/灰色调；几何题材·回纹主纹；带边框、对称；线条直线为主；纹样中等。",
+  "keywords": [
+   "中等",
+   "几何",
+   "回纹",
+   "对称",
+   "带边框",
+   "抽象",
+   "暖",
+   "灰",
+   "直线为主",
+   "绿",
+   "绿万字回纹"
+  ],
+  "confidence": "H"
+ },
+ "004": {
+  "kuan": "004",
+  "name": "叶",
+  "subject": "花卉",
+  "motif": "叶",
+  "colors": [
+   "白",
+   "灰"
+  ],
+  "family": "冷",
+  "symmetry": "p1",
+  "border": false,
+  "layout": [
+   "满铺"
+  ],
+  "line": "直线为主",
+  "density": "素净",
+  "entropy": 0.891,
+  "complexity": 0.101,
+  "n_images": 9,
+  "places": [
+   "鼓浪屿·内厝澳路57-3"
+  ],
+  "sentence": "004 号款：白/灰色调；花卉题材·叶主纹；满铺；线条直线为主；纹样素净。",
+  "keywords": [
+   "冷",
+   "叶",
+   "满铺",
+   "灰",
+   "白",
+   "直线为主",
+   "素净",
+   "花卉"
+  ],
+  "confidence": "H"
+ },
+ "008": {
+  "kuan": "008",
+  "name": "四瓣花",
+  "subject": "花卉",
+  "motif": "四瓣花",
+  "colors": [
+   "灰",
+   "橙"
+  ],
+  "family": "中性",
+  "symmetry": "p1",
+  "border": true,
+  "layout": [
+   "带边框",
+   "中心团花"
+  ],
+  "line": "曲直相间",
+  "density": "素净",
+  "entropy": 0.908,
+  "complexity": 0.094,
+  "n_images": 5,
+  "places": [
+   "鼓浪屿·中华路57"
+  ],
+  "sentence": "008 号款：灰/橙色调；花卉题材·四瓣花主纹；带边框、中心团花；线条曲直相间；纹样素净。",
+  "keywords": [
+   "中心团花",
+   "中性",
+   "四瓣花",
+   "带边框",
+   "曲直相间",
+   "橙",
+   "灰",
+   "素净",
+   "花卉"
+  ],
+  "confidence": "H"
+ },
+ "009": {
+  "kuan": "009",
+  "name": "叶",
+  "subject": "花卉",
+  "motif": "叶",
+  "colors": [
+   "米",
+   "黄"
+  ],
+  "family": "暖",
+  "symmetry": "p1",
+  "border": false,
+  "layout": [],
+  "line": "曲直相间",
+  "density": "素净",
+  "entropy": 0.936,
+  "complexity": 0.181,
+  "n_images": 4,
+  "places": [
+   "鼓浪屿·中华路57",
+   "鼓浪屿·龙头路·夏商民兴超市"
+  ],
+  "sentence": "009 号款：米/黄色调；花卉题材·叶主纹；无边框；线条曲直相间；纹样素净。",
+  "keywords": [
+   "叶",
+   "暖",
+   "曲直相间",
+   "米",
+   "素净",
+   "花卉",
+   "黄"
+  ],
+  "confidence": "H"
+ },
+ "010": {
+  "kuan": "010",
+  "name": "菊",
+  "subject": "花卉",
+  "motif": "菊",
+  "colors": [
+   "白",
+   "黄"
+  ],
+  "family": "暖",
+  "symmetry": "p4m",
+  "border": true,
+  "layout": [
+   "带边框",
+   "中心团花",
+   "对称"
+  ],
+  "line": "曲直相间",
+  "density": "中等",
+  "entropy": 0.948,
+  "complexity": 0.329,
+  "n_images": 2,
+  "places": [
+   "鼓浪屿·安海路（门牌待定）"
+  ],
+  "sentence": "010 号款：白/黄色调；花卉题材·菊主纹；带边框、中心团花、对称；线条曲直相间；纹样中等。",
+  "keywords": [
+   "中心团花",
+   "中等",
+   "对称",
+   "带边框",
+   "暖",
+   "曲直相间",
+   "白",
+   "花卉",
+   "菊",
+   "黄"
+  ],
+  "confidence": "H"
+ },
+ "011": {
+  "kuan": "011",
+  "name": "菱形",
+  "subject": "几何",
+  "motif": "菱形",
+  "colors": [
+   "灰",
+   "橙"
+  ],
+  "family": "中性",
+  "symmetry": "p1",
+  "border": false,
+  "layout": [
+   "中心团花"
+  ],
+  "line": "曲直相间",
+  "density": "素净",
+  "entropy": 0.911,
+  "complexity": 0.054,
+  "n_images": 2,
+  "places": [
+   "鼓浪屿·安海路（门牌待定）"
+  ],
+  "sentence": "011 号款：灰/橙色调；几何题材·菱形主纹；中心团花；线条曲直相间；纹样素净。",
+  "keywords": [
+   "中心团花",
+   "中性",
+   "几何",
+   "抽象",
+   "曲直相间",
+   "橙",
+   "灰",
+   "素净",
+   "菱形"
+  ],
+  "confidence": "H"
+ },
+ "012": {
+  "kuan": "012",
+  "name": "卷草",
+  "subject": "花卉",
+  "motif": "卷草",
+  "colors": [
+   "灰",
+   "橙"
+  ],
+  "family": "暖",
+  "symmetry": "p1",
+  "border": true,
+  "layout": [
+   "带边框",
+   "中心团花"
+  ],
+  "line": "曲直相间",
+  "density": "中等",
+  "entropy": 0.943,
+  "complexity": 0.349,
+  "n_images": 2,
+  "places": [
+   "鼓浪屿·安海路（门牌待定）"
+  ],
+  "sentence": "012 号款：灰/橙色调；花卉题材·卷草主纹；带边框、中心团花；线条曲直相间；纹样中等。",
+  "keywords": [
+   "中心团花",
+   "中等",
+   "卷草",
+   "带边框",
+   "暖",
+   "曲直相间",
+   "橙",
+   "灰",
+   "花卉"
+  ],
+  "confidence": "H"
+ },
+ "013": {
+  "kuan": "013",
+  "name": "卷草",
+  "subject": "花卉",
+  "motif": "卷草",
+  "colors": [
+   "黑",
+   "橙"
+  ],
+  "family": "暖",
+  "symmetry": "p1",
+  "border": true,
+  "layout": [
+   "带边框",
+   "中心团花"
+  ],
+  "line": "曲直相间",
+  "density": "中等",
+  "entropy": 0.969,
+  "complexity": 0.591,
+  "n_images": 2,
+  "places": [
+   "鼓浪屿·安海路（门牌待定）"
+  ],
+  "sentence": "013 号款：黑/橙色调；花卉题材·卷草主纹；带边框、中心团花；线条曲直相间；纹样中等。",
+  "keywords": [
+   "中心团花",
+   "中等",
+   "卷草",
+   "带边框",
+   "暖",
+   "曲直相间",
+   "橙",
+   "花卉",
+   "黑"
+  ],
+  "confidence": "H"
+ },
+ "014": {
+  "kuan": "014",
+  "name": "卷草",
+  "subject": "花卉",
+  "motif": "卷草",
+  "colors": [
+   "灰",
+   "黑"
+  ],
+  "family": "中性",
+  "symmetry": "p1",
+  "border": false,
+  "layout": [],
+  "line": "曲直相间",
+  "density": "繁复",
+  "entropy": 0.959,
+  "complexity": 0.94,
+  "n_images": 2,
+  "places": [
+   "鼓浪屿·安海路（门牌待定）"
+  ],
+  "sentence": "014 号款：灰/黑色调；花卉题材·卷草主纹；无边框；线条曲直相间；纹样繁复。",
+  "keywords": [
+   "中性",
+   "卷草",
+   "曲直相间",
+   "灰",
+   "繁复",
+   "花卉",
+   "黑"
+  ],
+  "confidence": "H"
+ },
+ "015": {
+  "kuan": "015",
+  "name": "菱形",
+  "subject": "几何",
+  "motif": "菱形",
+  "colors": [
+   "灰",
+   "红"
+  ],
+  "family": "暖",
+  "symmetry": "p2",
+  "border": true,
+  "layout": [
+   "带边框",
+   "对称"
+  ],
+  "line": "直线为主",
+  "density": "素净",
+  "entropy": 0.897,
+  "complexity": 0.168,
+  "n_images": 2,
+  "places": [
+   "鼓浪屿·安海路（门牌待定）"
+  ],
+  "sentence": "015 号款：灰/红色调；几何题材·菱形主纹；带边框、对称；线条直线为主；纹样素净。",
+  "keywords": [
+   "几何",
+   "对称",
+   "带边框",
+   "抽象",
+   "暖",
+   "灰",
+   "直线为主",
+   "素净",
+   "红",
+   "菱形"
+  ],
+  "confidence": "H"
+ },
+ "016": {
+  "kuan": "016",
+  "name": "叶",
+  "subject": "花卉",
+  "motif": "叶",
+  "colors": [
+   "灰",
+   "黑"
+  ],
+  "family": "中性",
+  "symmetry": "p4m",
+  "border": false,
+  "layout": [
+   "满铺",
+   "对称"
+  ],
+  "line": "曲直相间",
+  "density": "中等",
+  "entropy": 0.98,
+  "complexity": 0.356,
+  "n_images": 2,
+  "places": [
+   "鼓浪屿·安海路（门牌待定）"
+  ],
+  "sentence": "016 号款：灰/黑色调；花卉题材·叶主纹；满铺、对称；线条曲直相间；纹样中等。",
+  "keywords": [
+   "中性",
+   "中等",
+   "叶",
+   "对称",
+   "曲直相间",
+   "满铺",
+   "灰",
+   "花卉",
+   "黑"
+  ],
+  "confidence": "H"
+ },
+ "017": {
+  "kuan": "017",
+  "name": "菊",
+  "subject": "花卉",
+  "motif": "菊",
+  "colors": [
+   "灰",
+   "黄"
+  ],
+  "family": "暖",
+  "symmetry": "p2",
+  "border": true,
+  "layout": [
+   "带边框",
+   "对称"
+  ],
+  "line": "曲直相间",
+  "density": "繁复",
+  "entropy": 0.973,
+  "complexity": 0.752,
+  "n_images": 2,
+  "places": [
+   "鼓浪屿·安海路（门牌待定）"
+  ],
+  "sentence": "017 号款：灰/黄色调；花卉题材·菊主纹；带边框、对称；线条曲直相间；纹样繁复。",
+  "keywords": [
+   "对称",
+   "带边框",
+   "暖",
+   "曲直相间",
+   "灰",
+   "繁复",
+   "花卉",
+   "菊",
+   "黄"
+  ],
+  "confidence": "H"
+ },
+ "018": {
+  "kuan": "018",
+  "name": "拼块",
+  "subject": "几何",
+  "motif": "拼块",
+  "colors": [
+   "灰",
+   "黄"
+  ],
+  "family": "暖",
+  "symmetry": "pm",
+  "border": true,
+  "layout": [
+   "带边框",
+   "对称"
+  ],
+  "line": "曲直相间",
+  "density": "素净",
+  "entropy": 0.966,
+  "complexity": 0.06,
+  "n_images": 2,
+  "places": [
+   "鼓浪屿·安海路（门牌待定）"
+  ],
+  "sentence": "018 号款：灰/黄色调；几何题材·拼块主纹；带边框、对称；线条曲直相间；纹样素净。",
+  "keywords": [
+   "几何",
+   "对称",
+   "带边框",
+   "抽象",
+   "拼块",
+   "暖",
+   "曲直相间",
+   "灰",
+   "素净",
+   "黄"
+  ],
+  "confidence": "H"
+ },
+ "019": {
+  "kuan": "019",
+  "name": "团花",
+  "subject": "花卉",
+  "motif": "团花",
+  "colors": [
+   "黄",
+   "红"
+  ],
+  "family": "暖",
+  "symmetry": "p1",
+  "border": true,
+  "layout": [
+   "带边框",
+   "满铺"
+  ],
+  "line": "曲直相间",
+  "density": "中等",
+  "entropy": 0.978,
+  "complexity": 0.409,
+  "n_images": 2,
+  "places": [
+   "鼓浪屿·杨家园（安海路25号/福州路）"
+  ],
+  "sentence": "019 号款：黄/红色调；花卉题材·团花主纹；带边框、满铺；线条曲直相间；纹样中等。",
+  "keywords": [
+   "中等",
+   "团花",
+   "带边框",
+   "暖",
+   "曲直相间",
+   "满铺",
+   "红",
+   "花卉",
+   "黄"
+  ],
+  "confidence": "H"
+ },
+ "022": {
+  "kuan": "022",
+  "name": "灰底迷宫",
+  "subject": "几何",
+  "motif": "回纹",
+  "colors": [
+   "橙",
+   "灰"
+  ],
+  "family": "暖",
+  "symmetry": "p1",
+  "border": false,
+  "layout": [],
+  "line": "曲直相间",
+  "density": "素净",
+  "entropy": 0.949,
+  "complexity": 0.074,
+  "n_images": 18,
+  "places": [
+   "鼓浪屿·杨家园（安海路25号/福州路）"
+  ],
+  "sentence": "022 号款：橙/灰色调；几何题材·回纹主纹；无边框；线条曲直相间；纹样素净。",
+  "keywords": [
+   "几何",
+   "回纹",
+   "抽象",
+   "暖",
+   "曲直相间",
+   "橙",
+   "灰",
+   "灰底迷宫",
+   "素净"
+  ],
+  "confidence": "H"
+ },
+ "024": {
+  "kuan": "024",
+  "name": "团花",
+  "subject": "花卉",
+  "motif": "团花",
+  "colors": [
+   "灰",
+   "橙"
+  ],
+  "family": "暖",
+  "symmetry": "p2",
+  "border": true,
+  "layout": [
+   "带边框",
+   "对称"
+  ],
+  "line": "曲直相间",
+  "density": "繁复",
+  "entropy": 0.966,
+  "complexity": 0.725,
+  "n_images": 2,
+  "places": [
+   "鼓浪屿·福建路·警察署旁"
+  ],
+  "sentence": "024 号款：灰/橙色调；花卉题材·团花主纹；带边框、对称；线条曲直相间；纹样繁复。",
+  "keywords": [
+   "团花",
+   "对称",
+   "带边框",
+   "暖",
+   "曲直相间",
+   "橙",
+   "灰",
+   "繁复",
+   "花卉"
+  ],
+  "confidence": "H"
+ },
+ "025": {
+  "kuan": "025",
+  "name": "四瓣花",
+  "subject": "花卉",
+  "motif": "四瓣花",
+  "colors": [
+   "白",
+   "橙"
+  ],
+  "family": "暖",
+  "symmetry": "p1",
+  "border": true,
+  "layout": [
+   "带边框",
+   "中心团花"
+  ],
+  "line": "曲直相间",
+  "density": "素净",
+  "entropy": 0.946,
+  "complexity": 0.201,
+  "n_images": 51,
+  "places": [
+   "鼓浪屿·福建路·海天堂构"
+  ],
+  "sentence": "025 号款：白/橙色调；花卉题材·四瓣花主纹；带边框、中心团花；线条曲直相间；纹样素净。",
+  "keywords": [
+   "中心团花",
+   "四瓣花",
+   "带边框",
+   "暖",
+   "曲直相间",
+   "橙",
+   "白",
+   "素净",
+   "花卉"
+  ],
+  "confidence": "M"
+ },
+ "026": {
+  "kuan": "026",
+  "name": "四瓣花",
+  "subject": "花卉",
+  "motif": "四瓣花",
+  "colors": [
+   "黄",
+   "橙"
+  ],
+  "family": "暖",
+  "symmetry": "p1",
+  "border": false,
+  "layout": [],
+  "line": "曲直相间",
+  "density": "素净",
+  "entropy": 0.942,
+  "complexity": 0.114,
+  "n_images": 6,
+  "places": [
+   "鼓浪屿·福建路·海天堂构"
+  ],
+  "sentence": "026 号款：黄/橙色调；花卉题材·四瓣花主纹；无边框；线条曲直相间；纹样素净。",
+  "keywords": [
+   "四瓣花",
+   "暖",
+   "曲直相间",
+   "橙",
+   "素净",
+   "花卉",
+   "黄"
+  ],
+  "confidence": "H"
+ },
+ "027": {
+  "kuan": "027",
+  "name": "八角星",
+  "subject": "几何",
+  "motif": "八角星",
+  "colors": [
+   "黄",
+   "青"
+  ],
+  "family": "冷",
+  "symmetry": "pm",
+  "border": false,
+  "layout": [
+   "满铺",
+   "对称"
+  ],
+  "line": "直线为主",
+  "density": "繁复",
+  "entropy": 0.897,
+  "complexity": 0.658,
+  "n_images": 6,
+  "places": [
+   "鼓浪屿·福建路·海天堂构",
+   "厦门·新华书店（地址待核）"
+  ],
+  "sentence": "027 号款：黄/青色调；几何题材·八角星主纹；满铺、对称；线条直线为主；纹样繁复。",
+  "keywords": [
+   "八角星",
+   "冷",
+   "几何",
+   "对称",
+   "抽象",
+   "满铺",
+   "直线为主",
+   "繁复",
+   "青",
+   "黄"
+  ],
+  "confidence": "H"
+ },
+ "028": {
+  "kuan": "028",
+  "name": "拱形",
+  "subject": "几何",
+  "motif": "拱形",
+  "colors": [
+   "黄",
+   "橙"
+  ],
+  "family": "暖",
+  "symmetry": "p1",
+  "border": true,
+  "layout": [
+   "带边框"
+  ],
+  "line": "曲直相间",
+  "density": "素净",
+  "entropy": 0.929,
+  "complexity": 0.195,
+  "n_images": 6,
+  "places": [
+   "鼓浪屿·福建路·海天堂构"
+  ],
+  "sentence": "028 号款：黄/橙色调；几何题材·拱形主纹；带边框；线条曲直相间；纹样素净。",
+  "keywords": [
+   "几何",
+   "带边框",
+   "抽象",
+   "拱形",
+   "暖",
+   "曲直相间",
+   "橙",
+   "素净",
+   "黄"
+  ],
+  "confidence": "H"
+ },
+ "029": {
+  "kuan": "029",
+  "name": "团花",
+  "subject": "花卉",
+  "motif": "团花",
+  "colors": [
+   "米",
+   "橙"
+  ],
+  "family": "暖",
+  "symmetry": "p1",
+  "border": true,
+  "layout": [
+   "带边框",
+   "中心团花"
+  ],
+  "line": "曲直相间",
+  "density": "素净",
+  "entropy": 0.928,
+  "complexity": 0.289,
+  "n_images": 10,
+  "places": [
+   "鼓浪屿·福建路·海天堂构",
+   "晋江安海·灵水·灵霞南路52号 吴垂鋀大厝",
+   "厦门（来源声称）"
+  ],
+  "sentence": "029 号款：米/橙色调；花卉题材·团花主纹；带边框、中心团花；线条曲直相间；纹样素净。",
+  "keywords": [
+   "中心团花",
+   "团花",
+   "带边框",
+   "暖",
+   "曲直相间",
+   "橙",
+   "米",
+   "素净",
+   "花卉"
+  ],
+  "confidence": "H"
+ },
+ "030": {
+  "kuan": "030",
+  "name": "拼块",
+  "subject": "几何",
+  "motif": "拼块",
+  "colors": [
+   "橙",
+   "米"
+  ],
+  "family": "暖",
+  "symmetry": "p1",
+  "border": true,
+  "layout": [
+   "带边框",
+   "中心团花"
+  ],
+  "line": "曲直相间",
+  "density": "中等",
+  "entropy": 0.926,
+  "complexity": 0.5,
+  "n_images": 2,
+  "places": [
+   "鼓浪屿·福建路·海天堂构"
+  ],
+  "sentence": "030 号款：橙/米色调；几何题材·拼块主纹；带边框、中心团花；线条曲直相间；纹样中等。",
+  "keywords": [
+   "中心团花",
+   "中等",
+   "几何",
+   "带边框",
+   "抽象",
+   "拼块",
+   "暖",
+   "曲直相间",
+   "橙",
+   "米"
+  ],
+  "confidence": "H"
+ },
+ "031": {
+  "kuan": "031",
+  "name": "团花",
+  "subject": "花卉",
+  "motif": "团花",
+  "colors": [
+   "灰",
+   "橙"
+  ],
+  "family": "暖",
+  "symmetry": "p1",
+  "border": false,
+  "layout": [
+   "中心团花"
+  ],
+  "line": "曲直相间",
+  "density": "素净",
+  "entropy": 0.981,
+  "complexity": 0.221,
+  "n_images": 10,
+  "places": [
+   "厦门·新华书店（地址待核）",
+   "陈慈黉故居（来源声称）"
+  ],
+  "sentence": "031 号款：灰/橙色调；花卉题材·团花主纹；中心团花；线条曲直相间；纹样素净。",
+  "keywords": [
+   "中心团花",
+   "团花",
+   "暖",
+   "曲直相间",
+   "橙",
+   "灰",
+   "素净",
+   "花卉"
+  ],
+  "confidence": "M"
+ },
+ "032": {
+  "kuan": "032",
+  "name": "卷草",
+  "subject": "花卉",
+  "motif": "卷草",
+  "colors": [
+   "米",
+   "绿"
+  ],
+  "family": "冷",
+  "symmetry": "p1",
+  "border": true,
+  "layout": [
+   "带边框"
+  ],
+  "line": "曲线为主",
+  "density": "繁复",
+  "entropy": 0.991,
+  "complexity": 0.819,
+  "n_images": 4,
+  "places": [
+   "厦门·新华书店（地址待核）",
+   "陈慈黉故居（来源声称）"
+  ],
+  "sentence": "032 号款：米/绿色调；花卉题材·卷草主纹；带边框；线条曲线为主；纹样繁复。",
+  "keywords": [
+   "冷",
+   "卷草",
+   "带边框",
+   "曲线为主",
+   "米",
+   "繁复",
+   "绿",
+   "花卉"
+  ],
+  "confidence": "M"
+ },
+ "033": {
+  "kuan": "033",
+  "name": "青莲",
+  "subject": "花卉",
+  "motif": "莲",
+  "colors": [
+   "青",
+   "黄"
+  ],
+  "family": "暖",
+  "symmetry": "p1",
+  "border": false,
+  "layout": [
+   "中心团花"
+  ],
+  "line": "曲线为主",
+  "density": "中等",
+  "entropy": 0.986,
+  "complexity": 0.302,
+  "n_images": 8,
+  "places": [
+   "厦门·新华书店（地址待核）"
+  ],
+  "sentence": "033 号款：青/黄色调；花卉题材·莲主纹；中心团花；线条曲线为主；纹样中等。",
+  "keywords": [
+   "中心团花",
+   "中等",
+   "暖",
+   "曲线为主",
+   "花卉",
+   "莲",
+   "青",
+   "青莲",
+   "黄"
+  ],
+  "confidence": "H"
+ },
+ "034": {
+  "kuan": "034",
+  "name": "团花",
+  "subject": "花卉",
+  "motif": "团花",
+  "colors": [
+   "绿",
+   "黑"
+  ],
+  "family": "暖",
+  "symmetry": "p1",
+  "border": false,
+  "layout": [],
+  "line": "曲线为主",
+  "density": "中等",
+  "entropy": 0.989,
+  "complexity": 0.336,
+  "n_images": 2,
+  "places": [
+   "厦门·新华书店（地址待核）"
+  ],
+  "sentence": "034 号款：绿/黑色调；花卉题材·团花主纹；无边框；线条曲线为主；纹样中等。",
+  "keywords": [
+   "中等",
+   "团花",
+   "暖",
+   "曲线为主",
+   "绿",
+   "花卉",
+   "黑"
+  ],
+  "confidence": "M"
+ },
+ "038": {
+  "kuan": "038",
+  "name": "卷草",
+  "subject": "花卉",
+  "motif": "卷草",
+  "colors": [
+   "绿",
+   "灰"
+  ],
+  "family": "暖",
+  "symmetry": "p1",
+  "border": false,
+  "layout": [
+   "中心团花"
+  ],
+  "line": "曲线为主",
+  "density": "中等",
+  "entropy": 0.987,
+  "complexity": 0.376,
+  "n_images": 2,
+  "places": [
+   "晋江·五店市·喜园"
+  ],
+  "sentence": "038 号款：绿/灰色调；花卉题材·卷草主纹；中心团花；线条曲线为主；纹样中等。",
+  "keywords": [
+   "中心团花",
+   "中等",
+   "卷草",
+   "暖",
+   "曲线为主",
+   "灰",
+   "绿",
+   "花卉"
+  ],
+  "confidence": "M"
+ },
+ "039": {
+  "kuan": "039",
+  "name": "青绿回纹",
+  "subject": "几何",
+  "motif": "回纹",
+  "colors": [
+   "绿",
+   "米"
+  ],
+  "family": "暖",
+  "symmetry": "p1",
+  "border": true,
+  "layout": [
+   "带边框"
+  ],
+  "line": "直线为主",
+  "density": "繁复",
+  "entropy": 0.881,
+  "complexity": 0.913,
+  "n_images": 4,
+  "places": [
+   "晋江·五店市·簪上头",
+   "泉州（来源声称）"
+  ],
+  "sentence": "039 号款：绿/米色调；几何题材·回纹主纹；带边框；线条直线为主；纹样繁复。",
+  "keywords": [
+   "几何",
+   "回纹",
+   "带边框",
+   "抽象",
+   "暖",
+   "直线为主",
+   "米",
+   "繁复",
+   "绿",
+   "青绿回纹"
+  ],
+  "confidence": "H"
+ },
+ "040": {
+  "kuan": "040",
+  "name": "菱形",
+  "subject": "几何",
+  "motif": "菱形",
+  "colors": [
+   "灰",
+   "黑"
+  ],
+  "family": "中性",
+  "symmetry": "p4m",
+  "border": false,
+  "layout": [
+   "对称"
+  ],
+  "line": "曲直相间",
+  "density": "繁复",
+  "entropy": 0.93,
+  "complexity": 0.879,
+  "n_images": 8,
+  "places": [
+   "晋江·五店市·簪上头",
+   "泉州（来源声称）"
+  ],
+  "sentence": "040 号款：灰/黑色调；几何题材·菱形主纹；对称；线条曲直相间；纹样繁复。",
+  "keywords": [
+   "中性",
+   "几何",
+   "对称",
+   "抽象",
+   "曲直相间",
+   "灰",
+   "繁复",
+   "菱形",
+   "黑"
+  ],
+  "confidence": "H"
+ },
+ "041": {
+  "kuan": "041",
+  "name": "金地红玫瑰",
+  "subject": "花卉",
+  "motif": "玫瑰",
+  "colors": [
+   "白",
+   "绿"
+  ],
+  "family": "暖",
+  "symmetry": "p1",
+  "border": false,
+  "layout": [
+   "中心团花"
+  ],
+  "line": "曲直相间",
+  "density": "中等",
+  "entropy": 0.968,
+  "complexity": 0.604,
+  "n_images": 12,
+  "places": [
+   "晋江·五店市·簪上头",
+   "中山路（来源声称）",
+   "陈慈黉故居（来源声称）"
+  ],
+  "sentence": "041 号款：白/绿色调；花卉题材·玫瑰主纹；中心团花；线条曲直相间；纹样中等。",
+  "keywords": [
+   "中心团花",
+   "中等",
+   "暖",
+   "曲直相间",
+   "玫瑰",
+   "白",
+   "绿",
+   "花卉",
+   "金地红玫瑰"
+  ],
+  "confidence": "H"
+ },
+ "042": {
+  "kuan": "042",
+  "name": "四瓣花",
+  "subject": "花卉",
+  "motif": "四瓣花",
+  "colors": [
+   "灰",
+   "绿"
+  ],
+  "family": "暖",
+  "symmetry": "p1",
+  "border": false,
+  "layout": [],
+  "line": "曲直相间",
+  "density": "素净",
+  "entropy": 0.931,
+  "complexity": 0.248,
+  "n_images": 2,
+  "places": [
+   "晋江·埔顶路33 1966番仔楼"
+  ],
+  "sentence": "042 号款：灰/绿色调；花卉题材·四瓣花主纹；无边框；线条曲直相间；纹样素净。",
+  "keywords": [
+   "四瓣花",
+   "暖",
+   "曲直相间",
+   "灰",
+   "素净",
+   "绿",
+   "花卉"
+  ],
+  "confidence": "H"
+ },
+ "043": {
+  "kuan": "043",
+  "name": "卷草",
+  "subject": "花卉",
+  "motif": "卷草",
+  "colors": [
+   "绿",
+   "白"
+  ],
+  "family": "暖",
+  "symmetry": "p1",
+  "border": true,
+  "layout": [
+   "带边框"
+  ],
+  "line": "曲直相间",
+  "density": "繁复",
+  "entropy": 0.981,
+  "complexity": 0.651,
+  "n_images": 2,
+  "places": [
+   "晋江东石·古檗山庄·景庵"
+  ],
+  "sentence": "043 号款：绿/白色调；花卉题材·卷草主纹；带边框；线条曲直相间；纹样繁复。",
+  "keywords": [
+   "卷草",
+   "带边框",
+   "暖",
+   "曲直相间",
+   "白",
+   "繁复",
+   "绿",
+   "花卉"
+  ],
+  "confidence": "H"
+ },
+ "044": {
+  "kuan": "044",
+  "name": "十字",
+  "subject": "几何",
+  "motif": "十字",
+  "colors": [
+   "米",
+   "青"
+  ],
+  "family": "冷",
+  "symmetry": "p4m",
+  "border": false,
+  "layout": [
+   "中心团花",
+   "对称"
+  ],
+  "line": "曲直相间",
+  "density": "中等",
+  "entropy": 0.939,
+  "complexity": 0.577,
+  "n_images": 2,
+  "places": [
+   "晋江东石·古檗山庄·景庵"
+  ],
+  "sentence": "044 号款：米/青色调；几何题材·十字主纹；中心团花、对称；线条曲直相间；纹样中等。",
+  "keywords": [
+   "中心团花",
+   "中等",
+   "冷",
+   "几何",
+   "十字",
+   "对称",
+   "抽象",
+   "曲直相间",
+   "米",
+   "青"
+  ],
+  "confidence": "H"
+ },
+ "045": {
+  "kuan": "045",
+  "name": "卷草",
+  "subject": "花卉",
+  "motif": "卷草",
+  "colors": [
+   "白",
+   "红"
+  ],
+  "family": "暖",
+  "symmetry": "p1",
+  "border": true,
+  "layout": [
+   "带边框"
+  ],
+  "line": "曲直相间",
+  "density": "中等",
+  "entropy": 0.949,
+  "complexity": 0.624,
+  "n_images": 2,
+  "places": [
+   "晋江·梧林古村落·华侨书屋"
+  ],
+  "sentence": "045 号款：白/红色调；花卉题材·卷草主纹；带边框；线条曲直相间；纹样中等。",
+  "keywords": [
+   "中等",
+   "卷草",
+   "带边框",
+   "暖",
+   "曲直相间",
+   "白",
+   "红",
+   "花卉"
+  ],
+  "confidence": "M"
+ },
+ "046": {
+  "kuan": "046",
+  "name": "团花",
+  "subject": "花卉",
+  "motif": "团花",
+  "colors": [
+   "白",
+   "橙"
+  ],
+  "family": "暖",
+  "symmetry": "p1",
+  "border": false,
+  "layout": [
+   "满铺"
+  ],
+  "line": "曲直相间",
+  "density": "素净",
+  "entropy": 0.98,
+  "complexity": 0.268,
+  "n_images": 2,
+  "places": [
+   "南安水头·侨鲤小院旁番仔楼（程边村中南小区91号）"
+  ],
+  "sentence": "046 号款：白/橙色调；花卉题材·团花主纹；满铺；线条曲直相间；纹样素净。",
+  "keywords": [
+   "团花",
+   "暖",
+   "曲直相间",
+   "橙",
+   "满铺",
+   "白",
+   "素净",
+   "花卉"
+  ],
+  "confidence": "M"
+ },
+ "047": {
+  "kuan": "047",
+  "name": "菱形",
+  "subject": "几何",
+  "motif": "菱形",
+  "colors": [
+   "黑",
+   "绿"
+  ],
+  "family": "暖",
+  "symmetry": "p1",
+  "border": false,
+  "layout": [],
+  "line": "曲线为主",
+  "density": "繁复",
+  "entropy": 0.986,
+  "complexity": 0.772,
+  "n_images": 2,
+  "places": [
+   "南安水头·侨鲤小院旁番仔楼（程边村中南小区91号）"
+  ],
+  "sentence": "047 号款：黑/绿色调；几何题材·菱形主纹；无边框；线条曲线为主；纹样繁复。",
+  "keywords": [
+   "几何",
+   "抽象",
+   "暖",
+   "曲线为主",
+   "繁复",
+   "绿",
+   "菱形",
+   "黑"
+  ],
+  "confidence": "H"
+ },
+ "048": {
+  "kuan": "048",
+  "name": "八角星",
+  "subject": "几何",
+  "motif": "八角星",
+  "colors": [
+   "灰",
+   "蓝"
+  ],
+  "family": "冷",
+  "symmetry": "p4",
+  "border": false,
+  "layout": [
+   "中心团花",
+   "对称"
+  ],
+  "line": "曲直相间",
+  "density": "素净",
+  "entropy": 0.959,
+  "complexity": 0.255,
+  "n_images": 4,
+  "places": [
+   "晋江安海·灵水·埔顶路30 废弃古宅"
+  ],
+  "sentence": "048 号款：灰/蓝色调；几何题材·八角星主纹；中心团花、对称；线条曲直相间；纹样素净。",
+  "keywords": [
+   "中心团花",
+   "八角星",
+   "冷",
+   "几何",
+   "对称",
+   "抽象",
+   "曲直相间",
+   "灰",
+   "素净",
+   "蓝"
+  ],
+  "confidence": "H"
+ },
+ "049": {
+  "kuan": "049",
+  "name": "团花",
+  "subject": "花卉",
+  "motif": "团花",
+  "colors": [
+   "灰",
+   "蓝"
+  ],
+  "family": "冷",
+  "symmetry": "pm",
+  "border": true,
+  "layout": [
+   "带边框",
+   "中心团花",
+   "对称"
+  ],
+  "line": "曲直相间",
+  "density": "素净",
+  "entropy": 0.979,
+  "complexity": 0.034,
+  "n_images": 2,
+  "places": [
+   "晋江安海·灵水·埔顶路30 废弃古宅"
+  ],
+  "sentence": "049 号款：灰/蓝色调；花卉题材·团花主纹；带边框、中心团花、对称；线条曲直相间；纹样素净。",
+  "keywords": [
+   "中心团花",
+   "冷",
+   "团花",
+   "对称",
+   "带边框",
+   "曲直相间",
+   "灰",
+   "素净",
+   "花卉",
+   "蓝"
+  ],
+  "confidence": "M"
+ },
+ "051": {
+  "kuan": "051",
+  "name": "团花",
+  "subject": "花卉",
+  "motif": "团花",
+  "colors": [
+   "灰",
+   "白"
+  ],
+  "family": "暖",
+  "symmetry": "p1",
+  "border": false,
+  "layout": [],
+  "line": "曲直相间",
+  "density": "中等",
+  "entropy": 0.981,
+  "complexity": 0.584,
+  "n_images": 10,
+  "places": [
+   "晋江安海·灵水·灵霞南路52号 吴垂鋀大厝",
+   "泉州（来源声称）"
+  ],
+  "sentence": "051 号款：灰/白色调；花卉题材·团花主纹；无边框；线条曲直相间；纹样中等。",
+  "keywords": [
+   "中等",
+   "团花",
+   "暖",
+   "曲直相间",
+   "灰",
+   "白",
+   "花卉"
+  ],
+  "confidence": "M"
+ },
+ "052": {
+  "kuan": "052",
+  "name": "卷草",
+  "subject": "花卉",
+  "motif": "卷草",
+  "colors": [
+   "白",
+   "灰"
+  ],
+  "family": "暖",
+  "symmetry": "p1",
+  "border": false,
+  "layout": [
+   "中心团花"
+  ],
+  "line": "曲直相间",
+  "density": "繁复",
+  "entropy": 0.949,
+  "complexity": 0.691,
+  "n_images": 4,
+  "places": [
+   "晋江安海·灵水·灵霞南路52号 吴垂鋀大厝",
+   "中山路（来源声称）"
+  ],
+  "sentence": "052 号款：白/灰色调；花卉题材·卷草主纹；中心团花；线条曲直相间；纹样繁复。",
+  "keywords": [
+   "中心团花",
+   "卷草",
+   "暖",
+   "曲直相间",
+   "灰",
+   "白",
+   "繁复",
+   "花卉"
+  ],
+  "confidence": "M"
+ },
+ "053": {
+  "kuan": "053",
+  "name": "紫牡丹",
+  "subject": "花卉",
+  "motif": "牡丹",
+  "colors": [
+   "灰",
+   "黑"
+  ],
+  "family": "中性",
+  "symmetry": "p1",
+  "border": false,
+  "layout": [
+   "满铺"
+  ],
+  "line": "曲直相间",
+  "density": "素净",
+  "entropy": 0.957,
+  "complexity": 0.02,
+  "n_images": 8,
+  "places": [
+   "晋江金井·塘东村中西区82号"
+  ],
+  "sentence": "053 号款：灰/黑色调；花卉题材·牡丹主纹；满铺；线条曲直相间；纹样素净。",
+  "keywords": [
+   "中性",
+   "曲直相间",
+   "满铺",
+   "灰",
+   "牡丹",
+   "素净",
+   "紫牡丹",
+   "花卉",
+   "黑"
+  ],
+  "confidence": "M"
+ },
+ "057": {
+  "kuan": "057",
+  "name": "团花",
+  "subject": "花卉",
+  "motif": "团花",
+  "colors": [
+   "白",
+   "灰"
+  ],
+  "family": "中性",
+  "symmetry": "p1",
+  "border": true,
+  "layout": [
+   "带边框",
+   "中心团花"
+  ],
+  "line": "曲直相间",
+  "density": "素净",
+  "entropy": 0.984,
+  "complexity": 0.174,
+  "n_images": 2,
+  "places": [
+   "晋江金井·塘东村中西区82号"
+  ],
+  "sentence": "057 号款：白/灰色调；花卉题材·团花主纹；带边框、中心团花；线条曲直相间；纹样素净。",
+  "keywords": [
+   "中心团花",
+   "中性",
+   "团花",
+   "带边框",
+   "曲直相间",
+   "灰",
+   "白",
+   "素净",
+   "花卉"
+  ],
+  "confidence": "M"
+ },
+ "058": {
+  "kuan": "058",
+  "name": "卷草",
+  "subject": "花卉",
+  "motif": "卷草",
+  "colors": [
+   "灰",
+   "青"
+  ],
+  "family": "冷",
+  "symmetry": "p1",
+  "border": false,
+  "layout": [],
+  "line": "曲直相间",
+  "density": "素净",
+  "entropy": 0.979,
+  "complexity": 0.081,
+  "n_images": 2,
+  "places": [
+   "晋江金井·塘东村中西区82号"
+  ],
+  "sentence": "058 号款：灰/青色调；花卉题材·卷草主纹；无边框；线条曲直相间；纹样素净。",
+  "keywords": [
+   "冷",
+   "卷草",
+   "曲直相间",
+   "灰",
+   "素净",
+   "花卉",
+   "青"
+  ],
+  "confidence": "M"
+ },
+ "059": {
+  "kuan": "059",
+  "name": "框纹",
+  "subject": "几何",
+  "motif": "框纹",
+  "colors": [
+   "白",
+   "青"
+  ],
+  "family": "冷",
+  "symmetry": "pm",
+  "border": false,
+  "layout": [
+   "满铺",
+   "对称"
+  ],
+  "line": "直线为主",
+  "density": "繁复",
+  "entropy": 0.864,
+  "complexity": 0.893,
+  "n_images": 2,
+  "places": [
+   "晋江金井·塘东村中西区95号"
+  ],
+  "sentence": "059 号款：白/青色调；几何题材·框纹主纹；满铺、对称；线条直线为主；纹样繁复。",
+  "keywords": [
+   "冷",
+   "几何",
+   "对称",
+   "抽象",
+   "框纹",
+   "满铺",
+   "白",
+   "直线为主",
+   "繁复",
+   "青"
+  ],
+  "confidence": "H"
+ },
+ "060": {
+  "kuan": "060",
+  "name": "四瓣花",
+  "subject": "花卉",
+  "motif": "四瓣花",
+  "colors": [
+   "橙",
+   "青"
+  ],
+  "family": "暖",
+  "symmetry": "p1",
+  "border": false,
+  "layout": [
+   "中心团花"
+  ],
+  "line": "曲直相间",
+  "density": "素净",
+  "entropy": 0.978,
+  "complexity": 0.067,
+  "n_images": 5,
+  "places": [
+   "晋江金井·塘东村中西区95号"
+  ],
+  "sentence": "060 号款：橙/青色调；花卉题材·四瓣花主纹；中心团花；线条曲直相间；纹样素净。",
+  "keywords": [
+   "中心团花",
+   "四瓣花",
+   "暖",
+   "曲直相间",
+   "橙",
+   "素净",
+   "花卉",
+   "青"
+  ],
+  "confidence": "M"
+ },
+ "061": {
+  "kuan": "061",
+  "name": "团花",
+  "subject": "花卉",
+  "motif": "团花",
+  "colors": [
+   "灰",
+   "白"
+  ],
+  "family": "暖",
+  "symmetry": "p1",
+  "border": true,
+  "layout": [
+   "带边框",
+   "中心团花"
+  ],
+  "line": "曲线为主",
+  "density": "素净",
+  "entropy": 0.985,
+  "complexity": 0.04,
+  "n_images": 2,
+  "places": [
+   "晋江金井·塘东村中西区95号"
+  ],
+  "sentence": "061 号款：灰/白色调；花卉题材·团花主纹；带边框、中心团花；线条曲线为主；纹样素净。",
+  "keywords": [
+   "中心团花",
+   "团花",
+   "带边框",
+   "暖",
+   "曲线为主",
+   "灰",
+   "白",
+   "素净",
+   "花卉"
+  ],
+  "confidence": "M"
+ },
+ "062": {
+  "kuan": "062",
+  "name": "卷草",
+  "subject": "花卉",
+  "motif": "卷草",
+  "colors": [
+   "米",
+   "橙"
+  ],
+  "family": "暖",
+  "symmetry": "p1",
+  "border": false,
+  "layout": [],
+  "line": "曲线为主",
+  "density": "繁复",
+  "entropy": 0.988,
+  "complexity": 0.826,
+  "n_images": 2,
+  "places": [
+   "晋江陈埭·紫峰里东升楼（现址：永和镇坂头村）"
+  ],
+  "sentence": "062 号款：米/橙色调；花卉题材·卷草主纹；无边框；线条曲线为主；纹样繁复。",
+  "keywords": [
+   "卷草",
+   "暖",
+   "曲线为主",
+   "橙",
+   "米",
+   "繁复",
+   "花卉"
+  ],
+  "confidence": "H"
+ },
+ "063": {
+  "kuan": "063",
+  "name": "赭色回纹",
+  "subject": "几何",
+  "motif": "回纹",
+  "colors": [
+   "米",
+   "黑"
+  ],
+  "family": "暖",
+  "symmetry": "p1",
+  "border": true,
+  "layout": [
+   "带边框"
+  ],
+  "line": "曲直相间",
+  "density": "繁复",
+  "entropy": 0.915,
+  "complexity": 0.953,
+  "n_images": 2,
+  "places": [
+   "晋江陈埭·紫峰里东升楼（现址：永和镇坂头村）"
+  ],
+  "sentence": "063 号款：米/黑色调；几何题材·回纹主纹；带边框；线条曲直相间；纹样繁复。",
+  "keywords": [
+   "几何",
+   "回纹",
+   "带边框",
+   "抽象",
+   "暖",
+   "曲直相间",
+   "米",
+   "繁复",
+   "赭色回纹",
+   "黑"
+  ],
+  "confidence": "H"
+ },
+ "064": {
+  "kuan": "064",
+  "name": "八角星",
+  "subject": "几何",
+  "motif": "八角星",
+  "colors": [
+   "蓝",
+   "橙"
+  ],
+  "family": "暖",
+  "symmetry": "p1",
+  "border": true,
+  "layout": [
+   "带边框",
+   "中心团花"
+  ],
+  "line": "曲线为主",
+  "density": "繁复",
+  "entropy": 0.986,
+  "complexity": 0.705,
+  "n_images": 2,
+  "places": [
+   "泉州（来源声称）"
+  ],
+  "sentence": "064 号款：蓝/橙色调；几何题材·八角星主纹；带边框、中心团花；线条曲线为主；纹样繁复。",
+  "keywords": [
+   "中心团花",
+   "八角星",
+   "几何",
+   "带边框",
+   "抽象",
+   "暖",
+   "曲线为主",
+   "橙",
+   "繁复",
+   "蓝"
+  ],
+  "confidence": "H"
+ },
+ "065": {
+  "kuan": "065",
+  "name": "团花",
+  "subject": "花卉",
+  "motif": "团花",
+  "colors": [
+   "绿",
+   "蓝"
+  ],
+  "family": "冷",
+  "symmetry": "p2",
+  "border": false,
+  "layout": [
+   "对称"
+  ],
+  "line": "曲线为主",
+  "density": "繁复",
+  "entropy": 0.994,
+  "complexity": 0.993,
+  "n_images": 2,
+  "places": [
+   "泉州（来源声称）"
+  ],
+  "sentence": "065 号款：绿/蓝色调；花卉题材·团花主纹；对称；线条曲线为主；纹样繁复。",
+  "keywords": [
+   "冷",
+   "团花",
+   "对称",
+   "曲线为主",
+   "繁复",
+   "绿",
+   "花卉",
+   "蓝"
+  ],
+  "confidence": "M"
+ },
+ "066": {
+  "kuan": "066",
+  "name": "卷草",
+  "subject": "花卉",
+  "motif": "卷草",
+  "colors": [
+   "青",
+   "绿"
+  ],
+  "family": "冷",
+  "symmetry": "p1",
+  "border": false,
+  "layout": [
+   "中心团花"
+  ],
+  "line": "曲直相间",
+  "density": "素净",
+  "entropy": 0.977,
+  "complexity": 0.134,
+  "n_images": 2,
+  "places": [
+   "泉州（来源声称）"
+  ],
+  "sentence": "066 号款：青/绿色调；花卉题材·卷草主纹；中心团花；线条曲直相间；纹样素净。",
+  "keywords": [
+   "中心团花",
+   "冷",
+   "卷草",
+   "曲直相间",
+   "素净",
+   "绿",
+   "花卉",
+   "青"
+  ],
+  "confidence": "M"
+ },
+ "067": {
+  "kuan": "067",
+  "name": "卷草",
+  "subject": "花卉",
+  "motif": "卷草",
+  "colors": [
+   "黑",
+   "橙"
+  ],
+  "family": "暖",
+  "symmetry": "p1",
+  "border": false,
+  "layout": [
+   "满铺"
+  ],
+  "line": "曲直相间",
+  "density": "繁复",
+  "entropy": 0.965,
+  "complexity": 0.698,
+  "n_images": 6,
+  "places": [
+   "泉州（来源声称）"
+  ],
+  "sentence": "067 号款：黑/橙色调；花卉题材·卷草主纹；满铺；线条曲直相间；纹样繁复。",
+  "keywords": [
+   "卷草",
+   "暖",
+   "曲直相间",
+   "橙",
+   "满铺",
+   "繁复",
+   "花卉",
+   "黑"
+  ],
+  "confidence": "M"
+ },
+ "068": {
+  "kuan": "068",
+  "name": "卷草",
+  "subject": "花卉",
+  "motif": "卷草",
+  "colors": [
+   "绿",
+   "黑"
+  ],
+  "family": "暖",
+  "symmetry": "p1",
+  "border": true,
+  "layout": [
+   "带边框"
+  ],
+  "line": "曲线为主",
+  "density": "中等",
+  "entropy": 0.991,
+  "complexity": 0.51,
+  "n_images": 2,
+  "places": [
+   "泉州（来源声称）"
+  ],
+  "sentence": "068 号款：绿/黑色调；花卉题材·卷草主纹；带边框；线条曲线为主；纹样中等。",
+  "keywords": [
+   "中等",
+   "卷草",
+   "带边框",
+   "暖",
+   "曲线为主",
+   "绿",
+   "花卉",
+   "黑"
+  ],
+  "confidence": "M"
+ },
+ "069": {
+  "kuan": "069",
+  "name": "团花",
+  "subject": "花卉",
+  "motif": "团花",
+  "colors": [
+   "白",
+   "青"
+  ],
+  "family": "冷",
+  "symmetry": "p1",
+  "border": false,
+  "layout": [],
+  "line": "曲线为主",
+  "density": "中等",
+  "entropy": 0.985,
+  "complexity": 0.497,
+  "n_images": 6,
+  "places": [
+   "泉州（来源声称）"
+  ],
+  "sentence": "069 号款：白/青色调；花卉题材·团花主纹；无边框；线条曲线为主；纹样中等。",
+  "keywords": [
+   "中等",
+   "冷",
+   "团花",
+   "曲线为主",
+   "白",
+   "花卉",
+   "青"
+  ],
+  "confidence": "M"
+ },
+ "070": {
+  "kuan": "070",
+  "name": "团花",
+  "subject": "花卉",
+  "motif": "团花",
+  "colors": [
+   "米",
+   "黑"
+  ],
+  "family": "暖",
+  "symmetry": "p1",
+  "border": true,
+  "layout": [
+   "带边框",
+   "中心团花"
+  ],
+  "line": "曲线为主",
+  "density": "繁复",
+  "entropy": 0.987,
+  "complexity": 0.758,
+  "n_images": 10,
+  "places": [
+   "泉州（来源声称）"
+  ],
+  "sentence": "070 号款：米/黑色调；花卉题材·团花主纹；带边框、中心团花；线条曲线为主；纹样繁复。",
+  "keywords": [
+   "中心团花",
+   "团花",
+   "带边框",
+   "暖",
+   "曲线为主",
+   "米",
+   "繁复",
+   "花卉",
+   "黑"
+  ],
+  "confidence": "M"
+ },
+ "071": {
+  "kuan": "071",
+  "name": "吊钟花",
+  "subject": "花卉",
+  "motif": "吊钟花",
+  "colors": [
+   "米",
+   "青"
+  ],
+  "family": "暖",
+  "symmetry": "p1",
+  "border": true,
+  "layout": [
+   "带边框",
+   "中心团花"
+  ],
+  "line": "曲线为主",
+  "density": "素净",
+  "entropy": 0.985,
+  "complexity": 0.275,
+  "n_images": 4,
+  "places": [
+   "泉州（来源声称）"
+  ],
+  "sentence": "071 号款：米/青色调；花卉题材·吊钟花主纹；带边框、中心团花；线条曲线为主；纹样素净。",
+  "keywords": [
+   "中心团花",
+   "吊钟花",
+   "带边框",
+   "暖",
+   "曲线为主",
+   "米",
+   "素净",
+   "花卉",
+   "青"
+  ],
+  "confidence": "H"
+ },
+ "073": {
+  "kuan": "073",
+  "name": "紫罗兰",
+  "subject": "花卉",
+  "motif": "紫罗兰",
+  "colors": [
+   "白",
+   "绿"
+  ],
+  "family": "暖",
+  "symmetry": "p1",
+  "border": true,
+  "layout": [
+   "带边框",
+   "中心团花"
+  ],
+  "line": "曲线为主",
+  "density": "素净",
+  "entropy": 0.987,
+  "complexity": 0.282,
+  "n_images": 6,
+  "places": [
+   "泉州（来源声称）"
+  ],
+  "sentence": "073 号款：白/绿色调；花卉题材·紫罗兰主纹；带边框、中心团花；线条曲线为主；纹样素净。",
+  "keywords": [
+   "中心团花",
+   "带边框",
+   "暖",
+   "曲线为主",
+   "白",
+   "素净",
+   "紫罗兰",
+   "绿",
+   "花卉"
+  ],
+  "confidence": "H"
+ },
+ "074": {
+  "kuan": "074",
+  "name": "团花",
+  "subject": "花卉",
+  "motif": "团花",
+  "colors": [
+   "白",
+   "青"
+  ],
+  "family": "冷",
+  "symmetry": "p1",
+  "border": false,
+  "layout": [
+   "满铺"
+  ],
+  "line": "曲线为主",
+  "density": "繁复",
+  "entropy": 0.986,
+  "complexity": 0.899,
+  "n_images": 2,
+  "places": [
+   "泉州（来源声称）"
+  ],
+  "sentence": "074 号款：白/青色调；花卉题材·团花主纹；满铺；线条曲线为主；纹样繁复。",
+  "keywords": [
+   "冷",
+   "团花",
+   "曲线为主",
+   "满铺",
+   "白",
+   "繁复",
+   "花卉",
+   "青"
+  ],
+  "confidence": "M"
+ },
+ "075": {
+  "kuan": "075",
+  "name": "黑白回纹",
+  "subject": "几何",
+  "motif": "回纹",
+  "colors": [
+   "白",
+   "黑"
+  ],
+  "family": "冷",
+  "symmetry": "p2",
+  "border": true,
+  "layout": [
+   "带边框",
+   "对称"
+  ],
+  "line": "直线为主",
+  "density": "繁复",
+  "entropy": 0.897,
+  "complexity": 1.0,
+  "n_images": 14,
+  "places": [
+   "泉州（来源声称）"
+  ],
+  "sentence": "075 号款：白/黑色调；几何题材·回纹主纹；带边框、对称；线条直线为主；纹样繁复。",
+  "keywords": [
+   "冷",
+   "几何",
+   "回纹",
+   "对称",
+   "带边框",
+   "抽象",
+   "白",
+   "直线为主",
+   "繁复",
+   "黑",
+   "黑白回纹"
+  ],
+  "confidence": "H"
+ },
+ "077": {
+  "kuan": "077",
+  "name": "团花",
+  "subject": "花卉",
+  "motif": "团花",
+  "colors": [
+   "白",
+   "青"
+  ],
+  "family": "暖",
+  "symmetry": "p1",
+  "border": true,
+  "layout": [
+   "带边框",
+   "中心团花"
+  ],
+  "line": "曲直相间",
+  "density": "素净",
+  "entropy": 0.976,
+  "complexity": 0.027,
+  "n_images": 2,
+  "places": [
+   "泉州（来源声称）"
+  ],
+  "sentence": "077 号款：白/青色调；花卉题材·团花主纹；带边框、中心团花；线条曲直相间；纹样素净。",
+  "keywords": [
+   "中心团花",
+   "团花",
+   "带边框",
+   "暖",
+   "曲直相间",
+   "白",
+   "素净",
+   "花卉",
+   "青"
+  ],
+  "confidence": "M"
+ },
+ "078": {
+  "kuan": "078",
+  "name": "团花",
+  "subject": "花卉",
+  "motif": "团花",
+  "colors": [
+   "橙",
+   "黄"
+  ],
+  "family": "暖",
+  "symmetry": "p1",
+  "border": false,
+  "layout": [
+   "中心团花"
+  ],
+  "line": "曲线为主",
+  "density": "中等",
+  "entropy": 0.989,
+  "complexity": 0.423,
+  "n_images": 2,
+  "places": [
+   "泉州（来源声称）"
+  ],
+  "sentence": "078 号款：橙/黄色调；花卉题材·团花主纹；中心团花；线条曲线为主；纹样中等。",
+  "keywords": [
+   "中心团花",
+   "中等",
+   "团花",
+   "暖",
+   "曲线为主",
+   "橙",
+   "花卉",
+   "黄"
+  ],
+  "confidence": "M"
+ },
+ "079": {
+  "kuan": "079",
+  "name": "玫瑰",
+  "subject": "花卉",
+  "motif": "玫瑰",
+  "colors": [
+   "白",
+   "黑"
+  ],
+  "family": "暖",
+  "symmetry": "p4",
+  "border": true,
+  "layout": [
+   "带边框",
+   "中心团花",
+   "对称"
+  ],
+  "line": "曲直相间",
+  "density": "繁复",
+  "entropy": 0.98,
+  "complexity": 0.846,
+  "n_images": 4,
+  "places": [
+   "泉州（来源声称）"
+  ],
+  "sentence": "079 号款：白/黑色调；花卉题材·玫瑰主纹；带边框、中心团花、对称；线条曲直相间；纹样繁复。",
+  "keywords": [
+   "中心团花",
+   "对称",
+   "带边框",
+   "暖",
+   "曲直相间",
+   "玫瑰",
+   "白",
+   "繁复",
+   "花卉",
+   "黑"
+  ],
+  "confidence": "H"
+ },
+ "080": {
+  "kuan": "080",
+  "name": "玫瑰",
+  "subject": "花卉",
+  "motif": "玫瑰",
+  "colors": [
+   "白",
+   "灰"
+  ],
+  "family": "中性",
+  "symmetry": "p1",
+  "border": true,
+  "layout": [
+   "带边框",
+   "中心团花"
+  ],
+  "line": "曲线为主",
+  "density": "中等",
+  "entropy": 0.985,
+  "complexity": 0.416,
+  "n_images": 11,
+  "places": [
+   "泉州（来源声称）"
+  ],
+  "sentence": "080 号款：白/灰色调；花卉题材·玫瑰主纹；带边框、中心团花；线条曲线为主；纹样中等。",
+  "keywords": [
+   "中心团花",
+   "中性",
+   "中等",
+   "带边框",
+   "曲线为主",
+   "灰",
+   "玫瑰",
+   "白",
+   "花卉"
+  ],
+  "confidence": "H"
+ },
+ "081": {
+  "kuan": "081",
+  "name": "团花",
+  "subject": "花卉",
+  "motif": "团花",
+  "colors": [
+   "白",
+   "青"
+  ],
+  "family": "暖",
+  "symmetry": "p1",
+  "border": true,
+  "layout": [
+   "带边框",
+   "中心团花"
+  ],
+  "line": "曲直相间",
+  "density": "中等",
+  "entropy": 0.978,
+  "complexity": 0.389,
+  "n_images": 4,
+  "places": [
+   "泉州（来源声称）"
+  ],
+  "sentence": "081 号款：白/青色调；花卉题材·团花主纹；带边框、中心团花；线条曲直相间；纹样中等。",
+  "keywords": [
+   "中心团花",
+   "中等",
+   "团花",
+   "带边框",
+   "暖",
+   "曲直相间",
+   "白",
+   "花卉",
+   "青"
+  ],
+  "confidence": "M"
+ },
+ "082": {
+  "kuan": "082",
+  "name": "菱形",
+  "subject": "几何",
+  "motif": "菱形",
+  "colors": [
+   "白",
+   "绿"
+  ],
+  "family": "暖",
+  "symmetry": "p4m",
+  "border": true,
+  "layout": [
+   "带边框",
+   "满铺",
+   "对称"
+  ],
+  "line": "曲直相间",
+  "density": "素净",
+  "entropy": 0.969,
+  "complexity": 0.295,
+  "n_images": 4,
+  "places": [
+   "泉州（来源声称）"
+  ],
+  "sentence": "082 号款：白/绿色调；几何题材·菱形主纹；带边框、满铺、对称；线条曲直相间；纹样素净。",
+  "keywords": [
+   "几何",
+   "对称",
+   "带边框",
+   "抽象",
+   "暖",
+   "曲直相间",
+   "满铺",
+   "白",
+   "素净",
+   "绿",
+   "菱形"
+  ],
+  "confidence": "H"
+ },
+ "083": {
+  "kuan": "083",
+  "name": "十字",
+  "subject": "几何",
+  "motif": "十字",
+  "colors": [
+   "蓝",
+   "黄"
+  ],
+  "family": "暖",
+  "symmetry": "p4m",
+  "border": false,
+  "layout": [
+   "对称"
+  ],
+  "line": "曲直相间",
+  "density": "繁复",
+  "entropy": 0.979,
+  "complexity": 0.919,
+  "n_images": 6,
+  "places": [
+   "陈慈黉故居（来源声称）"
+  ],
+  "sentence": "083 号款：蓝/黄色调；几何题材·十字主纹；对称；线条曲直相间；纹样繁复。",
+  "keywords": [
+   "几何",
+   "十字",
+   "对称",
+   "抽象",
+   "暖",
+   "曲直相间",
+   "繁复",
+   "蓝",
+   "黄"
+  ],
+  "confidence": "H"
+ },
+ "084": {
+  "kuan": "084",
+  "name": "框纹",
+  "subject": "几何",
+  "motif": "框纹",
+  "colors": [
+   "白",
+   "青"
+  ],
+  "family": "冷",
+  "symmetry": "p4m",
+  "border": false,
+  "layout": [
+   "中心团花",
+   "对称"
+  ],
+  "line": "曲直相间",
+  "density": "繁复",
+  "entropy": 0.981,
+  "complexity": 0.96,
+  "n_images": 6,
+  "places": [
+   "陈慈黉故居（来源声称）"
+  ],
+  "sentence": "084 号款：白/青色调；几何题材·框纹主纹；中心团花、对称；线条曲直相间；纹样繁复。",
+  "keywords": [
+   "中心团花",
+   "冷",
+   "几何",
+   "对称",
+   "抽象",
+   "曲直相间",
+   "框纹",
+   "白",
+   "繁复",
+   "青"
+  ],
+  "confidence": "H"
+ },
+ "085": {
+  "kuan": "085",
+  "name": "八角星",
+  "subject": "几何",
+  "motif": "八角星",
+  "colors": [
+   "白",
+   "绿"
+  ],
+  "family": "冷",
+  "symmetry": "p1",
+  "border": true,
+  "layout": [
+   "带边框",
+   "中心团花"
+  ],
+  "line": "曲直相间",
+  "density": "素净",
+  "entropy": 0.94,
+  "complexity": 0.148,
+  "n_images": 6,
+  "places": [
+   "陈慈黉故居（来源声称）"
+  ],
+  "sentence": "085 号款：白/绿色调；几何题材·八角星主纹；带边框、中心团花；线条曲直相间；纹样素净。",
+  "keywords": [
+   "中心团花",
+   "八角星",
+   "冷",
+   "几何",
+   "带边框",
+   "抽象",
+   "曲直相间",
+   "白",
+   "素净",
+   "绿"
+  ],
+  "confidence": "H"
+ },
+ "086": {
+  "kuan": "086",
+  "name": "山茶",
+  "subject": "花卉",
+  "motif": "茶花",
+  "colors": [
+   "黄",
+   "绿"
+  ],
+  "family": "暖",
+  "symmetry": "p1",
+  "border": true,
+  "layout": [
+   "带边框"
+  ],
+  "line": "曲直相间",
+  "density": "中等",
+  "entropy": 0.982,
+  "complexity": 0.537,
+  "n_images": 2,
+  "places": [
+   "陈慈黉故居（来源声称）"
+  ],
+  "sentence": "086 号款：黄/绿色调；花卉题材·茶花主纹；带边框；线条曲直相间；纹样中等。",
+  "keywords": [
+   "中等",
+   "山茶",
+   "带边框",
+   "暖",
+   "曲直相间",
+   "绿",
+   "花卉",
+   "茶花",
+   "黄"
+  ],
+  "confidence": "H"
+ },
+ "087": {
+  "kuan": "087",
+  "name": "象神",
+  "subject": "人物",
+  "motif": "象神",
+  "colors": [
+   "灰",
+   "青"
+  ],
+  "family": "冷",
+  "symmetry": "p1",
+  "border": true,
+  "layout": [
+   "带边框",
+   "中心团花"
+  ],
+  "line": "曲直相间",
+  "density": "中等",
+  "entropy": 0.98,
+  "complexity": 0.43,
+  "n_images": 8,
+  "places": [
+   "陈慈黉故居（来源声称）",
+   "厦门（来源声称）"
+  ],
+  "sentence": "087 号款：灰/青色调；人物题材·象神主纹；带边框、中心团花；线条曲直相间；纹样中等。",
+  "keywords": [
+   "中心团花",
+   "中等",
+   "人物",
+   "具象",
+   "冷",
+   "带边框",
+   "曲直相间",
+   "灰",
+   "象神",
+   "青"
+  ],
+  "confidence": "H"
+ },
+ "091": {
+  "kuan": "091",
+  "name": "粉牡丹",
+  "subject": "花卉",
+  "motif": "牡丹",
+  "colors": [
+   "绿",
+   "红"
+  ],
+  "family": "暖",
+  "symmetry": "p1",
+  "border": false,
+  "layout": [
+   "中心团花"
+  ],
+  "line": "曲线为主",
+  "density": "中等",
+  "entropy": 0.991,
+  "complexity": 0.557,
+  "n_images": 6,
+  "places": [
+   "陈慈黉故居（来源声称）"
+  ],
+  "sentence": "091 号款：绿/红色调；花卉题材·牡丹主纹；中心团花；线条曲线为主；纹样中等。",
+  "keywords": [
+   "中心团花",
+   "中等",
+   "暖",
+   "曲线为主",
+   "牡丹",
+   "粉牡丹",
+   "红",
+   "绿",
+   "花卉"
+  ],
+  "confidence": "H"
+ },
+ "092": {
+  "kuan": "092",
+  "name": "卷草",
+  "subject": "花卉",
+  "motif": "卷草",
+  "colors": [
+   "白",
+   "绿"
+  ],
+  "family": "暖",
+  "symmetry": "p1",
+  "border": true,
+  "layout": [
+   "带边框",
+   "中心团花"
+  ],
+  "line": "曲直相间",
+  "density": "繁复",
+  "entropy": 0.91,
+  "complexity": 0.987,
+  "n_images": 2,
+  "places": [
+   "厦门（来源声称）"
+  ],
+  "sentence": "092 号款：白/绿色调；花卉题材·卷草主纹；带边框、中心团花；线条曲直相间；纹样繁复。",
+  "keywords": [
+   "中心团花",
+   "卷草",
+   "带边框",
+   "暖",
+   "曲直相间",
+   "白",
+   "繁复",
+   "绿",
+   "花卉"
+  ],
+  "confidence": "H"
+ },
+ "093": {
+  "kuan": "093",
+  "name": "叶",
+  "subject": "花卉",
+  "motif": "叶",
+  "colors": [
+   "白",
+   "米"
+  ],
+  "family": "暖",
+  "symmetry": "p1",
+  "border": false,
+  "layout": [],
+  "line": "曲直相间",
+  "density": "繁复",
+  "entropy": 0.95,
+  "complexity": 0.765,
+  "n_images": 2,
+  "places": [
+   "厦门（来源声称）"
+  ],
+  "sentence": "093 号款：白/米色调；花卉题材·叶主纹；无边框；线条曲直相间；纹样繁复。",
+  "keywords": [
+   "叶",
+   "暖",
+   "曲直相间",
+   "白",
+   "米",
+   "繁复",
+   "花卉"
+  ],
+  "confidence": "H"
+ },
+ "094": {
+  "kuan": "094",
+  "name": "团花",
+  "subject": "花卉",
+  "motif": "团花",
+  "colors": [
+   "绿",
+   "白"
+  ],
+  "family": "中性",
+  "symmetry": "p1",
+  "border": false,
+  "layout": [],
+  "line": "曲线为主",
+  "density": "繁复",
+  "entropy": 0.995,
+  "complexity": 0.711,
+  "n_images": 4,
+  "places": [
+   "厦门（来源声称）"
+  ],
+  "sentence": "094 号款：绿/白色调；花卉题材·团花主纹；无边框；线条曲线为主；纹样繁复。",
+  "keywords": [
+   "中性",
+   "团花",
+   "曲线为主",
+   "白",
+   "繁复",
+   "绿",
+   "花卉"
+  ],
+  "confidence": "M"
+ },
+ "095": {
+  "kuan": "095",
+  "name": "卷草",
+  "subject": "花卉",
+  "motif": "卷草",
+  "colors": [
+   "白",
+   "橙"
+  ],
+  "family": "暖",
+  "symmetry": "p1",
+  "border": false,
+  "layout": [],
+  "line": "曲线为主",
+  "density": "繁复",
+  "entropy": 0.99,
+  "complexity": 0.926,
+  "n_images": 2,
+  "places": [
+   "厦门（来源声称）"
+  ],
+  "sentence": "095 号款：白/橙色调；花卉题材·卷草主纹；无边框；线条曲线为主；纹样繁复。",
+  "keywords": [
+   "卷草",
+   "暖",
+   "曲线为主",
+   "橙",
+   "白",
+   "繁复",
+   "花卉"
+  ],
+  "confidence": "H"
+ },
+ "096": {
+  "kuan": "096",
+  "name": "菊",
+  "subject": "花卉",
+  "motif": "菊",
+  "colors": [
+   "白",
+   "红"
+  ],
+  "family": "暖",
+  "symmetry": "p1",
+  "border": false,
+  "layout": [
+   "中心团花"
+  ],
+  "line": "曲直相间",
+  "density": "繁复",
+  "entropy": 0.982,
+  "complexity": 0.859,
+  "n_images": 2,
+  "places": [
+   "厦门（来源声称）"
+  ],
+  "sentence": "096 号款：白/红色调；花卉题材·菊主纹；中心团花；线条曲直相间；纹样繁复。",
+  "keywords": [
+   "中心团花",
+   "暖",
+   "曲直相间",
+   "白",
+   "繁复",
+   "红",
+   "花卉",
+   "菊"
+  ],
+  "confidence": "H"
+ },
+ "097": {
+  "kuan": "097",
+  "name": "卷草",
+  "subject": "花卉",
+  "motif": "卷草",
+  "colors": [
+   "米",
+   "橙"
+  ],
+  "family": "暖",
+  "symmetry": "p1",
+  "border": false,
+  "layout": [
+   "满铺"
+  ],
+  "line": "曲直相间",
+  "density": "中等",
+  "entropy": 0.949,
+  "complexity": 0.617,
+  "n_images": 2,
+  "places": [
+   "厦门（来源声称）"
+  ],
+  "sentence": "097 号款：米/橙色调；花卉题材·卷草主纹；满铺；线条曲直相间；纹样中等。",
+  "keywords": [
+   "中等",
+   "卷草",
+   "暖",
+   "曲直相间",
+   "橙",
+   "满铺",
+   "米",
+   "花卉"
+  ],
+  "confidence": "H"
+ },
+ "098": {
+  "kuan": "098",
+  "name": "团花",
+  "subject": "花卉",
+  "motif": "团花",
+  "colors": [
+   "米",
+   "橙"
+  ],
+  "family": "暖",
+  "symmetry": "p1",
+  "border": true,
+  "layout": [
+   "带边框",
+   "中心团花"
+  ],
+  "line": "曲线为主",
+  "density": "繁复",
+  "entropy": 0.986,
+  "complexity": 0.678,
+  "n_images": 2,
+  "places": [
+   "中山路（来源声称）"
+  ],
+  "sentence": "098 号款：米/橙色调；花卉题材·团花主纹；带边框、中心团花；线条曲线为主；纹样繁复。",
+  "keywords": [
+   "中心团花",
+   "团花",
+   "带边框",
+   "暖",
+   "曲线为主",
+   "橙",
+   "米",
+   "繁复",
+   "花卉"
+  ],
+  "confidence": "M"
+ },
+ "099": {
+  "kuan": "099",
+  "name": "团花",
+  "subject": "花卉",
+  "motif": "团花",
+  "colors": [
+   "青",
+   "米"
+  ],
+  "family": "暖",
+  "symmetry": "p1",
+  "border": false,
+  "layout": [],
+  "line": "曲直相间",
+  "density": "中等",
+  "entropy": 0.975,
+  "complexity": 0.403,
+  "n_images": 2,
+  "places": [
+   "中山路（来源声称）"
+  ],
+  "sentence": "099 号款：青/米色调；花卉题材·团花主纹；无边框；线条曲直相间；纹样中等。",
+  "keywords": [
+   "中等",
+   "团花",
+   "暖",
+   "曲直相间",
+   "米",
+   "花卉",
+   "青"
+  ],
+  "confidence": "M"
+ },
+ "100": {
+  "kuan": "100",
+  "name": "框纹",
+  "subject": "几何",
+  "motif": "框纹",
+  "colors": [
+   "米",
+   "橙"
+  ],
+  "family": "暖",
+  "symmetry": "p2",
+  "border": false,
+  "layout": [
+   "满铺",
+   "对称"
+  ],
+  "line": "曲直相间",
+  "density": "繁复",
+  "entropy": 0.979,
+  "complexity": 0.745,
+  "n_images": 2,
+  "places": [
+   "中山路（来源声称）"
+  ],
+  "sentence": "100 号款：米/橙色调；几何题材·框纹主纹；满铺、对称；线条曲直相间；纹样繁复。",
+  "keywords": [
+   "几何",
+   "对称",
+   "抽象",
+   "暖",
+   "曲直相间",
+   "框纹",
+   "橙",
+   "满铺",
+   "米",
+   "繁复"
+  ],
+  "confidence": "H"
+ },
+ "101": {
+  "kuan": "101",
+  "name": "框纹",
+  "subject": "几何",
+  "motif": "框纹",
+  "colors": [
+   "米",
+   "橙"
+  ],
+  "family": "暖",
+  "symmetry": "p4m",
+  "border": false,
+  "layout": [
+   "满铺",
+   "对称"
+  ],
+  "line": "曲直相间",
+  "density": "繁复",
+  "entropy": 0.984,
+  "complexity": 0.685,
+  "n_images": 2,
+  "places": [
+   "中山路（来源声称）"
+  ],
+  "sentence": "101 号款：米/橙色调；几何题材·框纹主纹；满铺、对称；线条曲直相间；纹样繁复。",
+  "keywords": [
+   "几何",
+   "对称",
+   "抽象",
+   "暖",
+   "曲直相间",
+   "框纹",
+   "橙",
+   "满铺",
+   "米",
+   "繁复"
+  ],
+  "confidence": "H"
+ },
+ "102": {
+  "kuan": "102",
+  "name": "卷草",
+  "subject": "花卉",
+  "motif": "卷草",
+  "colors": [
+   "米",
+   "橙"
+  ],
+  "family": "暖",
+  "symmetry": "p2",
+  "border": false,
+  "layout": [
+   "对称"
+  ],
+  "line": "曲直相间",
+  "density": "中等",
+  "entropy": 0.971,
+  "complexity": 0.517,
+  "n_images": 2,
+  "places": [
+   "中山路（来源声称）"
+  ],
+  "sentence": "102 号款：米/橙色调；花卉题材·卷草主纹；对称；线条曲直相间；纹样中等。",
+  "keywords": [
+   "中等",
+   "卷草",
+   "对称",
+   "暖",
+   "曲直相间",
+   "橙",
+   "米",
+   "花卉"
+  ],
+  "confidence": "M"
+ },
+ "105": {
+  "kuan": "105",
+  "name": "卷草",
+  "subject": "花卉",
+  "motif": "卷草",
+  "colors": [
+   "米",
+   "橙"
+  ],
+  "family": "暖",
+  "symmetry": "p1",
+  "border": false,
+  "layout": [
+   "满铺"
+  ],
+  "line": "曲直相间",
+  "density": "素净",
+  "entropy": 0.98,
+  "complexity": 0.161,
+  "n_images": 2,
+  "places": [
+   "中山路（来源声称）"
+  ],
+  "sentence": "105 号款：米/橙色调；花卉题材·卷草主纹；满铺；线条曲直相间；纹样素净。",
+  "keywords": [
+   "卷草",
+   "暖",
+   "曲直相间",
+   "橙",
+   "满铺",
+   "米",
+   "素净",
+   "花卉"
+  ],
+  "confidence": "M"
+ },
+ "106": {
+  "kuan": "106",
+  "name": "橙玫瑰八角",
+  "subject": "花卉",
+  "motif": "玫瑰",
+  "colors": [
+   "米",
+   "黑"
+  ],
+  "family": "冷",
+  "symmetry": "p1",
+  "border": true,
+  "layout": [
+   "带边框"
+  ],
+  "line": "曲直相间",
+  "density": "繁复",
+  "entropy": 0.944,
+  "complexity": 0.886,
+  "n_images": 2,
+  "places": [
+   "中山路（来源声称）"
+  ],
+  "sentence": "106 号款：米/黑色调；花卉题材·玫瑰主纹；带边框；线条曲直相间；纹样繁复。",
+  "keywords": [
+   "冷",
+   "带边框",
+   "曲直相间",
+   "橙玫瑰八角",
+   "玫瑰",
+   "米",
+   "繁复",
+   "花卉",
+   "黑"
+  ],
+  "confidence": "H"
+ },
+ "108": {
+  "kuan": "108",
+  "name": "玫瑰",
+  "subject": "花卉",
+  "motif": "玫瑰",
+  "colors": [
+   "橙",
+   "米"
+  ],
+  "family": "暖",
+  "symmetry": "p1",
+  "border": false,
+  "layout": [
+   "满铺"
+  ],
+  "line": "曲直相间",
+  "density": "素净",
+  "entropy": 0.975,
+  "complexity": 0.121,
+  "n_images": 4,
+  "places": [
+   "晋江金井·塘东村中西区95号",
+   "中山路（来源声称）"
+  ],
+  "sentence": "108 号款：橙/米色调；花卉题材·玫瑰主纹；满铺；线条曲直相间；纹样素净。",
+  "keywords": [
+   "暖",
+   "曲直相间",
+   "橙",
+   "满铺",
+   "玫瑰",
+   "米",
+   "素净",
+   "花卉"
+  ],
+  "confidence": "M"
+ },
+ "109": {
+  "kuan": "109",
+  "name": "八角星",
+  "subject": "几何",
+  "motif": "八角星",
+  "colors": [
+   "白",
+   "蓝"
+  ],
+  "family": "冷",
+  "symmetry": "pm",
+  "border": true,
+  "layout": [
+   "带边框",
+   "中心团花",
+   "对称"
+  ],
+  "line": "直线为主",
+  "density": "中等",
+  "entropy": 0.885,
+  "complexity": 0.644,
+  "n_images": 5,
+  "places": [
+   "陈慈黉故居（来源声称）"
+  ],
+  "sentence": "109 号款：白/蓝色调；几何题材·八角星主纹；带边框、中心团花、对称；线条直线为主；纹样中等。",
+  "keywords": [
+   "中心团花",
+   "中等",
+   "八角星",
+   "冷",
+   "几何",
+   "对称",
+   "带边框",
+   "抽象",
+   "白",
+   "直线为主",
+   "蓝"
+  ],
+  "confidence": "H"
+ },
+ "110": {
+  "kuan": "110",
+  "name": "十字",
+  "subject": "几何",
+  "motif": "十字",
+  "colors": [
+   "黄",
+   "白"
+  ],
+  "family": "暖",
+  "symmetry": "p4m",
+  "border": false,
+  "layout": [
+   "对称"
+  ],
+  "line": "直线为主",
+  "density": "中等",
+  "entropy": 0.848,
+  "complexity": 0.53,
+  "n_images": 2,
+  "places": [
+   "陈慈黉故居（来源声称）"
+  ],
+  "sentence": "110 号款：黄/白色调；几何题材·十字主纹；对称；线条直线为主；纹样中等。",
+  "keywords": [
+   "中等",
+   "几何",
+   "十字",
+   "对称",
+   "抽象",
+   "暖",
+   "白",
+   "直线为主",
+   "黄"
+  ],
+  "confidence": "H"
+ },
+ "111": {
+  "kuan": "111",
+  "name": "三角",
+  "subject": "几何",
+  "motif": "三角",
+  "colors": [
+   "灰",
+   "白"
+  ],
+  "family": "暖",
+  "symmetry": "p4m",
+  "border": false,
+  "layout": [
+   "满铺",
+   "对称"
+  ],
+  "line": "直线为主",
+  "density": "素净",
+  "entropy": 0.796,
+  "complexity": 0.107,
+  "n_images": 2,
+  "places": [
+   "陈慈黉故居（来源声称）"
+  ],
+  "sentence": "111 号款：灰/白色调；几何题材·三角主纹；满铺、对称；线条直线为主；纹样素净。",
+  "keywords": [
+   "三角",
+   "几何",
+   "对称",
+   "抽象",
+   "暖",
+   "满铺",
+   "灰",
+   "白",
+   "直线为主",
+   "素净"
+  ],
+  "confidence": "H"
+ },
+ "112": {
+  "kuan": "112",
+  "name": "框纹",
+  "subject": "几何",
+  "motif": "框纹",
+  "colors": [
+   "白",
+   "灰"
+  ],
+  "family": "暖",
+  "symmetry": "p2",
+  "border": false,
+  "layout": [
+   "满铺",
+   "对称"
+  ],
+  "line": "直线为主",
+  "density": "中等",
+  "entropy": 0.891,
+  "complexity": 0.315,
+  "n_images": 2,
+  "places": [
+   "陈慈黉故居（来源声称）"
+  ],
+  "sentence": "112 号款：白/灰色调；几何题材·框纹主纹；满铺、对称；线条直线为主；纹样中等。",
+  "keywords": [
+   "中等",
+   "几何",
+   "对称",
+   "抽象",
+   "暖",
+   "框纹",
+   "满铺",
+   "灰",
+   "白",
+   "直线为主"
+  ],
+  "confidence": "H"
+ },
+ "113": {
+  "kuan": "113",
+  "name": "菱形",
+  "subject": "几何",
+  "motif": "菱形",
+  "colors": [
+   "白",
+   "橙"
+  ],
+  "family": "暖",
+  "symmetry": "p4m",
+  "border": false,
+  "layout": [
+   "中心团花",
+   "对称"
+  ],
+  "line": "直线为主",
+  "density": "中等",
+  "entropy": 0.878,
+  "complexity": 0.463,
+  "n_images": 2,
+  "places": [
+   "陈慈黉故居（来源声称）"
+  ],
+  "sentence": "113 号款：白/橙色调；几何题材·菱形主纹；中心团花、对称；线条直线为主；纹样中等。",
+  "keywords": [
+   "中心团花",
+   "中等",
+   "几何",
+   "对称",
+   "抽象",
+   "暖",
+   "橙",
+   "白",
+   "直线为主",
+   "菱形"
+  ],
+  "confidence": "H"
+ },
+ "114": {
+  "kuan": "114",
+  "name": "三角",
+  "subject": "几何",
+  "motif": "三角",
+  "colors": [
+   "橙",
+   "白"
+  ],
+  "family": "暖",
+  "symmetry": "p2",
+  "border": false,
+  "layout": [
+   "满铺",
+   "对称"
+  ],
+  "line": "直线为主",
+  "density": "素净",
+  "entropy": 0.783,
+  "complexity": 0.128,
+  "n_images": 2,
+  "places": [
+   "陈慈黉故居（来源声称）"
+  ],
+  "sentence": "114 号款：橙/白色调；几何题材·三角主纹；满铺、对称；线条直线为主；纹样素净。",
+  "keywords": [
+   "三角",
+   "几何",
+   "对称",
+   "抽象",
+   "暖",
+   "橙",
+   "满铺",
+   "白",
+   "直线为主",
+   "素净"
+  ],
+  "confidence": "H"
+ },
+ "115": {
+  "kuan": "115",
+  "name": "三角",
+  "subject": "几何",
+  "motif": "三角",
+  "colors": [
+   "白",
+   "绿"
+  ],
+  "family": "暖",
+  "symmetry": "pm",
+  "border": true,
+  "layout": [
+   "带边框",
+   "中心团花",
+   "对称"
+  ],
+  "line": "直线为主",
+  "density": "素净",
+  "entropy": 0.729,
+  "complexity": 0.007,
+  "n_images": 2,
+  "places": [
+   "陈慈黉故居（来源声称）"
+  ],
+  "sentence": "115 号款：白/绿色调；几何题材·三角主纹；带边框、中心团花、对称；线条直线为主；纹样素净。",
+  "keywords": [
+   "三角",
+   "中心团花",
+   "几何",
+   "对称",
+   "带边框",
+   "抽象",
+   "暖",
+   "白",
+   "直线为主",
+   "素净",
+   "绿"
+  ],
+  "confidence": "H"
+ },
+ "116": {
+  "kuan": "116",
+  "name": "框纹",
+  "subject": "几何",
+  "motif": "框纹",
+  "colors": [
+   "白",
+   "米"
+  ],
+  "family": "暖",
+  "symmetry": "p1",
+  "border": false,
+  "layout": [
+   "满铺"
+  ],
+  "line": "曲直相间",
+  "density": "中等",
+  "entropy": 0.908,
+  "complexity": 0.45,
+  "n_images": 2,
+  "places": [
+   "陈慈黉故居（来源声称）"
+  ],
+  "sentence": "116 号款：白/米色调；几何题材·框纹主纹；满铺；线条曲直相间；纹样中等。",
+  "keywords": [
+   "中等",
+   "几何",
+   "抽象",
+   "暖",
+   "曲直相间",
+   "框纹",
+   "满铺",
+   "白",
+   "米"
+  ],
+  "confidence": "H"
+ },
+ "117": {
+  "kuan": "117",
+  "name": "拱形",
+  "subject": "几何",
+  "motif": "拱形",
+  "colors": [
+   "白",
+   "红"
+  ],
+  "family": "暖",
+  "symmetry": "p2",
+  "border": false,
+  "layout": [
+   "满铺",
+   "对称"
+  ],
+  "line": "曲直相间",
+  "density": "中等",
+  "entropy": 0.925,
+  "complexity": 0.443,
+  "n_images": 2,
+  "places": [
+   "陈慈黉故居（来源声称）"
+  ],
+  "sentence": "117 号款：白/红色调；几何题材·拱形主纹；满铺、对称；线条曲直相间；纹样中等。",
+  "keywords": [
+   "中等",
+   "几何",
+   "对称",
+   "抽象",
+   "拱形",
+   "暖",
+   "曲直相间",
+   "满铺",
+   "白",
+   "红"
+  ],
+  "confidence": "H"
+ },
+ "118": {
+  "kuan": "118",
+  "name": "菱形",
+  "subject": "几何",
+  "motif": "菱形",
+  "colors": [
+   "白",
+   "米"
+  ],
+  "family": "暖",
+  "symmetry": "p2",
+  "border": true,
+  "layout": [
+   "带边框",
+   "中心团花",
+   "对称"
+  ],
+  "line": "曲直相间",
+  "density": "素净",
+  "entropy": 0.911,
+  "complexity": 0.228,
+  "n_images": 2,
+  "places": [
+   "槟城（来源声称）"
+  ],
+  "sentence": "118 号款：白/米色调；几何题材·菱形主纹；带边框、中心团花、对称；线条曲直相间；纹样素净。",
+  "keywords": [
+   "中心团花",
+   "几何",
+   "对称",
+   "带边框",
+   "抽象",
+   "暖",
+   "曲直相间",
+   "白",
+   "米",
+   "素净",
+   "菱形"
+  ],
+  "confidence": "H"
+ },
+ "119": {
+  "kuan": "119",
+  "name": "菊",
+  "subject": "花卉",
+  "motif": "菊",
+  "colors": [
+   "米",
+   "绿"
+  ],
+  "family": "暖",
+  "symmetry": "p1",
+  "border": false,
+  "layout": [],
+  "line": "曲线为主",
+  "density": "繁复",
+  "entropy": 0.987,
+  "complexity": 0.805,
+  "n_images": 2,
+  "places": [
+   "槟城（来源声称）"
+  ],
+  "sentence": "119 号款：米/绿色调；花卉题材·菊主纹；无边框；线条曲线为主；纹样繁复。",
+  "keywords": [
+   "暖",
+   "曲线为主",
+   "米",
+   "繁复",
+   "绿",
+   "花卉",
+   "菊"
+  ],
+  "confidence": "H"
+ },
+ "120": {
+  "kuan": "120",
+  "name": "团花",
+  "subject": "花卉",
+  "motif": "团花",
+  "colors": [
+   "黑",
+   "绿"
+  ],
+  "family": "暖",
+  "symmetry": "p1",
+  "border": false,
+  "layout": [],
+  "line": "曲直相间",
+  "density": "中等",
+  "entropy": 0.973,
+  "complexity": 0.456,
+  "n_images": 2,
+  "places": [
+   "槟城（来源声称）"
+  ],
+  "sentence": "120 号款：黑/绿色调；花卉题材·团花主纹；无边框；线条曲直相间；纹样中等。",
+  "keywords": [
+   "中等",
+   "团花",
+   "暖",
+   "曲直相间",
+   "绿",
+   "花卉",
+   "黑"
+  ],
+  "confidence": "M"
+ },
+ "121": {
+  "kuan": "121",
+  "name": "卷草",
+  "subject": "花卉",
+  "motif": "卷草",
+  "colors": [
+   "蓝",
+   "绿"
+  ],
+  "family": "暖",
+  "symmetry": "p1",
+  "border": true,
+  "layout": [
+   "带边框",
+   "中心团花"
+  ],
+  "line": "曲直相间",
+  "density": "中等",
+  "entropy": 0.978,
+  "complexity": 0.322,
+  "n_images": 2,
+  "places": [
+   "槟城（来源声称）"
+  ],
+  "sentence": "121 号款：蓝/绿色调；花卉题材·卷草主纹；带边框、中心团花；线条曲直相间；纹样中等。",
+  "keywords": [
+   "中心团花",
+   "中等",
+   "卷草",
+   "带边框",
+   "暖",
+   "曲直相间",
+   "绿",
+   "花卉",
+   "蓝"
+  ],
+  "confidence": "M"
+ },
+ "122": {
+  "kuan": "122",
+  "name": "团花",
+  "subject": "花卉",
+  "motif": "团花",
+  "colors": [
+   "白",
+   "蓝"
+  ],
+  "family": "冷",
+  "symmetry": "p2",
+  "border": true,
+  "layout": [
+   "带边框",
+   "对称"
+  ],
+  "line": "曲线为主",
+  "density": "繁复",
+  "entropy": 0.985,
+  "complexity": 0.664,
+  "n_images": 2,
+  "places": [
+   "槟城（来源声称）"
+  ],
+  "sentence": "122 号款：白/蓝色调；花卉题材·团花主纹；带边框、对称；线条曲线为主；纹样繁复。",
+  "keywords": [
+   "冷",
+   "团花",
+   "对称",
+   "带边框",
+   "曲线为主",
+   "白",
+   "繁复",
+   "花卉",
+   "蓝"
+  ],
+  "confidence": "M"
+ },
+ "123": {
+  "kuan": "123",
+  "name": "团花",
+  "subject": "花卉",
+  "motif": "团花",
+  "colors": [
+   "白",
+   "青"
+  ],
+  "family": "冷",
+  "symmetry": "p1",
+  "border": false,
+  "layout": [
+   "中心团花"
+  ],
+  "line": "曲线为主",
+  "density": "素净",
+  "entropy": 0.987,
+  "complexity": 0.188,
+  "n_images": 2,
+  "places": [
+   "槟城（来源声称）"
+  ],
+  "sentence": "123 号款：白/青色调；花卉题材·团花主纹；中心团花；线条曲线为主；纹样素净。",
+  "keywords": [
+   "中心团花",
+   "冷",
+   "团花",
+   "曲线为主",
+   "白",
+   "素净",
+   "花卉",
+   "青"
+  ],
+  "confidence": "M"
+ },
+ "124": {
+  "kuan": "124",
+  "name": "绿框粉玫瑰",
+  "subject": "花卉",
+  "motif": "玫瑰",
+  "colors": [
+   "橙",
+   "绿"
+  ],
+  "family": "冷",
+  "symmetry": "p1",
+  "border": true,
+  "layout": [
+   "带边框",
+   "中心团花"
+  ],
+  "line": "曲直相间",
+  "density": "中等",
+  "entropy": 0.969,
+  "complexity": 0.47,
+  "n_images": 2,
+  "places": [
+   "槟城（来源声称）"
+  ],
+  "sentence": "124 号款：橙/绿色调；花卉题材·玫瑰主纹；带边框、中心团花；线条曲直相间；纹样中等。",
+  "keywords": [
+   "中心团花",
+   "中等",
+   "冷",
+   "带边框",
+   "曲直相间",
+   "橙",
+   "玫瑰",
+   "绿",
+   "绿框粉玫瑰",
+   "花卉"
+  ],
+  "confidence": "H"
+ },
+ "125": {
+  "kuan": "125",
+  "name": "菊",
+  "subject": "花卉",
+  "motif": "菊",
+  "colors": [
+   "绿",
+   "青"
+  ],
+  "family": "暖",
+  "symmetry": "p1",
+  "border": false,
+  "layout": [],
+  "line": "曲直相间",
+  "density": "素净",
+  "entropy": 0.973,
+  "complexity": 0.208,
+  "n_images": 2,
+  "places": [
+   "槟城（来源声称）"
+  ],
+  "sentence": "125 号款：绿/青色调；花卉题材·菊主纹；无边框；线条曲直相间；纹样素净。",
+  "keywords": [
+   "暖",
+   "曲直相间",
+   "素净",
+   "绿",
+   "花卉",
+   "菊",
+   "青"
+  ],
+  "confidence": "H"
+ },
+ "126": {
+  "kuan": "126",
+  "name": "奶白玫瑰",
+  "subject": "花卉",
+  "motif": "玫瑰",
+  "colors": [
+   "白",
+   "灰"
+  ],
+  "family": "暖",
+  "symmetry": "p1",
+  "border": false,
+  "layout": [
+   "中心团花"
+  ],
+  "line": "曲直相间",
+  "density": "素净",
+  "entropy": 0.963,
+  "complexity": 0.087,
+  "n_images": 2,
+  "places": [
+   "槟城（来源声称）"
+  ],
+  "sentence": "126 号款：白/灰色调；花卉题材·玫瑰主纹；中心团花；线条曲直相间；纹样素净。",
+  "keywords": [
+   "中心团花",
+   "奶白玫瑰",
+   "暖",
+   "曲直相间",
+   "灰",
+   "玫瑰",
+   "白",
+   "素净",
+   "花卉"
+  ],
+  "confidence": "H"
+ },
+ "127": {
+  "kuan": "127",
+  "name": "团花",
+  "subject": "花卉",
+  "motif": "团花",
+  "colors": [
+   "蓝",
+   "橙"
+  ],
+  "family": "中性",
+  "symmetry": "p1",
+  "border": false,
+  "layout": [],
+  "line": "曲直相间",
+  "density": "中等",
+  "entropy": 0.956,
+  "complexity": 0.611,
+  "n_images": 2,
+  "places": [],
+  "sentence": "127 号款：蓝/橙色调；花卉题材·团花主纹；无边框；线条曲直相间；纹样中等。",
+  "keywords": [
+   "中性",
+   "中等",
+   "团花",
+   "曲直相间",
+   "橙",
+   "花卉",
+   "蓝"
+  ],
+  "confidence": "M"
+ },
+ "128": {
+  "kuan": "128",
+  "name": "郁金香",
+  "subject": "花卉",
+  "motif": "郁金香",
+  "colors": [
+   "青",
+   "粉"
+  ],
+  "family": "中性",
+  "symmetry": "p1",
+  "border": false,
+  "layout": [],
+  "line": "曲线为主",
+  "density": "中等",
+  "entropy": 0.986,
+  "complexity": 0.477,
+  "n_images": 2,
+  "places": [],
+  "sentence": "128 号款：青/粉色调；花卉题材·郁金香主纹；无边框；线条曲线为主；纹样中等。",
+  "keywords": [
+   "中性",
+   "中等",
+   "曲线为主",
+   "粉",
+   "花卉",
+   "郁金香",
+   "青"
+  ],
+  "confidence": "H"
+ },
+ "129": {
+  "kuan": "129",
+  "name": "框纹",
+  "subject": "几何",
+  "motif": "框纹",
+  "colors": [
+   "白",
+   "青"
+  ],
+  "family": "冷",
+  "symmetry": "p4m",
+  "border": false,
+  "layout": [
+   "对称"
+  ],
+  "line": "曲直相间",
+  "density": "繁复",
+  "entropy": 0.958,
+  "complexity": 0.718,
+  "n_images": 2,
+  "places": [],
+  "sentence": "129 号款：白/青色调；几何题材·框纹主纹；对称；线条曲直相间；纹样繁复。",
+  "keywords": [
+   "冷",
+   "几何",
+   "对称",
+   "抽象",
+   "曲直相间",
+   "框纹",
+   "白",
+   "繁复",
+   "青"
+  ],
+  "confidence": "H"
+ },
+ "130": {
+  "kuan": "130",
+  "name": "四瓣花",
+  "subject": "花卉",
+  "motif": "四瓣花",
+  "colors": [
+   "青",
+   "黑"
+  ],
+  "family": "暖",
+  "symmetry": "pm",
+  "border": true,
+  "layout": [
+   "带边框",
+   "中心团花",
+   "对称"
+  ],
+  "line": "曲直相间",
+  "density": "中等",
+  "entropy": 0.964,
+  "complexity": 0.483,
+  "n_images": 2,
+  "places": [],
+  "sentence": "130 号款：青/黑色调；花卉题材·四瓣花主纹；带边框、中心团花、对称；线条曲直相间；纹样中等。",
+  "keywords": [
+   "中心团花",
+   "中等",
+   "四瓣花",
+   "对称",
+   "带边框",
+   "暖",
+   "曲直相间",
+   "花卉",
+   "青",
+   "黑"
+  ],
+  "confidence": "M"
+ },
+ "131": {
+  "kuan": "131",
+  "name": "团花",
+  "subject": "花卉",
+  "motif": "团花",
+  "colors": [
+   "米",
+   "橙"
+  ],
+  "family": "暖",
+  "symmetry": "p1",
+  "border": false,
+  "layout": [
+   "满铺"
+  ],
+  "line": "曲线为主",
+  "density": "素净",
+  "entropy": 0.985,
+  "complexity": 0.154,
+  "n_images": 2,
+  "places": [],
+  "sentence": "131 号款：米/橙色调；花卉题材·团花主纹；满铺；线条曲线为主；纹样素净。",
+  "keywords": [
+   "团花",
+   "暖",
+   "曲线为主",
+   "橙",
+   "满铺",
+   "米",
+   "素净",
+   "花卉"
+  ],
+  "confidence": "M"
+ },
+ "132": {
+  "kuan": "132",
+  "name": "拱形",
+  "subject": "几何",
+  "motif": "拱形",
+  "colors": [
+   "黄",
+   "黑"
+  ],
+  "family": "暖",
+  "symmetry": "p4m",
+  "border": true,
+  "layout": [
+   "带边框",
+   "对称"
+  ],
+  "line": "曲直相间",
+  "density": "繁复",
+  "entropy": 0.966,
+  "complexity": 0.98,
+  "n_images": 2,
+  "places": [],
+  "sentence": "132 号款：黄/黑色调；几何题材·拱形主纹；带边框、对称；线条曲直相间；纹样繁复。",
+  "keywords": [
+   "几何",
+   "对称",
+   "带边框",
+   "抽象",
+   "拱形",
+   "暖",
+   "曲直相间",
+   "繁复",
+   "黄",
+   "黑"
+  ],
+  "confidence": "H"
+ },
+ "133": {
+  "kuan": "133",
+  "name": "四瓣花",
+  "subject": "花卉",
+  "motif": "四瓣花",
+  "colors": [
+   "灰",
+   "红"
+  ],
+  "family": "暖",
+  "symmetry": "p4m",
+  "border": true,
+  "layout": [
+   "带边框",
+   "中心团花",
+   "对称"
+  ],
+  "line": "曲直相间",
+  "density": "中等",
+  "entropy": 0.962,
+  "complexity": 0.49,
+  "n_images": 2,
+  "places": [],
+  "sentence": "133 号款：灰/红色调；花卉题材·四瓣花主纹；带边框、中心团花、对称；线条曲直相间；纹样中等。",
+  "keywords": [
+   "中心团花",
+   "中等",
+   "四瓣花",
+   "对称",
+   "带边框",
+   "暖",
+   "曲直相间",
+   "灰",
+   "红",
+   "花卉"
+  ],
+  "confidence": "M"
+ },
+ "134": {
+  "kuan": "134",
+  "name": "卷草",
+  "subject": "花卉",
+  "motif": "卷草",
+  "colors": [
+   "米",
+   "黄"
+  ],
+  "family": "暖",
+  "symmetry": "p1",
+  "border": false,
+  "layout": [],
+  "line": "曲线为主",
+  "density": "素净",
+  "entropy": 0.987,
+  "complexity": 0.235,
+  "n_images": 2,
+  "places": [],
+  "sentence": "134 号款：米/黄色调；花卉题材·卷草主纹；无边框；线条曲线为主；纹样素净。",
+  "keywords": [
+   "卷草",
+   "暖",
+   "曲线为主",
+   "米",
+   "素净",
+   "花卉",
+   "黄"
+  ],
+  "confidence": "H"
+ },
+ "135": {
+  "kuan": "135",
+  "name": "卷草",
+  "subject": "花卉",
+  "motif": "卷草",
+  "colors": [
+   "白",
+   "青"
+  ],
+  "family": "暖",
+  "symmetry": "p1",
+  "border": false,
+  "layout": [
+   "满铺"
+  ],
+  "line": "曲直相间",
+  "density": "中等",
+  "entropy": 0.944,
+  "complexity": 0.369,
+  "n_images": 2,
+  "places": [],
+  "sentence": "135 号款：白/青色调；花卉题材·卷草主纹；满铺；线条曲直相间；纹样中等。",
+  "keywords": [
+   "中等",
+   "卷草",
+   "暖",
+   "曲直相间",
+   "满铺",
+   "白",
+   "花卉",
+   "青"
+  ],
+  "confidence": "M"
+ },
+ "137": {
+  "kuan": "137",
+  "name": "叶",
+  "subject": "花卉",
+  "motif": "叶",
+  "colors": [
+   "灰",
+   "白"
+  ],
+  "family": "暖",
+  "symmetry": "p2",
+  "border": false,
+  "layout": [
+   "对称"
+  ],
+  "line": "直线为主",
+  "density": "素净",
+  "entropy": 0.857,
+  "complexity": 0.013,
+  "n_images": 2,
+  "places": [],
+  "sentence": "137 号款：灰/白色调；花卉题材·叶主纹；对称；线条直线为主；纹样素净。",
+  "keywords": [
+   "叶",
+   "对称",
+   "暖",
+   "灰",
+   "白",
+   "直线为主",
+   "素净",
+   "花卉"
+  ],
+  "confidence": "M"
+ },
+ "138": {
+  "kuan": "138",
+  "name": "四瓣花",
+  "subject": "花卉",
+  "motif": "四瓣花",
+  "colors": [
+   "白",
+   "灰"
+  ],
+  "family": "暖",
+  "symmetry": "p1",
+  "border": false,
+  "layout": [],
+  "line": "曲直相间",
+  "density": "中等",
+  "entropy": 0.929,
+  "complexity": 0.523,
+  "n_images": 2,
+  "places": [],
+  "sentence": "138 号款：白/灰色调；花卉题材·四瓣花主纹；无边框；线条曲直相间；纹样中等。",
+  "keywords": [
+   "中等",
+   "四瓣花",
+   "暖",
+   "曲直相间",
+   "灰",
+   "白",
+   "花卉"
+  ],
+  "confidence": "H"
+ },
+ "139": {
+  "kuan": "139",
+  "name": "卷草",
+  "subject": "花卉",
+  "motif": "卷草",
+  "colors": [
+   "白",
+   "橙"
+  ],
+  "family": "暖",
+  "symmetry": "p1",
+  "border": false,
+  "layout": [],
+  "line": "直线为主",
+  "density": "素净",
+  "entropy": 0.89,
+  "complexity": 0.262,
+  "n_images": 2,
+  "places": [],
+  "sentence": "139 号款：白/橙色调；花卉题材·卷草主纹；无边框；线条直线为主；纹样素净。",
+  "keywords": [
+   "卷草",
+   "暖",
+   "橙",
+   "白",
+   "直线为主",
+   "素净",
+   "花卉"
+  ],
+  "confidence": "M"
+ },
+ "140": {
+  "kuan": "140",
+  "name": "卷草",
+  "subject": "花卉",
+  "motif": "卷草",
+  "colors": [
+   "米",
+   "黄"
+  ],
+  "family": "暖",
+  "symmetry": "p1",
+  "border": false,
+  "layout": [
+   "中心团花"
+  ],
+  "line": "曲直相间",
+  "density": "素净",
+  "entropy": 0.932,
+  "complexity": 0.215,
+  "n_images": 2,
+  "places": [],
+  "sentence": "140 号款：米/黄色调；花卉题材·卷草主纹；中心团花；线条曲直相间；纹样素净。",
+  "keywords": [
+   "中心团花",
+   "卷草",
+   "暖",
+   "曲直相间",
+   "米",
+   "素净",
+   "花卉",
+   "黄"
+  ],
+  "confidence": "M"
+ },
+ "142": {
+  "kuan": "142",
+  "name": "条纹",
+  "subject": "几何",
+  "motif": "条纹",
+  "colors": [
+   "橙",
+   "黑"
+  ],
+  "family": "暖",
+  "symmetry": "p2",
+  "border": false,
+  "layout": [
+   "对称"
+  ],
+  "line": "曲直相间",
+  "density": "繁复",
+  "entropy": 0.925,
+  "complexity": 0.779,
+  "n_images": 2,
+  "places": [],
+  "sentence": "142 号款：橙/黑色调；几何题材·条纹主纹；对称；线条曲直相间；纹样繁复。",
+  "keywords": [
+   "几何",
+   "对称",
+   "抽象",
+   "暖",
+   "曲直相间",
+   "条纹",
+   "橙",
+   "繁复",
+   "黑"
+  ],
+  "confidence": "H"
+ },
+ "144": {
+  "kuan": "144",
+  "name": "框纹",
+  "subject": "几何",
+  "motif": "框纹",
+  "colors": [
+   "黑",
+   "米"
+  ],
+  "family": "暖",
+  "symmetry": "p1",
+  "border": true,
+  "layout": [
+   "带边框"
+  ],
+  "line": "曲直相间",
+  "density": "繁复",
+  "entropy": 0.96,
+  "complexity": 0.785,
+  "n_images": 2,
+  "places": [],
+  "sentence": "144 号款：黑/米色调；几何题材·框纹主纹；带边框；线条曲直相间；纹样繁复。",
+  "keywords": [
+   "几何",
+   "带边框",
+   "抽象",
+   "暖",
+   "曲直相间",
+   "框纹",
+   "米",
+   "繁复",
+   "黑"
+  ],
+  "confidence": "H"
+ },
+ "145": {
+  "kuan": "145",
+  "name": "团花",
+  "subject": "花卉",
+  "motif": "团花",
+  "colors": [
+   "黑",
+   "黄"
+  ],
+  "family": "暖",
+  "symmetry": "p1",
+  "border": false,
+  "layout": [],
+  "line": "曲线为主",
+  "density": "繁复",
+  "entropy": 0.991,
+  "complexity": 0.946,
+  "n_images": 4,
+  "places": [],
+  "sentence": "145 号款：黑/黄色调；花卉题材·团花主纹；无边框；线条曲线为主；纹样繁复。",
+  "keywords": [
+   "团花",
+   "暖",
+   "曲线为主",
+   "繁复",
+   "花卉",
+   "黄",
+   "黑"
+  ],
+  "confidence": "M"
+ },
+ "146": {
+  "kuan": "146",
+  "name": "八角星",
+  "subject": "几何",
+  "motif": "八角星",
+  "colors": [
+   "灰",
+   "白"
+  ],
+  "family": "暖",
+  "symmetry": "p1",
+  "border": true,
+  "layout": [
+   "带边框",
+   "中心团花"
+  ],
+  "line": "曲直相间",
+  "density": "繁复",
+  "entropy": 0.957,
+  "complexity": 0.872,
+  "n_images": 2,
+  "places": [],
+  "sentence": "146 号款：灰/白色调；几何题材·八角星主纹；带边框、中心团花；线条曲直相间；纹样繁复。",
+  "keywords": [
+   "中心团花",
+   "八角星",
+   "几何",
+   "带边框",
+   "抽象",
+   "暖",
+   "曲直相间",
+   "灰",
+   "白",
+   "繁复"
+  ],
+  "confidence": "H"
+ },
+ "151": {
+  "kuan": "151",
+  "name": "玫瑰",
+  "subject": "花卉",
+  "motif": "玫瑰",
+  "colors": [
+   "白",
+   "红"
+  ],
+  "family": "中性",
+  "symmetry": "p1",
+  "border": false,
+  "layout": [],
+  "line": "曲线为主",
+  "density": "繁复",
+  "entropy": 0.986,
+  "complexity": 0.732,
+  "n_images": 2,
+  "places": [],
+  "sentence": "151 号款：白/红色调；花卉题材·玫瑰主纹；无边框；线条曲线为主；纹样繁复。",
+  "keywords": [
+   "中性",
+   "曲线为主",
+   "玫瑰",
+   "白",
+   "繁复",
+   "红",
+   "花卉"
+  ],
+  "confidence": "H"
+ },
+ "152": {
+  "kuan": "152",
+  "name": "荷塘莲影",
+  "subject": "花卉",
+  "motif": "莲",
+  "colors": [
+   "青",
+   "红"
+  ],
+  "family": "冷",
+  "symmetry": "p1",
+  "border": true,
+  "layout": [
+   "带边框",
+   "满铺"
+  ],
+  "line": "曲线为主",
+  "density": "中等",
+  "entropy": 0.985,
+  "complexity": 0.57,
+  "n_images": 2,
+  "places": [],
+  "sentence": "152 号款：青/红色调；花卉题材·莲主纹；带边框、满铺；线条曲线为主；纹样中等。",
+  "keywords": [
+   "中等",
+   "冷",
+   "带边框",
+   "曲线为主",
+   "满铺",
+   "红",
+   "花卉",
+   "荷塘莲影",
+   "莲",
+   "青"
+  ],
+  "confidence": "H"
+ },
+ "153": {
+  "kuan": "153",
+  "name": "团花",
+  "subject": "花卉",
+  "motif": "团花",
+  "colors": [
+   "白",
+   "青"
+  ],
+  "family": "冷",
+  "symmetry": "p4m",
+  "border": true,
+  "layout": [
+   "带边框",
+   "中心团花",
+   "对称"
+  ],
+  "line": "曲线为主",
+  "density": "中等",
+  "entropy": 0.986,
+  "complexity": 0.396,
+  "n_images": 2,
+  "places": [],
+  "sentence": "153 号款：白/青色调；花卉题材·团花主纹；带边框、中心团花、对称；线条曲线为主；纹样中等。",
+  "keywords": [
+   "中心团花",
+   "中等",
+   "冷",
+   "团花",
+   "对称",
+   "带边框",
+   "曲线为主",
+   "白",
+   "花卉",
+   "青"
+  ],
+  "confidence": "M"
+ },
+ "154": {
+  "kuan": "154",
+  "name": "八角星",
+  "subject": "几何",
+  "motif": "八角星",
+  "colors": [
+   "白",
+   "青"
+  ],
+  "family": "暖",
+  "symmetry": "p2",
+  "border": true,
+  "layout": [
+   "带边框",
+   "中心团花",
+   "对称"
+  ],
+  "line": "曲直相间",
+  "density": "素净",
+  "entropy": 0.94,
+  "complexity": 0.047,
+  "n_images": 2,
+  "places": [],
+  "sentence": "154 号款：白/青色调；几何题材·八角星主纹；带边框、中心团花、对称；线条曲直相间；纹样素净。",
+  "keywords": [
+   "中心团花",
+   "八角星",
+   "几何",
+   "对称",
+   "带边框",
+   "抽象",
+   "暖",
+   "曲直相间",
+   "白",
+   "素净",
+   "青"
+  ],
+  "confidence": "H"
+ },
+ "156": {
+  "kuan": "156",
+  "name": "团花",
+  "subject": "花卉",
+  "motif": "团花",
+  "colors": [
+   "青",
+   "蓝"
+  ],
+  "family": "冷",
+  "symmetry": "pm",
+  "border": false,
+  "layout": [
+   "对称"
+  ],
+  "line": "曲线为主",
+  "density": "中等",
+  "entropy": 0.988,
+  "complexity": 0.638,
+  "n_images": 10,
+  "places": [],
+  "sentence": "156 号款：青/蓝色调；花卉题材·团花主纹；对称；线条曲线为主；纹样中等。",
+  "keywords": [
+   "中等",
+   "冷",
+   "团花",
+   "对称",
+   "曲线为主",
+   "花卉",
+   "蓝",
+   "青"
+  ],
+  "confidence": "M"
+ },
+ "157": {
+  "kuan": "157",
+  "name": "条纹",
+  "subject": "几何",
+  "motif": "条纹",
+  "colors": [
+   "灰",
+   "青"
+  ],
+  "family": "中性",
+  "symmetry": "p1",
+  "border": false,
+  "layout": [
+   "满铺"
+  ],
+  "line": "曲直相间",
+  "density": "素净",
+  "entropy": 0.97,
+  "complexity": 0.242,
+  "n_images": 2,
+  "places": [],
+  "sentence": "157 号款：灰/青色调；几何题材·条纹主纹；满铺；线条曲直相间；纹样素净。",
+  "keywords": [
+   "中性",
+   "几何",
+   "抽象",
+   "曲直相间",
+   "条纹",
+   "满铺",
+   "灰",
+   "素净",
+   "青"
+  ],
+  "confidence": "H"
+ },
+ "158": {
+  "kuan": "158",
+  "name": "条纹",
+  "subject": "几何",
+  "motif": "条纹",
+  "colors": [
+   "红",
+   "白"
+  ],
+  "family": "暖",
+  "symmetry": "p2",
+  "border": false,
+  "layout": [
+   "对称"
+  ],
+  "line": "直线为主",
+  "density": "中等",
+  "entropy": 0.891,
+  "complexity": 0.383,
+  "n_images": 2,
+  "places": [],
+  "sentence": "158 号款：红/白色调；几何题材·条纹主纹；对称；线条直线为主；纹样中等。",
+  "keywords": [
+   "中等",
+   "几何",
+   "对称",
+   "抽象",
+   "暖",
+   "条纹",
+   "白",
+   "直线为主",
+   "红"
+  ],
+  "confidence": "H"
+ },
+ "159": {
+  "kuan": "159",
+  "name": "回纹",
+  "subject": "几何",
+  "motif": "回纹",
+  "colors": [
+   "白",
+   "绿"
+  ],
+  "family": "暖",
+  "symmetry": "p1",
+  "border": true,
+  "layout": [
+   "带边框"
+  ],
+  "line": "曲直相间",
+  "density": "中等",
+  "entropy": 0.941,
+  "complexity": 0.55,
+  "n_images": 2,
+  "places": [],
+  "sentence": "159 号款：白/绿色调；几何题材·回纹主纹；带边框；线条曲直相间；纹样中等。",
+  "keywords": [
+   "中等",
+   "几何",
+   "回纹",
+   "带边框",
+   "抽象",
+   "暖",
+   "曲直相间",
+   "白",
+   "绿"
+  ],
+  "confidence": "H"
+ },
+ "160": {
+  "kuan": "160",
+  "name": "拼块",
+  "subject": "几何",
+  "motif": "拼块",
+  "colors": [
+   "红",
+   "白"
+  ],
+  "family": "暖",
+  "symmetry": "p4m",
+  "border": false,
+  "layout": [
+   "对称"
+  ],
+  "line": "曲直相间",
+  "density": "繁复",
+  "entropy": 0.949,
+  "complexity": 0.973,
+  "n_images": 2,
+  "places": [],
+  "sentence": "160 号款：红/白色调；几何题材·拼块主纹；对称；线条曲直相间；纹样繁复。",
+  "keywords": [
+   "几何",
+   "对称",
+   "抽象",
+   "拼块",
+   "暖",
+   "曲直相间",
+   "白",
+   "繁复",
+   "红"
+  ],
+  "confidence": "H"
+ },
+ "161": {
+  "kuan": "161",
+  "name": "蓝白团花",
+  "subject": "花卉",
+  "motif": "团花",
+  "colors": [
+   "白",
+   "灰"
+  ],
+  "family": "冷",
+  "symmetry": "p2",
+  "border": false,
+  "layout": [
+   "对称"
+  ],
+  "line": "曲线为主",
+  "density": "繁复",
+  "entropy": 0.985,
+  "complexity": 0.933,
+  "n_images": 2,
+  "places": [],
+  "sentence": "161 号款：白/灰色调；花卉题材·团花主纹；对称；线条曲线为主；纹样繁复。",
+  "keywords": [
+   "冷",
+   "团花",
+   "对称",
+   "曲线为主",
+   "灰",
+   "白",
+   "繁复",
+   "花卉",
+   "蓝白团花"
+  ],
+  "confidence": "H"
+ },
+ "169": {
+  "kuan": "169",
+  "name": "团花",
+  "subject": "花卉",
+  "motif": "团花",
+  "colors": [
+   "黑",
+   "绿"
+  ],
+  "family": "冷",
+  "symmetry": "p1",
+  "border": false,
+  "layout": [
+   "满铺"
+  ],
+  "line": "曲直相间",
+  "density": "中等",
+  "entropy": 0.98,
+  "complexity": 0.564,
+  "n_images": 2,
+  "places": [],
+  "sentence": "169 号款：黑/绿色调；花卉题材·团花主纹；满铺；线条曲直相间；纹样中等。",
+  "keywords": [
+   "中等",
+   "冷",
+   "团花",
+   "曲直相间",
+   "满铺",
+   "绿",
+   "花卉",
+   "黑"
+  ],
+  "confidence": "M"
+ },
+ "171": {
+  "kuan": "171",
+  "name": "紫花藤",
+  "subject": "花卉",
+  "motif": "团花",
+  "colors": [
+   "白",
+   "绿"
+  ],
+  "family": "中性",
+  "symmetry": "p1",
+  "border": true,
+  "layout": [
+   "带边框"
+  ],
+  "line": "曲直相间",
+  "density": "繁复",
+  "entropy": 0.967,
+  "complexity": 0.738,
+  "n_images": 2,
+  "places": [
+   "晋江金井·塘东村中西区82号"
+  ],
+  "sentence": "171 号款：白/绿色调；花卉题材·团花主纹；带边框；线条曲直相间；纹样繁复。",
+  "keywords": [
+   "中性",
+   "团花",
+   "带边框",
+   "曲直相间",
+   "白",
+   "紫花藤",
+   "繁复",
+   "绿",
+   "花卉"
+  ],
+  "confidence": "H"
+ },
+ "174": {
+  "kuan": "174",
+  "name": "玫瑰",
+  "subject": "花卉",
+  "motif": "玫瑰",
+  "colors": [
+   "橙",
+   "黑"
+  ],
+  "family": "暖",
+  "symmetry": "p1",
+  "border": false,
+  "layout": [],
+  "line": "曲线为主",
+  "density": "繁复",
+  "entropy": 0.994,
+  "complexity": 0.852,
+  "n_images": 6,
+  "places": [],
+  "sentence": "174 号款：橙/黑色调；花卉题材·玫瑰主纹；无边框；线条曲线为主；纹样繁复。",
+  "keywords": [
+   "暖",
+   "曲线为主",
+   "橙",
+   "玫瑰",
+   "繁复",
+   "花卉",
+   "黑"
+  ],
+  "confidence": "H"
+ },
+ "175": {
+  "kuan": "175",
+  "name": "石榴果盘",
+  "subject": "器物",
+  "motif": "石榴",
+  "colors": [
+   "橙",
+   "黑"
+  ],
+  "family": "中性",
+  "symmetry": "p1",
+  "border": false,
+  "layout": [],
+  "line": "曲线为主",
+  "density": "繁复",
+  "entropy": 0.993,
+  "complexity": 0.812,
+  "n_images": 6,
+  "places": [],
+  "sentence": "175 号款：橙/黑色调；器物题材·石榴主纹；无边框；线条曲线为主；纹样繁复。",
+  "keywords": [
+   "中性",
+   "具象",
+   "器物",
+   "曲线为主",
+   "橙",
+   "石榴",
+   "石榴果盘",
+   "繁复",
+   "黑"
+  ],
+  "confidence": "H"
+ },
+ "176": {
+  "kuan": "176",
+  "name": "玫瑰",
+  "subject": "花卉",
+  "motif": "玫瑰",
+  "colors": [
+   "黑",
+   "米"
+  ],
+  "family": "暖",
+  "symmetry": "p1",
+  "border": true,
+  "layout": [
+   "带边框"
+  ],
+  "line": "曲线为主",
+  "density": "繁复",
+  "entropy": 0.991,
+  "complexity": 0.671,
+  "n_images": 8,
+  "places": [],
+  "sentence": "176 号款：黑/米色调；花卉题材·玫瑰主纹；带边框；线条曲线为主；纹样繁复。",
+  "keywords": [
+   "带边框",
+   "暖",
+   "曲线为主",
+   "玫瑰",
+   "米",
+   "繁复",
+   "花卉",
+   "黑"
+  ],
+  "confidence": "H"
+ },
+ "177": {
+  "kuan": "177",
+  "name": "玫瑰",
+  "subject": "花卉",
+  "motif": "玫瑰",
+  "colors": [
+   "橙",
+   "黑"
+  ],
+  "family": "暖",
+  "symmetry": "p1",
+  "border": false,
+  "layout": [
+   "满铺"
+  ],
+  "line": "曲线为主",
+  "density": "繁复",
+  "entropy": 0.985,
+  "complexity": 0.906,
+  "n_images": 1,
+  "places": [],
+  "sentence": "177 号款：橙/黑色调；花卉题材·玫瑰主纹；满铺；线条曲线为主；纹样繁复。",
+  "keywords": [
+   "暖",
+   "曲线为主",
+   "橙",
+   "满铺",
+   "玫瑰",
+   "繁复",
+   "花卉",
+   "黑"
+  ],
+  "confidence": "H"
+ },
+ "178": {
+  "kuan": "178",
+  "name": "玫瑰",
+  "subject": "花卉",
+  "motif": "玫瑰",
+  "colors": [
+   "黄",
+   "米"
+  ],
+  "family": "暖",
+  "symmetry": "p1",
+  "border": false,
+  "layout": [
+   "中心团花"
+  ],
+  "line": "曲线为主",
+  "density": "繁复",
+  "entropy": 0.992,
+  "complexity": 0.866,
+  "n_images": 4,
+  "places": [],
+  "sentence": "178 号款：黄/米色调；花卉题材·玫瑰主纹；中心团花；线条曲线为主；纹样繁复。",
+  "keywords": [
+   "中心团花",
+   "暖",
+   "曲线为主",
+   "玫瑰",
+   "米",
+   "繁复",
+   "花卉",
+   "黄"
+  ],
+  "confidence": "H"
+ },
+ "179": {
+  "kuan": "179",
+  "name": "玫瑰",
+  "subject": "花卉",
+  "motif": "玫瑰",
+  "colors": [
+   "橙",
+   "米"
+  ],
+  "family": "暖",
+  "symmetry": "p1",
+  "border": true,
+  "layout": [
+   "带边框",
+   "中心团花"
+  ],
+  "line": "曲直相间",
+  "density": "中等",
+  "entropy": 0.982,
+  "complexity": 0.436,
+  "n_images": 4,
+  "places": [],
+  "sentence": "179 号款：橙/米色调；花卉题材·玫瑰主纹；带边框、中心团花；线条曲直相间；纹样中等。",
+  "keywords": [
+   "中心团花",
+   "中等",
+   "带边框",
+   "暖",
+   "曲直相间",
+   "橙",
+   "玫瑰",
+   "米",
+   "花卉"
+  ],
+  "confidence": "H"
+ },
+ "180": {
+  "kuan": "180",
+  "name": "大红山茶",
+  "subject": "花卉",
+  "motif": "茶花",
+  "colors": [
+   "橙",
+   "红"
+  ],
+  "family": "暖",
+  "symmetry": "p1",
+  "border": true,
+  "layout": [
+   "带边框",
+   "满铺"
+  ],
+  "line": "曲线为主",
+  "density": "繁复",
+  "entropy": 0.987,
+  "complexity": 0.966,
+  "n_images": 4,
+  "places": [],
+  "sentence": "180 号款：橙/红色调；花卉题材·茶花主纹；带边框、满铺；线条曲线为主；纹样繁复。",
+  "keywords": [
+   "大红山茶",
+   "带边框",
+   "暖",
+   "曲线为主",
+   "橙",
+   "满铺",
+   "繁复",
+   "红",
+   "花卉",
+   "茶花"
+  ],
+  "confidence": "H"
+ },
+ "181": {
+  "kuan": "181",
+  "name": "玫瑰",
+  "subject": "花卉",
+  "motif": "玫瑰",
+  "colors": [
+   "橙",
+   "黑"
+  ],
+  "family": "暖",
+  "symmetry": "p1",
+  "border": true,
+  "layout": [
+   "带边框",
+   "中心团花"
+  ],
+  "line": "曲线为主",
+  "density": "中等",
+  "entropy": 0.99,
+  "complexity": 0.362,
+  "n_images": 4,
+  "places": [],
+  "sentence": "181 号款：橙/黑色调；花卉题材·玫瑰主纹；带边框、中心团花；线条曲线为主；纹样中等。",
+  "keywords": [
+   "中心团花",
+   "中等",
+   "带边框",
+   "暖",
+   "曲线为主",
+   "橙",
+   "玫瑰",
+   "花卉",
+   "黑"
+  ],
+  "confidence": "H"
+ },
+ "182": {
+  "kuan": "182",
+  "name": "菊",
+  "subject": "花卉",
+  "motif": "菊",
+  "colors": [
+   "黑",
+   "橙"
+  ],
+  "family": "暖",
+  "symmetry": "p1",
+  "border": false,
+  "layout": [
+   "中心团花"
+  ],
+  "line": "曲直相间",
+  "density": "中等",
+  "entropy": 0.97,
+  "complexity": 0.544,
+  "n_images": 4,
+  "places": [],
+  "sentence": "182 号款：黑/橙色调；花卉题材·菊主纹；中心团花；线条曲直相间；纹样中等。",
+  "keywords": [
+   "中心团花",
+   "中等",
+   "暖",
+   "曲直相间",
+   "橙",
+   "花卉",
+   "菊",
+   "黑"
+  ],
+  "confidence": "M"
+ },
+ "183": {
+  "kuan": "183",
+  "name": "墨玫瑰",
+  "subject": "花卉",
+  "motif": "玫瑰",
+  "colors": [
+   "白",
+   "黑"
+  ],
+  "family": "暖",
+  "symmetry": "p1",
+  "border": false,
+  "layout": [],
+  "line": "曲直相间",
+  "density": "繁复",
+  "entropy": 0.98,
+  "complexity": 0.799,
+  "n_images": 4,
+  "places": [],
+  "sentence": "183 号款：白/黑色调；花卉题材·玫瑰主纹；无边框；线条曲直相间；纹样繁复。",
+  "keywords": [
+   "墨玫瑰",
+   "暖",
+   "曲直相间",
+   "玫瑰",
+   "白",
+   "繁复",
+   "花卉",
+   "黑"
+  ],
+  "confidence": "H"
+ },
+ "184": {
+  "kuan": "184",
+  "name": "玫瑰",
+  "subject": "花卉",
+  "motif": "玫瑰",
+  "colors": [
+   "白",
+   "灰"
+  ],
+  "family": "暖",
+  "symmetry": "p1",
+  "border": true,
+  "layout": [
+   "带边框",
+   "中心团花"
+  ],
+  "line": "曲线为主",
+  "density": "中等",
+  "entropy": 0.987,
+  "complexity": 0.503,
+  "n_images": 4,
+  "places": [],
+  "sentence": "184 号款：白/灰色调；花卉题材·玫瑰主纹；带边框、中心团花；线条曲线为主；纹样中等。",
+  "keywords": [
+   "中心团花",
+   "中等",
+   "带边框",
+   "暖",
+   "曲线为主",
+   "灰",
+   "玫瑰",
+   "白",
+   "花卉"
+  ],
+  "confidence": "H"
+ },
+ "185": {
+  "kuan": "185",
+  "name": "玫瑰",
+  "subject": "花卉",
+  "motif": "玫瑰",
+  "colors": [
+   "白",
+   "青"
+  ],
+  "family": "冷",
+  "symmetry": "p1",
+  "border": false,
+  "layout": [],
+  "line": "曲线为主",
+  "density": "繁复",
+  "entropy": 0.989,
+  "complexity": 0.792,
+  "n_images": 4,
+  "places": [],
+  "sentence": "185 号款：白/青色调；花卉题材·玫瑰主纹；无边框；线条曲线为主；纹样繁复。",
+  "keywords": [
+   "冷",
+   "曲线为主",
+   "玫瑰",
+   "白",
+   "繁复",
+   "花卉",
+   "青"
+  ],
+  "confidence": "H"
+ },
+ "186": {
+  "kuan": "186",
+  "name": "花篮",
+  "subject": "器物",
+  "motif": "花篮",
+  "colors": [
+   "灰",
+   "红"
+  ],
+  "family": "暖",
+  "symmetry": "p1",
+  "border": true,
+  "layout": [
+   "带边框",
+   "中心团花"
+  ],
+  "line": "曲线为主",
+  "density": "中等",
+  "entropy": 0.993,
+  "complexity": 0.631,
+  "n_images": 3,
+  "places": [],
+  "sentence": "186 号款：灰/红色调；器物题材·花篮主纹；带边框、中心团花；线条曲线为主；纹样中等。",
+  "keywords": [
+   "中心团花",
+   "中等",
+   "具象",
+   "器物",
+   "带边框",
+   "暖",
+   "曲线为主",
+   "灰",
+   "红",
+   "花篮"
+  ],
+  "confidence": "M"
+ },
+ "187": {
+  "kuan": "187",
+  "name": "莲",
+  "subject": "花卉",
+  "motif": "莲",
+  "colors": [
+   "橙",
+   "红"
+  ],
+  "family": "暖",
+  "symmetry": "p1",
+  "border": true,
+  "layout": [
+   "带边框"
+  ],
+  "line": "曲线为主",
+  "density": "中等",
+  "entropy": 0.993,
+  "complexity": 0.309,
+  "n_images": 6,
+  "places": [],
+  "sentence": "187 号款：橙/红色调；花卉题材·莲主纹；带边框；线条曲线为主；纹样中等。",
+  "keywords": [
+   "中等",
+   "带边框",
+   "暖",
+   "曲线为主",
+   "橙",
+   "红",
+   "花卉",
+   "莲"
+  ],
+  "confidence": "M"
+ },
+ "188": {
+  "kuan": "188",
+  "name": "四瓣花",
+  "subject": "花卉",
+  "motif": "四瓣花",
+  "colors": [
+   "白",
+   "绿"
+  ],
+  "family": "暖",
+  "symmetry": "p1",
+  "border": false,
+  "layout": [],
+  "line": "曲线为主",
+  "density": "繁复",
+  "entropy": 0.994,
+  "complexity": 0.832,
+  "n_images": 10,
+  "places": [],
+  "sentence": "188 号款：白/绿色调；花卉题材·四瓣花主纹；无边框；线条曲线为主；纹样繁复。",
+  "keywords": [
+   "四瓣花",
+   "暖",
+   "曲线为主",
+   "白",
+   "繁复",
+   "绿",
+   "花卉"
+  ],
+  "confidence": "H"
+ },
+ "189": {
+  "kuan": "189",
+  "name": "童子",
+  "subject": "人物",
+  "motif": "童子",
+  "colors": [
+   "绿",
+   "米"
+  ],
+  "family": "暖",
+  "symmetry": "p1",
+  "border": true,
+  "layout": [
+   "带边框",
+   "中心团花"
+  ],
+  "line": "曲线为主",
+  "density": "中等",
+  "entropy": 0.991,
+  "complexity": 0.597,
+  "n_images": 7,
+  "places": [],
+  "sentence": "189 号款：绿/米色调；人物题材·童子主纹；带边框、中心团花；线条曲线为主；纹样中等。",
+  "keywords": [
+   "中心团花",
+   "中等",
+   "人物",
+   "具象",
+   "带边框",
+   "暖",
+   "曲线为主",
+   "童子",
+   "米",
+   "绿"
+  ],
+  "confidence": "M"
+ },
+ "190": {
+  "kuan": "190",
+  "name": "玫瑰",
+  "subject": "花卉",
+  "motif": "玫瑰",
+  "colors": [
+   "灰",
+   "绿"
+  ],
+  "family": "暖",
+  "symmetry": "p1",
+  "border": true,
+  "layout": [
+   "带边框",
+   "中心团花"
+  ],
+  "line": "曲线为主",
+  "density": "素净",
+  "entropy": 0.988,
+  "complexity": 0.141,
+  "n_images": 6,
+  "places": [],
+  "sentence": "190 号款：灰/绿色调；花卉题材·玫瑰主纹；带边框、中心团花；线条曲线为主；纹样素净。",
+  "keywords": [
+   "中心团花",
+   "带边框",
+   "暖",
+   "曲线为主",
+   "灰",
+   "玫瑰",
+   "素净",
+   "绿",
+   "花卉"
+  ],
+  "confidence": "H"
+ },
+ "192": {
+  "kuan": "192",
+  "name": "果篮",
+  "subject": "器物",
+  "motif": "果篮",
+  "colors": [
+   "白",
+   "青"
+  ],
+  "family": "冷",
+  "symmetry": "p1",
+  "border": false,
+  "layout": [],
+  "line": "曲线为主",
+  "density": "繁复",
+  "entropy": 0.996,
+  "complexity": 0.839,
+  "n_images": 7,
+  "places": [],
+  "sentence": "192 号款：白/青色调；器物题材·果篮主纹；无边框；线条曲线为主；纹样繁复。",
+  "keywords": [
+   "具象",
+   "冷",
+   "器物",
+   "曲线为主",
+   "果篮",
+   "白",
+   "繁复",
+   "青"
+  ],
+  "confidence": "M"
+ }
+}

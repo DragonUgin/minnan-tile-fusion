@@ -1,0 +1,4512 @@
+{
+ "schema_version": 1,
+ "source": {
+  "b_package": "C:\\Users\\欣宇\\Documents\\xwechat_files\\wxid_gfpnv2ttgarl22_2546\\msg\\file\\2026-11\\50-识别层B_AgentArts接入_20261121(1)\\50-识别层B_AgentArts接入_20261121",
+  "database": "C:\\Users\\欣宇\\Desktop\\ICT比赛\\minnan-tile-recognition\\var\\db\\standard.db",
+  "structure_kuans": 150,
+  "annotated_kuans": 150,
+  "patterns": 173,
+  "inherited_structure": 173,
+  "library_sample_colors": 173,
+  "color_fallback": [],
+  "b_missing_kuans": [],
+  "failed": []
+ },
+ "patterns": {
+  "003-1": {
+   "pattern_id": "74b7b578-06bf-420e-9788-20b53993a2b8",
+   "code": "003-1",
+   "kuan": "003",
+   "name": "闽南花砖·款003色1",
+   "swatch": [
+    "#778368",
+    "#a39a70",
+    "#cdd4cd",
+    "#dde7e3",
+    "#c2bda6"
+   ],
+   "colors": [
+    "绿",
+    "黄"
+   ],
+   "color_source": "library-sample",
+   "structure_source": "b-structure",
+   "sym": "pm",
+   "entropy": 0.9,
+   "energy": 0.0818,
+   "center_edge": 1.2,
+   "border": true,
+   "border_pct": 0.121,
+   "complexity": 0.342
+  },
+  "004-1": {
+   "pattern_id": "b2fde626-ac16-4010-acae-69d84315173b",
+   "code": "004-1",
+   "kuan": "004",
+   "name": "闽南花砖·款004色1",
+   "swatch": [
+    "#817760",
+    "#444945",
+    "#9fa4a6",
+    "#b8c2cb",
+    "#ccd5e0"
+   ],
+   "colors": [
+    "橙",
+    "灰"
+   ],
+   "color_source": "library-sample",
+   "structure_source": "b-structure",
+   "sym": "p1",
+   "entropy": 0.891,
+   "energy": 0.0623,
+   "center_edge": 0.757,
+   "border": false,
+   "border_pct": 0.0,
+   "complexity": 0.101
+  },
+  "008-1": {
+   "pattern_id": "7ea1dab7-fec5-4ef9-ac6b-50ddc6de5d82",
+   "code": "008-1",
+   "kuan": "008",
+   "name": "闽南花砖·款008色1",
+   "swatch": [
+    "#95866b",
+    "#322c2b",
+    "#b7ae9d",
+    "#7c6d58",
+    "#454d4a"
+   ],
+   "colors": [
+    "橙",
+    "黑"
+   ],
+   "color_source": "library-sample",
+   "structure_source": "b-structure",
+   "sym": "p1",
+   "entropy": 0.908,
+   "energy": 0.062,
+   "center_edge": 1.469,
+   "border": true,
+   "border_pct": 0.103,
+   "complexity": 0.094
+  },
+  "008-2": {
+   "pattern_id": "d7503330-c2f0-44a3-98ca-fd707017eda4",
+   "code": "008-2",
+   "kuan": "008",
+   "name": "闽南花砖·款008色2",
+   "swatch": [
+    "#443c3c",
+    "#a99c8b",
+    "#b3ab9e",
+    "#bab4a8",
+    "#676e69"
+   ],
+   "colors": [
+    "黑",
+    "橙"
+   ],
+   "color_source": "library-sample",
+   "structure_source": "b-structure",
+   "sym": "p1",
+   "entropy": 0.908,
+   "energy": 0.062,
+   "center_edge": 1.469,
+   "border": true,
+   "border_pct": 0.103,
+   "complexity": 0.094
+  },
+  "009-1": {
+   "pattern_id": "6fb17a18-ca2d-4635-aec2-b97ab1f87fec",
+   "code": "009-1",
+   "kuan": "009",
+   "name": "闽南花砖·款009色1",
+   "swatch": [
+    "#352f2a",
+    "#8f7f61",
+    "#706048",
+    "#9d947e",
+    "#aba697"
+   ],
+   "colors": [
+    "黑",
+    "橙"
+   ],
+   "color_source": "library-sample",
+   "structure_source": "b-structure",
+   "sym": "p1",
+   "entropy": 0.936,
+   "energy": 0.071,
+   "center_edge": 1.048,
+   "border": false,
+   "border_pct": 0.0,
+   "complexity": 0.181
+  },
+  "010-1": {
+   "pattern_id": "73f566f1-395e-4895-a680-40d0581ddd29",
+   "code": "010-1",
+   "kuan": "010",
+   "name": "闽南花砖·款010色1",
+   "swatch": [
+    "#a59872",
+    "#bdad87",
+    "#716a55",
+    "#ddddd8",
+    "#cec8bc"
+   ],
+   "colors": [
+    "黄",
+    "白"
+   ],
+   "color_source": "library-sample",
+   "structure_source": "b-structure",
+   "sym": "p4m",
+   "entropy": 0.948,
+   "energy": 0.0814,
+   "center_edge": 1.439,
+   "border": true,
+   "border_pct": 0.147,
+   "complexity": 0.329
+  },
+  "011-1": {
+   "pattern_id": "c544a47e-0ef4-4a57-8f62-10e60ea5a1a3",
+   "code": "011-1",
+   "kuan": "011",
+   "name": "闽南花砖·款011色1",
+   "swatch": [
+    "#938b71",
+    "#544a46",
+    "#bcb6ae",
+    "#cac8c4",
+    "#d5d5d3"
+   ],
+   "colors": [
+    "黄",
+    "橙"
+   ],
+   "color_source": "library-sample",
+   "structure_source": "b-structure",
+   "sym": "p1",
+   "entropy": 0.911,
+   "energy": 0.0555,
+   "center_edge": 1.274,
+   "border": false,
+   "border_pct": 0.0,
+   "complexity": 0.054
+  },
+  "012-1": {
+   "pattern_id": "4a9e105d-fcb6-46ad-a54f-d06ff2aca147",
+   "code": "012-1",
+   "kuan": "012",
+   "name": "闽南花砖·款012色1",
+   "swatch": [
+    "#bbb4a5",
+    "#4e4b44",
+    "#c8c3b7",
+    "#908a7d",
+    "#d0ccc1"
+   ],
+   "colors": [
+    "灰",
+    "橙"
+   ],
+   "color_source": "library-sample",
+   "structure_source": "b-structure",
+   "sym": "p1",
+   "entropy": 0.943,
+   "energy": 0.0824,
+   "center_edge": 1.488,
+   "border": true,
+   "border_pct": 0.138,
+   "complexity": 0.349
+  },
+  "013-1": {
+   "pattern_id": "67b08458-aa31-47cb-bc82-c32d9848b51e",
+   "code": "013-1",
+   "kuan": "013",
+   "name": "闽南花砖·款013色1",
+   "swatch": [
+    "#a68756",
+    "#b8afa4",
+    "#3c3a35",
+    "#373530",
+    "#6d5c44"
+   ],
+   "colors": [
+    "橙",
+    "灰"
+   ],
+   "color_source": "library-sample",
+   "structure_source": "b-structure",
+   "sym": "p1",
+   "entropy": 0.969,
+   "energy": 0.1066,
+   "center_edge": 1.382,
+   "border": true,
+   "border_pct": 0.201,
+   "complexity": 0.591
+  },
+  "014-1": {
+   "pattern_id": "60fc1c23-c444-4519-a96c-7ee7a8730584",
+   "code": "014-1",
+   "kuan": "014",
+   "name": "闽南花砖·款014色1",
+   "swatch": [
+    "#bdb7ad",
+    "#2b2a29",
+    "#c1bcb3",
+    "#c7c4bc",
+    "#948f89"
+   ],
+   "colors": [
+    "灰",
+    "黑"
+   ],
+   "color_source": "library-sample",
+   "structure_source": "b-structure",
+   "sym": "p1",
+   "entropy": 0.959,
+   "energy": 0.1546,
+   "center_edge": 0.952,
+   "border": false,
+   "border_pct": 0.0,
+   "complexity": 0.94
+  },
+  "015-1": {
+   "pattern_id": "ffff15aa-c378-4c48-a1da-762074a36ec3",
+   "code": "015-1",
+   "kuan": "015",
+   "name": "闽南花砖·款015色1",
+   "swatch": [
+    "#4f3028",
+    "#b8a075",
+    "#c3bdb6",
+    "#ccc8c3",
+    "#8c6b47"
+   ],
+   "colors": [
+    "红",
+    "橙"
+   ],
+   "color_source": "library-sample",
+   "structure_source": "b-structure",
+   "sym": "p2",
+   "entropy": 0.897,
+   "energy": 0.0694,
+   "center_edge": 1.213,
+   "border": true,
+   "border_pct": 0.17,
+   "complexity": 0.168
+  },
+  "016-1": {
+   "pattern_id": "6913fb6c-9202-4530-9889-ab8ec1bad9a3",
+   "code": "016-1",
+   "kuan": "016",
+   "name": "闽南花砖·款016色1",
+   "swatch": [
+    "#b9b0a6",
+    "#212736",
+    "#beb4ab",
+    "#c2b8b0",
+    "#928b87"
+   ],
+   "colors": [
+    "灰",
+    "黑"
+   ],
+   "color_source": "library-sample",
+   "structure_source": "b-structure",
+   "sym": "p4m",
+   "entropy": 0.98,
+   "energy": 0.0831,
+   "center_edge": 0.179,
+   "border": false,
+   "border_pct": 0.0,
+   "complexity": 0.356
+  },
+  "017-1": {
+   "pattern_id": "30549a6b-c176-4614-b50a-d660ae1d06ef",
+   "code": "017-1",
+   "kuan": "017",
+   "name": "闽南花砖·款017色1",
+   "swatch": [
+    "#a29a72",
+    "#454439",
+    "#bbb5a6",
+    "#c3beb4",
+    "#cbc6bc"
+   ],
+   "colors": [
+    "黄",
+    "黑"
+   ],
+   "color_source": "library-sample",
+   "structure_source": "b-structure",
+   "sym": "p2",
+   "entropy": 0.973,
+   "energy": 0.1203,
+   "center_edge": 1.2,
+   "border": true,
+   "border_pct": 0.045,
+   "complexity": 0.752
+  },
+  "018-1": {
+   "pattern_id": "90233b63-774c-4dc4-95fa-9531e9da365f",
+   "code": "018-1",
+   "kuan": "018",
+   "name": "闽南花砖·款018色1",
+   "swatch": [
+    "#989386",
+    "#a4a094",
+    "#716a55",
+    "#adaa9f",
+    "#b5b3aa"
+   ],
+   "colors": [
+    "灰",
+    "黄"
+   ],
+   "color_source": "library-sample",
+   "structure_source": "b-structure",
+   "sym": "pm",
+   "entropy": 0.966,
+   "energy": 0.0563,
+   "center_edge": 1.002,
+   "border": true,
+   "border_pct": 0.067,
+   "complexity": 0.06
+  },
+  "019-1": {
+   "pattern_id": "a842c97c-3e0a-4693-b350-1f57a324a7a8",
+   "code": "019-1",
+   "kuan": "019",
+   "name": "闽南花砖·款019色1",
+   "swatch": [
+    "#763b3c",
+    "#a7a48c",
+    "#b0ae99",
+    "#827a59",
+    "#bab8a6"
+   ],
+   "colors": [
+    "红",
+    "黄"
+   ],
+   "color_source": "library-sample",
+   "structure_source": "b-structure",
+   "sym": "p1",
+   "entropy": 0.978,
+   "energy": 0.0903,
+   "center_edge": 0.824,
+   "border": true,
+   "border_pct": 0.107,
+   "complexity": 0.409
+  },
+  "022-1": {
+   "pattern_id": "55679a05-63fe-4c56-b669-8b3d364351e4",
+   "code": "022-1",
+   "kuan": "022",
+   "name": "闽南花砖·款022色1",
+   "swatch": [
+    "#a59f94",
+    "#686158",
+    "#8d7e6c",
+    "#615d55",
+    "#5b514b"
+   ],
+   "colors": [
+    "灰",
+    "橙"
+   ],
+   "color_source": "library-sample",
+   "structure_source": "b-structure",
+   "sym": "p1",
+   "entropy": 0.949,
+   "energy": 0.0574,
+   "center_edge": 0.981,
+   "border": false,
+   "border_pct": 0.0,
+   "complexity": 0.074
+  },
+  "024-1": {
+   "pattern_id": "e626b68a-041e-46f1-afaf-6ec18a84aefe",
+   "code": "024-1",
+   "kuan": "024",
+   "name": "闽南花砖·款024色1",
+   "swatch": [
+    "#463d35",
+    "#bdaf9e",
+    "#a99382",
+    "#c8c0b7",
+    "#dad2cb"
+   ],
+   "colors": [
+    "黑",
+    "米"
+   ],
+   "color_source": "library-sample",
+   "structure_source": "b-structure",
+   "sym": "p2",
+   "entropy": 0.966,
+   "energy": 0.1177,
+   "center_edge": 0.855,
+   "border": true,
+   "border_pct": 0.085,
+   "complexity": 0.725
+  },
+  "025-1": {
+   "pattern_id": "7d930194-437b-4d6f-a2d4-cc2e8066e55c",
+   "code": "025-1",
+   "kuan": "025",
+   "name": "闽南花砖·款025色1",
+   "swatch": [
+    "#95979a",
+    "#44352f",
+    "#2c2220",
+    "#33302d",
+    "#737274"
+   ],
+   "colors": [
+    "灰",
+    "黑"
+   ],
+   "color_source": "library-sample",
+   "structure_source": "b-structure",
+   "sym": "p1",
+   "entropy": 0.946,
+   "energy": 0.0719,
+   "center_edge": 1.651,
+   "border": true,
+   "border_pct": 0.125,
+   "complexity": 0.201
+  },
+  "026-1": {
+   "pattern_id": "ddfca726-f60b-4c48-af8b-e33ee5ff215b",
+   "code": "026-1",
+   "kuan": "026",
+   "name": "闽南花砖·款026色1",
+   "swatch": [
+    "#9f927b",
+    "#ccc2b2",
+    "#493527",
+    "#73512a",
+    "#8d6a3d"
+   ],
+   "colors": [
+    "橙",
+    "米"
+   ],
+   "color_source": "library-sample",
+   "structure_source": "b-structure",
+   "sym": "p1",
+   "entropy": 0.942,
+   "energy": 0.0635,
+   "center_edge": 1.105,
+   "border": false,
+   "border_pct": 0.0,
+   "complexity": 0.114
+  },
+  "027-1": {
+   "pattern_id": "9a8e6b38-925a-44e7-a039-65d56bb8fcf5",
+   "code": "027-1",
+   "kuan": "027",
+   "name": "闽南花砖·款027色1",
+   "swatch": [
+    "#283930",
+    "#65705c",
+    "#919790",
+    "#9d9e98",
+    "#a3a49e"
+   ],
+   "colors": [
+    "黑",
+    "绿"
+   ],
+   "color_source": "library-sample",
+   "structure_source": "b-structure",
+   "sym": "pm",
+   "entropy": 0.897,
+   "energy": 0.1145,
+   "center_edge": 0.468,
+   "border": false,
+   "border_pct": 0.0,
+   "complexity": 0.658
+  },
+  "027-2": {
+   "pattern_id": "5959c639-db22-48ee-bb93-084eb3e33f0e",
+   "code": "027-2",
+   "kuan": "027",
+   "name": "闽南花砖·款027色2",
+   "swatch": [
+    "#b7af8e",
+    "#649a93",
+    "#443b3c",
+    "#beb99d",
+    "#a5b094"
+   ],
+   "colors": [
+    "黄",
+    "青"
+   ],
+   "color_source": "library-sample",
+   "structure_source": "b-structure",
+   "sym": "pm",
+   "entropy": 0.897,
+   "energy": 0.1145,
+   "center_edge": 0.468,
+   "border": false,
+   "border_pct": 0.0,
+   "complexity": 0.658
+  },
+  "028-1": {
+   "pattern_id": "ebeddd23-1eb1-4bc9-887d-1831141efec1",
+   "code": "028-1",
+   "kuan": "028",
+   "name": "闽南花砖·款028色1",
+   "swatch": [
+    "#483c36",
+    "#6f5b52",
+    "#99866a",
+    "#b4a68a",
+    "#beb49f"
+   ],
+   "colors": [
+    "橙",
+    "米"
+   ],
+   "color_source": "library-sample",
+   "structure_source": "b-structure",
+   "sym": "p1",
+   "entropy": 0.929,
+   "energy": 0.0714,
+   "center_edge": 1.03,
+   "border": true,
+   "border_pct": 0.062,
+   "complexity": 0.195
+  },
+  "029-1": {
+   "pattern_id": "290bf503-be2b-44c2-9b5d-881f596a636c",
+   "code": "029-1",
+   "kuan": "029",
+   "name": "闽南花砖·款029色1",
+   "swatch": [
+    "#b3a38a",
+    "#6a5c4c",
+    "#cbbfab",
+    "#9d886b",
+    "#848179"
+   ],
+   "colors": [
+    "橙",
+    "米"
+   ],
+   "color_source": "library-sample",
+   "structure_source": "b-structure",
+   "sym": "p1",
+   "entropy": 0.928,
+   "energy": 0.0797,
+   "center_edge": 1.296,
+   "border": true,
+   "border_pct": 0.071,
+   "complexity": 0.289
+  },
+  "029-2": {
+   "pattern_id": "30716b3d-9ba1-45df-b91f-ee67ad94bc07",
+   "code": "029-2",
+   "kuan": "029",
+   "name": "闽南花砖·款029色2",
+   "swatch": [
+    "#6f5d58",
+    "#c7b9a7",
+    "#8f806f",
+    "#b8a28e",
+    "#cec0af"
+   ],
+   "colors": [
+    "红",
+    "米"
+   ],
+   "color_source": "library-sample",
+   "structure_source": "b-structure",
+   "sym": "p1",
+   "entropy": 0.928,
+   "energy": 0.0797,
+   "center_edge": 1.296,
+   "border": true,
+   "border_pct": 0.071,
+   "complexity": 0.289
+  },
+  "030-1": {
+   "pattern_id": "66af6220-68a3-4b00-9ec2-43f8b2e6421d",
+   "code": "030-1",
+   "kuan": "030",
+   "name": "闽南花砖·款030色1",
+   "swatch": [
+    "#45332b",
+    "#a68f6a",
+    "#cebf9f",
+    "#565851",
+    "#7f6249"
+   ],
+   "colors": [
+    "黑",
+    "橙"
+   ],
+   "color_source": "library-sample",
+   "structure_source": "b-structure",
+   "sym": "p1",
+   "entropy": 0.926,
+   "energy": 0.044,
+   "center_edge": 1.356,
+   "border": true,
+   "border_pct": 0.237,
+   "complexity": 0.0
+  },
+  "031-1": {
+   "pattern_id": "0c084914-7b88-4365-bb22-6c09b74eacd7",
+   "code": "031-1",
+   "kuan": "031",
+   "name": "闽南花砖·款031色1",
+   "swatch": [
+    "#a49071",
+    "#6b572e",
+    "#b9a78b",
+    "#bfb99e",
+    "#cbbda5"
+   ],
+   "colors": [
+    "橙",
+    "米"
+   ],
+   "color_source": "library-sample",
+   "structure_source": "b-structure",
+   "sym": "p1",
+   "entropy": 0.981,
+   "energy": 0.0725,
+   "center_edge": 1.893,
+   "border": false,
+   "border_pct": 0.0,
+   "complexity": 0.221
+  },
+  "031-2": {
+   "pattern_id": "06b60b42-fb68-4110-8846-fa8e620d6261",
+   "code": "031-2",
+   "kuan": "031",
+   "name": "闽南花砖·款031色2",
+   "swatch": [
+    "#cc9e83",
+    "#7c543c",
+    "#f7e8c9",
+    "#e5cbb2",
+    "#f9eed7"
+   ],
+   "colors": [
+    "橙",
+    "米"
+   ],
+   "color_source": "library-sample",
+   "structure_source": "b-structure",
+   "sym": "p1",
+   "entropy": 0.981,
+   "energy": 0.0725,
+   "center_edge": 1.893,
+   "border": false,
+   "border_pct": 0.0,
+   "complexity": 0.221
+  },
+  "031-3": {
+   "pattern_id": "6971524e-2c81-4472-b3a8-a81dadf13910",
+   "code": "031-3",
+   "kuan": "031",
+   "name": "闽南花砖·款031色3",
+   "swatch": [
+    "#060902",
+    "#1f2013",
+    "#544e42",
+    "#cbc8bf",
+    "#b7ada4"
+   ],
+   "colors": [
+    "黑",
+    "橙"
+   ],
+   "color_source": "library-sample",
+   "structure_source": "b-structure",
+   "sym": "p1",
+   "entropy": 0.981,
+   "energy": 0.0725,
+   "center_edge": 1.893,
+   "border": false,
+   "border_pct": 0.0,
+   "complexity": 0.221
+  },
+  "032-1": {
+   "pattern_id": "8d9f02e4-77c0-4971-ac5e-aa392f66f566",
+   "code": "032-1",
+   "kuan": "032",
+   "name": "闽南花砖·款032色1",
+   "swatch": [
+    "#232b30",
+    "#c5bea8",
+    "#bdbba2",
+    "#7e8875",
+    "#c8c3ab"
+   ],
+   "colors": [
+    "黑",
+    "米"
+   ],
+   "color_source": "library-sample",
+   "structure_source": "b-structure",
+   "sym": "p1",
+   "entropy": 0.991,
+   "energy": 0.1313,
+   "center_edge": 1.207,
+   "border": true,
+   "border_pct": 0.152,
+   "complexity": 0.819
+  },
+  "033-1": {
+   "pattern_id": "a960d700-0e19-4acd-9b1a-addc4d08279c",
+   "code": "033-1",
+   "kuan": "033",
+   "name": "闽南花砖·款033色1",
+   "swatch": [
+    "#498c6f",
+    "#34291f",
+    "#356647",
+    "#c3c191",
+    "#7aac94"
+   ],
+   "colors": [
+    "绿",
+    "黑"
+   ],
+   "color_source": "library-sample",
+   "structure_source": "b-structure",
+   "sym": "p1",
+   "entropy": 0.986,
+   "energy": 0.0802,
+   "center_edge": 1.422,
+   "border": false,
+   "border_pct": 0.0,
+   "complexity": 0.302
+  },
+  "034-1": {
+   "pattern_id": "d971ffae-d07d-4e44-880d-7eb43d6e92ed",
+   "code": "034-1",
+   "kuan": "034",
+   "name": "闽南花砖·款034色1",
+   "swatch": [
+    "#cdd7ca",
+    "#3c542e",
+    "#22321e",
+    "#2f4725",
+    "#788a74"
+   ],
+   "colors": [
+    "白",
+    "绿"
+   ],
+   "color_source": "library-sample",
+   "structure_source": "b-structure",
+   "sym": "p1",
+   "entropy": 0.989,
+   "energy": 0.0814,
+   "center_edge": 1.155,
+   "border": false,
+   "border_pct": 0.0,
+   "complexity": 0.336
+  },
+  "038-1": {
+   "pattern_id": "9ad9d8d4-6fd4-426a-a210-c8b9db9b2200",
+   "code": "038-1",
+   "kuan": "038",
+   "name": "闽南花砖·款038色1",
+   "swatch": [
+    "#657869",
+    "#3f4441",
+    "#93a786",
+    "#f4e4a3",
+    "#bbcfad"
+   ],
+   "colors": [
+    "绿",
+    "黑"
+   ],
+   "color_source": "library-sample",
+   "structure_source": "b-structure",
+   "sym": "p1",
+   "entropy": 0.987,
+   "energy": 0.0859,
+   "center_edge": 1.329,
+   "border": false,
+   "border_pct": 0.0,
+   "complexity": 0.376
+  },
+  "039-1": {
+   "pattern_id": "9eafe348-1e83-45ab-bb4c-7c2c1bf4b5a6",
+   "code": "039-1",
+   "kuan": "039",
+   "name": "闽南花砖·款039色1",
+   "swatch": [
+    "#d3ccb9",
+    "#b2b3a1",
+    "#3f463e",
+    "#505f57",
+    "#7a786e"
+   ],
+   "colors": [
+    "米",
+    "灰"
+   ],
+   "color_source": "library-sample",
+   "structure_source": "b-structure",
+   "sym": "p1",
+   "entropy": 0.881,
+   "energy": 0.1464,
+   "center_edge": 1.051,
+   "border": true,
+   "border_pct": 0.089,
+   "complexity": 0.913
+  },
+  "040-1": {
+   "pattern_id": "3f300cdb-0142-4b18-bb9d-eea32da80512",
+   "code": "040-1",
+   "kuan": "040",
+   "name": "闽南花砖·款040色1",
+   "swatch": [
+    "#958a7b",
+    "#b4a492",
+    "#494c45",
+    "#c7b8a6",
+    "#e7d7c9"
+   ],
+   "colors": [
+    "橙",
+    "灰"
+   ],
+   "color_source": "library-sample",
+   "structure_source": "b-structure",
+   "sym": "p4m",
+   "entropy": 0.93,
+   "energy": 0.1355,
+   "center_edge": 0.93,
+   "border": false,
+   "border_pct": 0.0,
+   "complexity": 0.879
+  },
+  "041-1": {
+   "pattern_id": "8fd23e9f-cc79-4e4f-bbbc-e6355f9a9cb1",
+   "code": "041-1",
+   "kuan": "041",
+   "name": "闽南花砖·款041色1",
+   "swatch": [
+    "#868e71",
+    "#6f6048",
+    "#98b2a0",
+    "#dfdbc3",
+    "#ede3cb"
+   ],
+   "colors": [
+    "绿",
+    "橙"
+   ],
+   "color_source": "library-sample",
+   "structure_source": "b-structure",
+   "sym": "p1",
+   "entropy": 0.968,
+   "energy": 0.1073,
+   "center_edge": 1.609,
+   "border": false,
+   "border_pct": 0.0,
+   "complexity": 0.604
+  },
+  "041-2": {
+   "pattern_id": "1096cd62-7cae-405a-a26c-eb73be099322",
+   "code": "041-2",
+   "kuan": "041",
+   "name": "闽南花砖·款041色2",
+   "swatch": [
+    "#3e4942",
+    "#546258",
+    "#232620",
+    "#85998b",
+    "#718477"
+   ],
+   "colors": [
+    "绿",
+    "黑"
+   ],
+   "color_source": "library-sample",
+   "structure_source": "b-structure",
+   "sym": "p1",
+   "entropy": 0.968,
+   "energy": 0.1073,
+   "center_edge": 1.609,
+   "border": false,
+   "border_pct": 0.0,
+   "complexity": 0.604
+  },
+  "041-3": {
+   "pattern_id": "e428c93f-d9a5-4c66-ad76-33d1b5ab42a4",
+   "code": "041-3",
+   "kuan": "041",
+   "name": "闽南花砖·款041色3",
+   "swatch": [
+    "#d1cdc9",
+    "#010501",
+    "#808684",
+    "#312a24",
+    "#0d120c"
+   ],
+   "colors": [
+    "白",
+    "黑"
+   ],
+   "color_source": "library-sample",
+   "structure_source": "b-structure",
+   "sym": "p1",
+   "entropy": 0.968,
+   "energy": 0.1073,
+   "center_edge": 1.609,
+   "border": false,
+   "border_pct": 0.0,
+   "complexity": 0.604
+  },
+  "042-1": {
+   "pattern_id": "e2b9da9c-b5e5-4820-808d-b13ac7f4250b",
+   "code": "042-1",
+   "kuan": "042",
+   "name": "闽南花砖·款042色1",
+   "swatch": [
+    "#c1c1b4",
+    "#c4c4b8",
+    "#626459",
+    "#b7b5a7",
+    "#c9cabd"
+   ],
+   "colors": [
+    "灰"
+   ],
+   "color_source": "library-sample",
+   "structure_source": "b-structure",
+   "sym": "p1",
+   "entropy": 0.931,
+   "energy": 0.0746,
+   "center_edge": 1.079,
+   "border": false,
+   "border_pct": 0.0,
+   "complexity": 0.248
+  },
+  "043-1": {
+   "pattern_id": "9cca1e7b-82d5-43bd-8548-81f21b620042",
+   "code": "043-1",
+   "kuan": "043",
+   "name": "闽南花砖·款043色1",
+   "swatch": [
+    "#e1ddc9",
+    "#c1aa79",
+    "#42514a",
+    "#516961",
+    "#827d63"
+   ],
+   "colors": [
+    "白",
+    "橙"
+   ],
+   "color_source": "library-sample",
+   "structure_source": "b-structure",
+   "sym": "p1",
+   "entropy": 0.981,
+   "energy": 0.1115,
+   "center_edge": 1.165,
+   "border": true,
+   "border_pct": 0.237,
+   "complexity": 0.651
+  },
+  "044-1": {
+   "pattern_id": "5d2e0aa7-7633-4d72-a828-693c25340e08",
+   "code": "044-1",
+   "kuan": "044",
+   "name": "闽南花砖·款044色1",
+   "swatch": [
+    "#4a5951",
+    "#adc6b4",
+    "#dce0c9",
+    "#ece3cb",
+    "#6f867a"
+   ],
+   "colors": [
+    "绿",
+    "白"
+   ],
+   "color_source": "library-sample",
+   "structure_source": "b-structure",
+   "sym": "p4m",
+   "entropy": 0.939,
+   "energy": 0.1053,
+   "center_edge": 1.762,
+   "border": false,
+   "border_pct": 0.0,
+   "complexity": 0.577
+  },
+  "045-1": {
+   "pattern_id": "26213388-51ba-40a0-9d81-c265c08a771a",
+   "code": "045-1",
+   "kuan": "045",
+   "name": "闽南花砖·款045色1",
+   "swatch": [
+    "#908368",
+    "#dbd2c5",
+    "#765b57",
+    "#e0d7cc",
+    "#bfac94"
+   ],
+   "colors": [
+    "橙",
+    "白"
+   ],
+   "color_source": "library-sample",
+   "structure_source": "b-structure",
+   "sym": "p1",
+   "entropy": 0.949,
+   "energy": 0.1096,
+   "center_edge": 1.039,
+   "border": true,
+   "border_pct": 0.067,
+   "complexity": 0.624
+  },
+  "046-1": {
+   "pattern_id": "938cd020-4e4c-4358-aa88-3730f2af5551",
+   "code": "046-1",
+   "kuan": "046",
+   "name": "闽南花砖·款046色1",
+   "swatch": [
+    "#b9ab7d",
+    "#374046",
+    "#7f7f6a",
+    "#cbcbb7",
+    "#e6d4ae"
+   ],
+   "colors": [
+    "黄",
+    "黑"
+   ],
+   "color_source": "library-sample",
+   "structure_source": "b-structure",
+   "sym": "p1",
+   "entropy": 0.98,
+   "energy": 0.0775,
+   "center_edge": 0.754,
+   "border": false,
+   "border_pct": 0.0,
+   "complexity": 0.268
+  },
+  "047-1": {
+   "pattern_id": "9b26a5fd-44d8-4d22-b79c-28a1276c752f",
+   "code": "047-1",
+   "kuan": "047",
+   "name": "闽南花砖·款047色1",
+   "swatch": [
+    "#3f5a4e",
+    "#1d2b27",
+    "#fddd8e",
+    "#a7a075",
+    "#e0d49f"
+   ],
+   "colors": [
+    "绿",
+    "黑"
+   ],
+   "color_source": "library-sample",
+   "structure_source": "b-structure",
+   "sym": "p1",
+   "entropy": 0.986,
+   "energy": 0.1219,
+   "center_edge": 1.125,
+   "border": false,
+   "border_pct": 0.022,
+   "complexity": 0.772
+  },
+  "048-1": {
+   "pattern_id": "56673ef6-3018-4a18-a885-86f336fe7822",
+   "code": "048-1",
+   "kuan": "048",
+   "name": "闽南花砖·款048色1",
+   "swatch": [
+    "#a6a5ab",
+    "#b9b8be",
+    "#c1c0c5",
+    "#5f6781",
+    "#c6c5cb"
+   ],
+   "colors": [
+    "灰",
+    "蓝"
+   ],
+   "color_source": "library-sample",
+   "structure_source": "b-structure",
+   "sym": "p4",
+   "entropy": 0.959,
+   "energy": 0.076,
+   "center_edge": 1.492,
+   "border": false,
+   "border_pct": 0.0,
+   "complexity": 0.255
+  },
+  "049-1": {
+   "pattern_id": "46a1fb82-5301-4bb9-b35a-a36b5179826b",
+   "code": "049-1",
+   "kuan": "049",
+   "name": "闽南花砖·款049色1",
+   "swatch": [
+    "#bfbbbe",
+    "#676e86",
+    "#c2bfc2",
+    "#aeacb4",
+    "#c7c4c7"
+   ],
+   "colors": [
+    "灰",
+    "蓝"
+   ],
+   "color_source": "library-sample",
+   "structure_source": "b-structure",
+   "sym": "pm",
+   "entropy": 0.979,
+   "energy": 0.0535,
+   "center_edge": 1.888,
+   "border": true,
+   "border_pct": 0.228,
+   "complexity": 0.034
+  },
+  "051-1": {
+   "pattern_id": "604c0677-edc9-4b65-9d1b-51f213d02994",
+   "code": "051-1",
+   "kuan": "051",
+   "name": "闽南花砖·款051色1",
+   "swatch": [
+    "#5b5755",
+    "#c0b8b0",
+    "#cbc5bd",
+    "#8f8c83",
+    "#d7d2cc"
+   ],
+   "colors": [
+    "灰",
+    "白"
+   ],
+   "color_source": "library-sample",
+   "structure_source": "b-structure",
+   "sym": "p1",
+   "entropy": 0.981,
+   "energy": 0.1059,
+   "center_edge": 1.189,
+   "border": false,
+   "border_pct": 0.0,
+   "complexity": 0.584
+  },
+  "051-2": {
+   "pattern_id": "4430967f-238b-41dc-a057-0d12814c3a76",
+   "code": "051-2",
+   "kuan": "051",
+   "name": "闽南花砖·款051色2",
+   "swatch": [
+    "#e3e4e0",
+    "#4a6359",
+    "#c2c0b0",
+    "#f6f4f1",
+    "#f2e9db"
+   ],
+   "colors": [
+    "白",
+    "绿"
+   ],
+   "color_source": "library-sample",
+   "structure_source": "b-structure",
+   "sym": "p1",
+   "entropy": 0.981,
+   "energy": 0.1059,
+   "center_edge": 1.189,
+   "border": false,
+   "border_pct": 0.0,
+   "complexity": 0.584
+  },
+  "051-4": {
+   "pattern_id": "3f1d2ce9-1b03-4b5e-9387-4ae522926091",
+   "code": "051-4",
+   "kuan": "051",
+   "name": "闽南花砖·款051色4",
+   "swatch": [
+    "#342b2a",
+    "#cdc9c3",
+    "#ded8d3",
+    "#86847f",
+    "#e9e0db"
+   ],
+   "colors": [
+    "黑",
+    "白"
+   ],
+   "color_source": "library-sample",
+   "structure_source": "b-structure",
+   "sym": "p1",
+   "entropy": 0.981,
+   "energy": 0.1059,
+   "center_edge": 1.189,
+   "border": false,
+   "border_pct": 0.0,
+   "complexity": 0.584
+  },
+  "052-1": {
+   "pattern_id": "c3243244-86c9-4e34-a67e-2ef3ab25d794",
+   "code": "052-1",
+   "kuan": "052",
+   "name": "闽南花砖·款052色1",
+   "swatch": [
+    "#695450",
+    "#cbc3b1",
+    "#cfc8b8",
+    "#d2ccbc",
+    "#88826f"
+   ],
+   "colors": [
+    "红",
+    "米"
+   ],
+   "color_source": "library-sample",
+   "structure_source": "b-structure",
+   "sym": "p1",
+   "entropy": 0.949,
+   "energy": 0.1157,
+   "center_edge": 1.265,
+   "border": false,
+   "border_pct": 0.0,
+   "complexity": 0.691
+  },
+  "053-1": {
+   "pattern_id": "182c5210-60b7-4619-b368-25269c770725",
+   "code": "053-1",
+   "kuan": "053",
+   "name": "闽南花砖·款053色1",
+   "swatch": [
+    "#b8b4aa",
+    "#c2beb6",
+    "#c8c5bf",
+    "#6b6e6a",
+    "#cfcecb"
+   ],
+   "colors": [
+    "灰",
+    "白"
+   ],
+   "color_source": "library-sample",
+   "structure_source": "b-structure",
+   "sym": "p1",
+   "entropy": 0.957,
+   "energy": 0.0517,
+   "center_edge": 0.245,
+   "border": false,
+   "border_pct": 0.0,
+   "complexity": 0.02
+  },
+  "053-2": {
+   "pattern_id": "7a976ba5-69ef-4a08-8c48-7b45773847f5",
+   "code": "053-2",
+   "kuan": "053",
+   "name": "闽南花砖·款053色2",
+   "swatch": [
+    "#b8b6b3",
+    "#bfbdba",
+    "#c2c0bd",
+    "#7a7c7a",
+    "#c8c6c4"
+   ],
+   "colors": [
+    "灰"
+   ],
+   "color_source": "library-sample",
+   "structure_source": "b-structure",
+   "sym": "p1",
+   "entropy": 0.957,
+   "energy": 0.0517,
+   "center_edge": 0.245,
+   "border": false,
+   "border_pct": 0.0,
+   "complexity": 0.02
+  },
+  "053-3": {
+   "pattern_id": "a8276daf-ac80-48d7-b92b-677551d27665",
+   "code": "053-3",
+   "kuan": "053",
+   "name": "闽南花砖·款053色3",
+   "swatch": [
+    "#b4b1ae",
+    "#c1bebe",
+    "#c6c4c6",
+    "#676568",
+    "#cfcdd1"
+   ],
+   "colors": [
+    "灰",
+    "白"
+   ],
+   "color_source": "library-sample",
+   "structure_source": "b-structure",
+   "sym": "p1",
+   "entropy": 0.957,
+   "energy": 0.0517,
+   "center_edge": 0.245,
+   "border": false,
+   "border_pct": 0.0,
+   "complexity": 0.02
+  },
+  "053-4": {
+   "pattern_id": "e6f20ebc-88ba-4a94-b84b-1701eb352518",
+   "code": "053-4",
+   "kuan": "053",
+   "name": "闽南花砖·款053色4",
+   "swatch": [
+    "#9b7384",
+    "#bcb7ae",
+    "#493a43",
+    "#d2cec4",
+    "#dfdcd3"
+   ],
+   "colors": [
+    "粉",
+    "灰"
+   ],
+   "color_source": "library-sample",
+   "structure_source": "b-structure",
+   "sym": "p1",
+   "entropy": 0.957,
+   "energy": 0.0517,
+   "center_edge": 0.245,
+   "border": false,
+   "border_pct": 0.0,
+   "complexity": 0.02
+  },
+  "057-1": {
+   "pattern_id": "3176c7e7-929a-4289-9009-b8349a8d3f11",
+   "code": "057-1",
+   "kuan": "057",
+   "name": "闽南花砖·款057色1",
+   "swatch": [
+    "#e2e0d8",
+    "#cacbc3",
+    "#737770",
+    "#e3e7e2",
+    "#edece9"
+   ],
+   "colors": [
+    "白",
+    "灰"
+   ],
+   "color_source": "library-sample",
+   "structure_source": "b-structure",
+   "sym": "p1",
+   "entropy": 0.984,
+   "energy": 0.0707,
+   "center_edge": 1.391,
+   "border": true,
+   "border_pct": 0.04,
+   "complexity": 0.174
+  },
+  "058-1": {
+   "pattern_id": "56556111-daf8-4a5b-97d2-e71d7dfeb074",
+   "code": "058-1",
+   "kuan": "058",
+   "name": "闽南花砖·款058色1",
+   "swatch": [
+    "#c4c7c0",
+    "#587b7f",
+    "#89a8a9",
+    "#b8c3bf",
+    "#d0d3cc"
+   ],
+   "colors": [
+    "灰",
+    "青"
+   ],
+   "color_source": "library-sample",
+   "structure_source": "b-structure",
+   "sym": "p1",
+   "entropy": 0.979,
+   "energy": 0.0579,
+   "center_edge": 0.865,
+   "border": false,
+   "border_pct": 0.0,
+   "complexity": 0.081
+  },
+  "059-1": {
+   "pattern_id": "b1284844-c505-4c0e-8450-2848ad064381",
+   "code": "059-1",
+   "kuan": "059",
+   "name": "闽南花砖·款059色1",
+   "swatch": [
+    "#b5d2d6",
+    "#426562",
+    "#ffffff",
+    "#ecf3f7",
+    "#fefcfc"
+   ],
+   "colors": [
+    "青",
+    "白"
+   ],
+   "color_source": "library-sample",
+   "structure_source": "b-structure",
+   "sym": "pm",
+   "entropy": 0.864,
+   "energy": 0.143,
+   "center_edge": 0.836,
+   "border": false,
+   "border_pct": 0.0,
+   "complexity": 0.893
+  },
+  "060-1": {
+   "pattern_id": "13a89d58-b03e-4aed-ac55-6301d25a6afd",
+   "code": "060-1",
+   "kuan": "060",
+   "name": "闽南花砖·款060色1",
+   "swatch": [
+    "#9f9389",
+    "#a8a7a0",
+    "#886462",
+    "#a1b7b3",
+    "#bfc9c2"
+   ],
+   "colors": [
+    "橙",
+    "灰"
+   ],
+   "color_source": "library-sample",
+   "structure_source": "b-structure",
+   "sym": "p1",
+   "entropy": 0.978,
+   "energy": 0.057,
+   "center_edge": 1.539,
+   "border": false,
+   "border_pct": 0.0,
+   "complexity": 0.067
+  },
+  "060-2": {
+   "pattern_id": "6f18bf02-e645-4ca7-98d2-9f4fd2c5de11",
+   "code": "060-2",
+   "kuan": "060",
+   "name": "闽南花砖·款060色2",
+   "swatch": [
+    "#516c67",
+    "#364a46",
+    "#708680",
+    "#c6c2ba",
+    "#abada5"
+   ],
+   "colors": [
+    "青",
+    "灰"
+   ],
+   "color_source": "library-sample",
+   "structure_source": "b-structure",
+   "sym": "p1",
+   "entropy": 0.978,
+   "energy": 0.057,
+   "center_edge": 1.539,
+   "border": false,
+   "border_pct": 0.0,
+   "complexity": 0.067
+  },
+  "061-1": {
+   "pattern_id": "814c69d5-385f-4c25-a2a2-20b00cb22f57",
+   "code": "061-1",
+   "kuan": "061",
+   "name": "闽南花砖·款061色1",
+   "swatch": [
+    "#907f85",
+    "#a1979c",
+    "#89545d",
+    "#b6a9ab",
+    "#d9cece"
+   ],
+   "colors": [
+    "灰",
+    "红"
+   ],
+   "color_source": "library-sample",
+   "structure_source": "b-structure",
+   "sym": "p1",
+   "entropy": 0.985,
+   "energy": 0.0535,
+   "center_edge": 1.646,
+   "border": true,
+   "border_pct": 0.237,
+   "complexity": 0.04
+  },
+  "062-1": {
+   "pattern_id": "77d24ebc-d782-4efc-8906-22b6d63a7b43",
+   "code": "062-1",
+   "kuan": "062",
+   "name": "闽南花砖·款062色1",
+   "swatch": [
+    "#5c4d45",
+    "#a27e66",
+    "#d8c7b3",
+    "#e1ceba",
+    "#e4d2c0"
+   ],
+   "colors": [
+    "橙",
+    "米"
+   ],
+   "color_source": "library-sample",
+   "structure_source": "b-structure",
+   "sym": "p1",
+   "entropy": 0.988,
+   "energy": 0.1321,
+   "center_edge": 0.87,
+   "border": false,
+   "border_pct": 0.0,
+   "complexity": 0.826
+  },
+  "063-1": {
+   "pattern_id": "ec4d448a-fb19-4a30-9a65-ba6cc2ce0f98",
+   "code": "063-1",
+   "kuan": "063",
+   "name": "闽南花砖·款063色1",
+   "swatch": [
+    "#e8dabd",
+    "#3a2d25",
+    "#caa77c",
+    "#4e3c2f",
+    "#8a6a4c"
+   ],
+   "colors": [
+    "米",
+    "黑"
+   ],
+   "color_source": "library-sample",
+   "structure_source": "b-structure",
+   "sym": "p1",
+   "entropy": 0.915,
+   "energy": 0.1574,
+   "center_edge": 0.977,
+   "border": true,
+   "border_pct": 0.04,
+   "complexity": 0.953
+  },
+  "064-1": {
+   "pattern_id": "ae8deb7b-8ca8-4edb-81cb-549d8d0cca66",
+   "code": "064-1",
+   "kuan": "064",
+   "name": "闽南花砖·款064色1",
+   "swatch": [
+    "#a18649",
+    "#b5bbcd",
+    "#3b3d31",
+    "#b1b1ba",
+    "#c6cad0"
+   ],
+   "colors": [
+    "橙",
+    "白"
+   ],
+   "color_source": "library-sample",
+   "structure_source": "b-structure",
+   "sym": "p1",
+   "entropy": 0.986,
+   "energy": 0.1166,
+   "center_edge": 1.507,
+   "border": true,
+   "border_pct": 0.062,
+   "complexity": 0.705
+  },
+  "065-1": {
+   "pattern_id": "ddc6491e-d0bc-45ca-95b4-e1a526f1779f",
+   "code": "065-1",
+   "kuan": "065",
+   "name": "闽南花砖·款065色1",
+   "swatch": [
+    "#0c0e4b",
+    "#b5c582",
+    "#c9d9f3",
+    "#556265",
+    "#bfcfba"
+   ],
+   "colors": [
+    "蓝",
+    "绿"
+   ],
+   "color_source": "library-sample",
+   "structure_source": "b-structure",
+   "sym": "p2",
+   "entropy": 0.994,
+   "energy": 0.2125,
+   "center_edge": 1.175,
+   "border": false,
+   "border_pct": 0.0,
+   "complexity": 0.993
+  },
+  "066-1": {
+   "pattern_id": "168dd25a-b648-4026-b8f5-aa24b1a2809a",
+   "code": "066-1",
+   "kuan": "066",
+   "name": "闽南花砖·款066色1",
+   "swatch": [
+    "#68948c",
+    "#7aaa9e",
+    "#57776a",
+    "#c3cdb3",
+    "#aebca2"
+   ],
+   "colors": [
+    "青",
+    "绿"
+   ],
+   "color_source": "library-sample",
+   "structure_source": "b-structure",
+   "sym": "p1",
+   "entropy": 0.977,
+   "energy": 0.0657,
+   "center_edge": 1.488,
+   "border": false,
+   "border_pct": 0.0,
+   "complexity": 0.134
+  },
+  "067-1": {
+   "pattern_id": "78e927b8-04f9-40da-83d5-16c8cf61bd57",
+   "code": "067-1",
+   "kuan": "067",
+   "name": "闽南花砖·款067色1",
+   "swatch": [
+    "#604f5d",
+    "#716e7c",
+    "#221c20",
+    "#decfa7",
+    "#f1e5cb"
+   ],
+   "colors": [
+    "粉",
+    "灰"
+   ],
+   "color_source": "library-sample",
+   "structure_source": "b-structure",
+   "sym": "p1",
+   "entropy": 0.965,
+   "energy": 0.1163,
+   "center_edge": 0.722,
+   "border": false,
+   "border_pct": 0.0,
+   "complexity": 0.698
+  },
+  "067-2": {
+   "pattern_id": "42e427ea-a623-4ba5-8687-5115c91bfe72",
+   "code": "067-2",
+   "kuan": "067",
+   "name": "闽南花砖·款067色2",
+   "swatch": [
+    "#262129",
+    "#bda078",
+    "#f4ead5",
+    "#645750",
+    "#d3c9b4"
+   ],
+   "colors": [
+    "黑",
+    "橙"
+   ],
+   "color_source": "library-sample",
+   "structure_source": "b-structure",
+   "sym": "p1",
+   "entropy": 0.965,
+   "energy": 0.1163,
+   "center_edge": 0.722,
+   "border": false,
+   "border_pct": 0.0,
+   "complexity": 0.698
+  },
+  "067-3": {
+   "pattern_id": "336977ae-282b-4da3-8597-9fb0f374b340",
+   "code": "067-3",
+   "kuan": "067",
+   "name": "闽南花砖·款067色3",
+   "swatch": [
+    "#b38f58",
+    "#3a3a2d",
+    "#ede7d3",
+    "#faf0d1",
+    "#d1c6a8"
+   ],
+   "colors": [
+    "橙",
+    "黑"
+   ],
+   "color_source": "library-sample",
+   "structure_source": "b-structure",
+   "sym": "p1",
+   "entropy": 0.965,
+   "energy": 0.1163,
+   "center_edge": 0.722,
+   "border": false,
+   "border_pct": 0.0,
+   "complexity": 0.698
+  },
+  "068-1": {
+   "pattern_id": "09c4cbd5-e717-45fe-8299-3a4abece9a67",
+   "code": "068-1",
+   "kuan": "068",
+   "name": "闽南花砖·款068色1",
+   "swatch": [
+    "#575527",
+    "#292d0d",
+    "#7a713e",
+    "#9f915d",
+    "#c7bf92"
+   ],
+   "colors": [
+    "黄",
+    "黑"
+   ],
+   "color_source": "library-sample",
+   "structure_source": "b-structure",
+   "sym": "p1",
+   "entropy": 0.991,
+   "energy": 0.0999,
+   "center_edge": 1.15,
+   "border": true,
+   "border_pct": 0.04,
+   "complexity": 0.51
+  },
+  "069-1": {
+   "pattern_id": "04b4b4d0-553c-4c65-aaac-4a6bbbce0813",
+   "code": "069-1",
+   "kuan": "069",
+   "name": "闽南花砖·款069色1",
+   "swatch": [
+    "#9aafab",
+    "#66827e",
+    "#c6d1cc",
+    "#e4ded8",
+    "#eff0ec"
+   ],
+   "colors": [
+    "青",
+    "白"
+   ],
+   "color_source": "library-sample",
+   "structure_source": "b-structure",
+   "sym": "p1",
+   "entropy": 0.985,
+   "energy": 0.0988,
+   "center_edge": 1.173,
+   "border": false,
+   "border_pct": 0.0,
+   "complexity": 0.497
+  },
+  "070-1": {
+   "pattern_id": "14829b23-d2a3-4f7f-9b12-6248dc1a9342",
+   "code": "070-1",
+   "kuan": "070",
+   "name": "闽南花砖·款070色1",
+   "swatch": [
+    "#c4b19e",
+    "#373724",
+    "#a1907e",
+    "#d5c2af",
+    "#e8d7c6"
+   ],
+   "colors": [
+    "米",
+    "黑"
+   ],
+   "color_source": "library-sample",
+   "structure_source": "b-structure",
+   "sym": "p1",
+   "entropy": 0.987,
+   "energy": 0.1212,
+   "center_edge": 1.293,
+   "border": true,
+   "border_pct": 0.062,
+   "complexity": 0.758
+  },
+  "070-2": {
+   "pattern_id": "62ebfbaa-6200-4720-9928-0ef2eb047262",
+   "code": "070-2",
+   "kuan": "070",
+   "name": "闽南花砖·款070色2",
+   "swatch": [
+    "#c3d8d7",
+    "#2c3c1d",
+    "#1a290f",
+    "#5a5f45",
+    "#45412b"
+   ],
+   "colors": [
+    "白",
+    "黑"
+   ],
+   "color_source": "library-sample",
+   "structure_source": "b-structure",
+   "sym": "p1",
+   "entropy": 0.987,
+   "energy": 0.1212,
+   "center_edge": 1.293,
+   "border": true,
+   "border_pct": 0.062,
+   "complexity": 0.758
+  },
+  "071-1": {
+   "pattern_id": "3c9384a7-1e9c-4313-a8d1-89ccadb1047a",
+   "code": "071-1",
+   "kuan": "071",
+   "name": "闽南花砖·款071色1",
+   "swatch": [
+    "#dcd2b1",
+    "#f0e7c3",
+    "#6a746f",
+    "#faeac4",
+    "#fdf3cf"
+   ],
+   "colors": [
+    "米",
+    "灰"
+   ],
+   "color_source": "library-sample",
+   "structure_source": "b-structure",
+   "sym": "p1",
+   "entropy": 0.985,
+   "energy": 0.0785,
+   "center_edge": 1.959,
+   "border": true,
+   "border_pct": 0.237,
+   "complexity": 0.275
+  },
+  "073-1": {
+   "pattern_id": "cc25594d-b094-444d-b34c-1c2b995743dc",
+   "code": "073-1",
+   "kuan": "073",
+   "name": "闽南花砖·款073色1",
+   "swatch": [
+    "#ddebd7",
+    "#4e5b55",
+    "#eaefdc",
+    "#aebcaa",
+    "#eef6e3"
+   ],
+   "colors": [
+    "白",
+    "绿"
+   ],
+   "color_source": "library-sample",
+   "structure_source": "b-structure",
+   "sym": "p1",
+   "entropy": 0.987,
+   "energy": 0.0792,
+   "center_edge": 1.724,
+   "border": true,
+   "border_pct": 0.237,
+   "complexity": 0.282
+  },
+  "074-1": {
+   "pattern_id": "4491a1f6-bb5e-4c87-970f-bd6506141b6d",
+   "code": "074-1",
+   "kuan": "074",
+   "name": "闽南花砖·款074色1",
+   "swatch": [
+    "#a5bdad",
+    "#182c26",
+    "#708a80",
+    "#ecebd7",
+    "#c9e0db"
+   ],
+   "colors": [
+    "绿",
+    "黑"
+   ],
+   "color_source": "library-sample",
+   "structure_source": "b-structure",
+   "sym": "p1",
+   "entropy": 0.986,
+   "energy": 0.1431,
+   "center_edge": 0.49,
+   "border": false,
+   "border_pct": 0.0,
+   "complexity": 0.899
+  },
+  "075-1": {
+   "pattern_id": "a6a91769-53c5-4b6b-a5f8-f89e1adcbabf",
+   "code": "075-1",
+   "kuan": "075",
+   "name": "闽南花砖·款075色1",
+   "swatch": [
+    "#e7e6de",
+    "#0f1b19",
+    "#293230",
+    "#152d2a",
+    "#7e8179"
+   ],
+   "colors": [
+    "白",
+    "黑"
+   ],
+   "color_source": "library-sample",
+   "structure_source": "b-structure",
+   "sym": "p2",
+   "entropy": 0.897,
+   "energy": 0.2782,
+   "center_edge": 1.22,
+   "border": true,
+   "border_pct": 0.214,
+   "complexity": 1.0
+  },
+  "077-1": {
+   "pattern_id": "a0944cd4-5e0c-452c-8db3-acebc2535d7e",
+   "code": "077-1",
+   "kuan": "077",
+   "name": "闽南花砖·款077色1",
+   "swatch": [
+    "#ae938c",
+    "#cbe4e0",
+    "#bcc3bd",
+    "#ece9e8",
+    "#f2f4f5"
+   ],
+   "colors": [
+    "红",
+    "白"
+   ],
+   "color_source": "library-sample",
+   "structure_source": "b-structure",
+   "sym": "p1",
+   "entropy": 0.976,
+   "energy": 0.053,
+   "center_edge": 2.039,
+   "border": true,
+   "border_pct": 0.228,
+   "complexity": 0.027
+  },
+  "078-1": {
+   "pattern_id": "561a80a2-0fe6-4f8b-89d5-477be558b6f6",
+   "code": "078-1",
+   "kuan": "078",
+   "name": "闽南花砖·款078色1",
+   "swatch": [
+    "#dec6a2",
+    "#605c33",
+    "#c1a889",
+    "#e9d2ac",
+    "#f2e0b9"
+   ],
+   "colors": [
+    "橙",
+    "黄"
+   ],
+   "color_source": "library-sample",
+   "structure_source": "b-structure",
+   "sym": "p1",
+   "entropy": 0.989,
+   "energy": 0.0917,
+   "center_edge": 1.289,
+   "border": false,
+   "border_pct": 0.0,
+   "complexity": 0.423
+  },
+  "079-1": {
+   "pattern_id": "2d4de6e3-011f-4fe4-a45b-59847ffecb4d",
+   "code": "079-1",
+   "kuan": "079",
+   "name": "闽南花砖·款079色1",
+   "swatch": [
+    "#2b3521",
+    "#ebeeec",
+    "#f0efef",
+    "#f2f2f2",
+    "#8db287"
+   ],
+   "colors": [
+    "黑",
+    "白"
+   ],
+   "color_source": "library-sample",
+   "structure_source": "b-structure",
+   "sym": "p4",
+   "entropy": 0.98,
+   "energy": 0.1329,
+   "center_edge": 2.952,
+   "border": true,
+   "border_pct": 0.237,
+   "complexity": 0.846
+  },
+  "080-1": {
+   "pattern_id": "7d43f5da-cc38-4a92-a29b-55dc6db12615",
+   "code": "080-1",
+   "kuan": "080",
+   "name": "闽南花砖·款080色1",
+   "swatch": [
+    "#f6f2ec",
+    "#4c9237",
+    "#b1bfac",
+    "#7b9571",
+    "#595e53"
+   ],
+   "colors": [
+    "白",
+    "绿"
+   ],
+   "color_source": "library-sample",
+   "structure_source": "b-structure",
+   "sym": "p1",
+   "entropy": 0.985,
+   "energy": 0.0914,
+   "center_edge": 2.797,
+   "border": true,
+   "border_pct": 0.237,
+   "complexity": 0.416
+  },
+  "080-2": {
+   "pattern_id": "6960fc31-c9a3-4950-a941-9c80997ab623",
+   "code": "080-2",
+   "kuan": "080",
+   "name": "闽南花砖·款080色2",
+   "swatch": [
+    "#f0f0ee",
+    "#3c4d17",
+    "#efecec",
+    "#eceee4",
+    "#adb182"
+   ],
+   "colors": [
+    "白",
+    "绿"
+   ],
+   "color_source": "library-sample",
+   "structure_source": "b-structure",
+   "sym": "p1",
+   "entropy": 0.985,
+   "energy": 0.0914,
+   "center_edge": 2.797,
+   "border": true,
+   "border_pct": 0.237,
+   "complexity": 0.416
+  },
+  "080-3": {
+   "pattern_id": "5b30692c-0b72-4ba5-b62e-11a5a6eae425",
+   "code": "080-3",
+   "kuan": "080",
+   "name": "闽南花砖·款080色3",
+   "swatch": [
+    "#a77d65",
+    "#b79283",
+    "#bf9d92",
+    "#6a4732",
+    "#ceb7ae"
+   ],
+   "colors": [
+    "橙",
+    "红"
+   ],
+   "color_source": "library-sample",
+   "structure_source": "b-structure",
+   "sym": "p1",
+   "entropy": 0.985,
+   "energy": 0.0914,
+   "center_edge": 2.797,
+   "border": true,
+   "border_pct": 0.237,
+   "complexity": 0.416
+  },
+  "081-1": {
+   "pattern_id": "13eea95e-dadf-4c12-92dd-4a113998a29f",
+   "code": "081-1",
+   "kuan": "081",
+   "name": "闽南花砖·款081色1",
+   "swatch": [
+    "#edebe6",
+    "#7c867f",
+    "#e6e0cf",
+    "#f2ede8",
+    "#f0ecd8"
+   ],
+   "colors": [
+    "白",
+    "灰"
+   ],
+   "color_source": "library-sample",
+   "structure_source": "b-structure",
+   "sym": "p1",
+   "entropy": 0.978,
+   "energy": 0.0889,
+   "center_edge": 1.715,
+   "border": true,
+   "border_pct": 0.237,
+   "complexity": 0.389
+  },
+  "082-1": {
+   "pattern_id": "c5fd7fa8-e2bb-46c0-bb96-5e74f4b3d902",
+   "code": "082-1",
+   "kuan": "082",
+   "name": "闽南花砖·款082色1",
+   "swatch": [
+    "#ececec",
+    "#2c380c",
+    "#5c6930",
+    "#efefee",
+    "#e9e8e7"
+   ],
+   "colors": [
+    "白",
+    "黑"
+   ],
+   "color_source": "library-sample",
+   "structure_source": "b-structure",
+   "sym": "p4m",
+   "entropy": 0.969,
+   "energy": 0.08,
+   "center_edge": 0.451,
+   "border": true,
+   "border_pct": 0.165,
+   "complexity": 0.295
+  },
+  "083-1": {
+   "pattern_id": "b376141a-34dc-44be-b722-0da845ee1f96",
+   "code": "083-1",
+   "kuan": "083",
+   "name": "闽南花砖·款083色1",
+   "swatch": [
+    "#e6ede7",
+    "#06025d",
+    "#100c68",
+    "#214a51",
+    "#98bab1"
+   ],
+   "colors": [
+    "白",
+    "蓝"
+   ],
+   "color_source": "library-sample",
+   "structure_source": "b-structure",
+   "sym": "p4m",
+   "entropy": 0.979,
+   "energy": 0.1494,
+   "center_edge": 1.086,
+   "border": false,
+   "border_pct": 0.0,
+   "complexity": 0.919
+  },
+  "084-1": {
+   "pattern_id": "2d588403-df4c-4560-9625-eea3a6fdfefe",
+   "code": "084-1",
+   "kuan": "084",
+   "name": "闽南花砖·款084色1",
+   "swatch": [
+    "#0f2d22",
+    "#b4e4dc",
+    "#e5dfd4",
+    "#eae9e1",
+    "#6a9e8f"
+   ],
+   "colors": [
+    "黑",
+    "青"
+   ],
+   "color_source": "library-sample",
+   "structure_source": "b-structure",
+   "sym": "p4m",
+   "entropy": 0.981,
+   "energy": 0.1594,
+   "center_edge": 1.398,
+   "border": false,
+   "border_pct": 0.0,
+   "complexity": 0.96
+  },
+  "085-1": {
+   "pattern_id": "0a09fa2e-35be-4f63-9eb2-483aa0ed1549",
+   "code": "085-1",
+   "kuan": "085",
+   "name": "闽南花砖·款085色1",
+   "swatch": [
+    "#dfd9ce",
+    "#396451",
+    "#e8dfd0",
+    "#8fb1a7",
+    "#e1ded1"
+   ],
+   "colors": [
+    "白",
+    "绿"
+   ],
+   "color_source": "library-sample",
+   "structure_source": "b-structure",
+   "sym": "p1",
+   "entropy": 0.94,
+   "energy": 0.0676,
+   "center_edge": 2.36,
+   "border": true,
+   "border_pct": 0.237,
+   "complexity": 0.148
+  },
+  "086-1": {
+   "pattern_id": "5f163f69-8485-4c75-8d0b-d032be95353d",
+   "code": "086-1",
+   "kuan": "086",
+   "name": "闽南花砖·款086色1",
+   "swatch": [
+    "#314733",
+    "#f1d48e",
+    "#aa836c",
+    "#ddc485",
+    "#f2dc9e"
+   ],
+   "colors": [
+    "黑",
+    "黄"
+   ],
+   "color_source": "library-sample",
+   "structure_source": "b-structure",
+   "sym": "p1",
+   "entropy": 0.982,
+   "energy": 0.1016,
+   "center_edge": 1.073,
+   "border": true,
+   "border_pct": 0.201,
+   "complexity": 0.537
+  },
+  "087-1": {
+   "pattern_id": "6c1f3e64-56ed-4eb6-81c4-92a20b56ea69",
+   "code": "087-1",
+   "kuan": "087",
+   "name": "闽南花砖·款087色1",
+   "swatch": [
+    "#8c9590",
+    "#5e4643",
+    "#e0dbc4",
+    "#d2cab2",
+    "#ebe3cd"
+   ],
+   "colors": [
+    "灰",
+    "红"
+   ],
+   "color_source": "library-sample",
+   "structure_source": "b-structure",
+   "sym": "p1",
+   "entropy": 0.98,
+   "energy": 0.0918,
+   "center_edge": 1.292,
+   "border": true,
+   "border_pct": 0.152,
+   "complexity": 0.43
+  },
+  "091-1": {
+   "pattern_id": "b4bfa79b-fdaa-466c-8bd7-d8d1e2331233",
+   "code": "091-1",
+   "kuan": "091",
+   "name": "闽南花砖·款091色1",
+   "swatch": [
+    "#9ac5a5",
+    "#51423a",
+    "#8f987f",
+    "#b7c9b1",
+    "#c0dcc6"
+   ],
+   "colors": [
+    "绿",
+    "橙"
+   ],
+   "color_source": "library-sample",
+   "structure_source": "b-structure",
+   "sym": "p1",
+   "entropy": 0.991,
+   "energy": 0.1049,
+   "center_edge": 1.689,
+   "border": false,
+   "border_pct": 0.0,
+   "complexity": 0.557
+  },
+  "091-2": {
+   "pattern_id": "48f2f436-5821-4f54-a343-a4f4ddb51bd5",
+   "code": "091-2",
+   "kuan": "091",
+   "name": "闽南花砖·款091色2",
+   "swatch": [
+    "#5b2216",
+    "#b5b08a",
+    "#c0bd96",
+    "#8e7a5a",
+    "#d7d2b2"
+   ],
+   "colors": [
+    "红",
+    "黄"
+   ],
+   "color_source": "library-sample",
+   "structure_source": "b-structure",
+   "sym": "p1",
+   "entropy": 0.991,
+   "energy": 0.1049,
+   "center_edge": 1.689,
+   "border": false,
+   "border_pct": 0.0,
+   "complexity": 0.557
+  },
+  "092-1": {
+   "pattern_id": "cb009ed8-8421-472d-9454-d3e7b431c5c4",
+   "code": "092-1",
+   "kuan": "092",
+   "name": "闽南花砖·款092色1",
+   "swatch": [
+    "#58280f",
+    "#e0ddd6",
+    "#766713",
+    "#ebe4de",
+    "#d2b68d"
+   ],
+   "colors": [
+    "橙",
+    "白"
+   ],
+   "color_source": "library-sample",
+   "structure_source": "b-structure",
+   "sym": "p1",
+   "entropy": 0.91,
+   "energy": 0.1735,
+   "center_edge": 1.294,
+   "border": true,
+   "border_pct": 0.076,
+   "complexity": 0.987
+  },
+  "093-1": {
+   "pattern_id": "7eec236e-e547-4b0e-8c93-217e085b1a4d",
+   "code": "093-1",
+   "kuan": "093",
+   "name": "闽南花砖·款093色1",
+   "swatch": [
+    "#bcb489",
+    "#eceeec",
+    "#5d6035",
+    "#eae8e5",
+    "#f3f2ef"
+   ],
+   "colors": [
+    "黄",
+    "白"
+   ],
+   "color_source": "library-sample",
+   "structure_source": "b-structure",
+   "sym": "p1",
+   "entropy": 0.95,
+   "energy": 0.1213,
+   "center_edge": 0.912,
+   "border": false,
+   "border_pct": 0.0,
+   "complexity": 0.765
+  },
+  "094-1": {
+   "pattern_id": "194cb386-c06e-4549-b301-8d7389f23447",
+   "code": "094-1",
+   "kuan": "094",
+   "name": "闽南花砖·款094色1",
+   "swatch": [
+    "#59726c",
+    "#7da192",
+    "#50393e",
+    "#d5d6be",
+    "#9fc8b6"
+   ],
+   "colors": [
+    "青",
+    "绿"
+   ],
+   "color_source": "library-sample",
+   "structure_source": "b-structure",
+   "sym": "p1",
+   "entropy": 0.995,
+   "energy": 0.1166,
+   "center_edge": 1.113,
+   "border": false,
+   "border_pct": 0.0,
+   "complexity": 0.711
+  },
+  "095-1": {
+   "pattern_id": "86074119-c0f1-41b8-8f59-ec2f2ead380c",
+   "code": "095-1",
+   "kuan": "095",
+   "name": "闽南花砖·款095色1",
+   "swatch": [
+    "#b79f76",
+    "#453255",
+    "#f8fbf2",
+    "#fdfdf4",
+    "#e9d3af"
+   ],
+   "colors": [
+    "橙",
+    "紫"
+   ],
+   "color_source": "library-sample",
+   "structure_source": "b-structure",
+   "sym": "p1",
+   "entropy": 0.99,
+   "energy": 0.153,
+   "center_edge": 0.916,
+   "border": false,
+   "border_pct": 0.0,
+   "complexity": 0.926
+  },
+  "096-1": {
+   "pattern_id": "21394fe1-d27a-43c4-8a9d-bb2223cfdc89",
+   "code": "096-1",
+   "kuan": "096",
+   "name": "闽南花砖·款096色1",
+   "swatch": [
+    "#bf9a93",
+    "#e5dfda",
+    "#4e5146",
+    "#e9e4df",
+    "#dbc9c2"
+   ],
+   "colors": [
+    "红",
+    "白"
+   ],
+   "color_source": "library-sample",
+   "structure_source": "b-structure",
+   "sym": "p1",
+   "entropy": 0.982,
+   "energy": 0.1338,
+   "center_edge": 1.36,
+   "border": false,
+   "border_pct": 0.0,
+   "complexity": 0.859
+  },
+  "097-1": {
+   "pattern_id": "15b25901-e6e2-4f7e-a467-e09e9b8c9bfe",
+   "code": "097-1",
+   "kuan": "097",
+   "name": "闽南花砖·款097色1",
+   "swatch": [
+    "#5d300f",
+    "#ead6bb",
+    "#eedbc2",
+    "#d19f50",
+    "#f3e1c7"
+   ],
+   "colors": [
+    "橙",
+    "米"
+   ],
+   "color_source": "library-sample",
+   "structure_source": "b-structure",
+   "sym": "p1",
+   "entropy": 0.949,
+   "energy": 0.1087,
+   "center_edge": 0.488,
+   "border": false,
+   "border_pct": 0.0,
+   "complexity": 0.617
+  },
+  "098-1": {
+   "pattern_id": "e41f52b4-55b5-40f2-b544-1d81288d7aff",
+   "code": "098-1",
+   "kuan": "098",
+   "name": "闽南花砖·款098色1",
+   "swatch": [
+    "#aa977b",
+    "#66523c",
+    "#d5c4a9",
+    "#ecdcc1",
+    "#f4e7cc"
+   ],
+   "colors": [
+    "橙",
+    "米"
+   ],
+   "color_source": "library-sample",
+   "structure_source": "b-structure",
+   "sym": "p1",
+   "entropy": 0.986,
+   "energy": 0.1149,
+   "center_edge": 1.545,
+   "border": true,
+   "border_pct": 0.071,
+   "complexity": 0.678
+  },
+  "099-1": {
+   "pattern_id": "a090ec51-99a2-45b8-a150-b2671459e3bc",
+   "code": "099-1",
+   "kuan": "099",
+   "name": "闽南花砖·款099色1",
+   "swatch": [
+    "#949c92",
+    "#b9b093",
+    "#715a3e",
+    "#f8edd4",
+    "#e6d7bc"
+   ],
+   "colors": [
+    "灰",
+    "米"
+   ],
+   "color_source": "library-sample",
+   "structure_source": "b-structure",
+   "sym": "p1",
+   "entropy": 0.975,
+   "energy": 0.0902,
+   "center_edge": 1.171,
+   "border": false,
+   "border_pct": 0.0,
+   "complexity": 0.403
+  },
+  "100-1": {
+   "pattern_id": "627a8b69-c48e-4f7a-89f9-13dc55a547f1",
+   "code": "100-1",
+   "kuan": "100",
+   "name": "闽南花砖·款100色1",
+   "swatch": [
+    "#beab80",
+    "#dfc899",
+    "#685f4c",
+    "#fdf5da",
+    "#f0e6cb"
+   ],
+   "colors": [
+    "橙",
+    "米"
+   ],
+   "color_source": "library-sample",
+   "structure_source": "b-structure",
+   "sym": "p2",
+   "entropy": 0.979,
+   "energy": 0.12,
+   "center_edge": 0.568,
+   "border": false,
+   "border_pct": 0.0,
+   "complexity": 0.745
+  },
+  "101-1": {
+   "pattern_id": "b7ba8273-44cb-4fb4-ac7b-ef117dc9d01a",
+   "code": "101-1",
+   "kuan": "101",
+   "name": "闽南花砖·款101色1",
+   "swatch": [
+    "#b79c6b",
+    "#d7bd92",
+    "#6c563a",
+    "#edd6b0",
+    "#faeecd"
+   ],
+   "colors": [
+    "橙",
+    "米"
+   ],
+   "color_source": "library-sample",
+   "structure_source": "b-structure",
+   "sym": "p4m",
+   "entropy": 0.984,
+   "energy": 0.1149,
+   "center_edge": 0.477,
+   "border": false,
+   "border_pct": 0.0,
+   "complexity": 0.685
+  },
+  "102-1": {
+   "pattern_id": "641c4632-e26a-41a7-8f2f-6f516e038348",
+   "code": "102-1",
+   "kuan": "102",
+   "name": "闽南花砖·款102色1",
+   "swatch": [
+    "#c0955f",
+    "#e4bf89",
+    "#7f5e3b",
+    "#f3e0c3",
+    "#f9edd1"
+   ],
+   "colors": [
+    "橙",
+    "米"
+   ],
+   "color_source": "library-sample",
+   "structure_source": "b-structure",
+   "sym": "p2",
+   "entropy": 0.971,
+   "energy": 0.1002,
+   "center_edge": 1.058,
+   "border": false,
+   "border_pct": 0.0,
+   "complexity": 0.517
+  },
+  "105-1": {
+   "pattern_id": "31ad5129-5f84-4c3e-8a50-36bafb43218a",
+   "code": "105-1",
+   "kuan": "105",
+   "name": "闽南花砖·款105色1",
+   "swatch": [
+    "#c49873",
+    "#7d5d46",
+    "#f0e2d0",
+    "#e5d1b9",
+    "#f7ebda"
+   ],
+   "colors": [
+    "橙",
+    "米"
+   ],
+   "color_source": "library-sample",
+   "structure_source": "b-structure",
+   "sym": "p1",
+   "entropy": 0.98,
+   "energy": 0.0689,
+   "center_edge": 0.835,
+   "border": false,
+   "border_pct": 0.0,
+   "complexity": 0.161
+  },
+  "106-1": {
+   "pattern_id": "ec99aef3-0240-4544-9713-b538e364570b",
+   "code": "106-1",
+   "kuan": "106",
+   "name": "闽南花砖·款106色1",
+   "swatch": [
+    "#d5cab4",
+    "#0d2029",
+    "#022135",
+    "#89817a",
+    "#50352f"
+   ],
+   "colors": [
+    "米",
+    "黑"
+   ],
+   "color_source": "library-sample",
+   "structure_source": "b-structure",
+   "sym": "p1",
+   "entropy": 0.944,
+   "energy": 0.1357,
+   "center_edge": 1.187,
+   "border": true,
+   "border_pct": 0.138,
+   "complexity": 0.886
+  },
+  "108-1": {
+   "pattern_id": "b9ae9c99-97f6-4183-8e70-8297eca9c2ea",
+   "code": "108-1",
+   "kuan": "108",
+   "name": "闽南花砖·款108色1",
+   "swatch": [
+    "#edcdb6",
+    "#b5af9c",
+    "#eddac8",
+    "#59594a",
+    "#d3cebe"
+   ],
+   "colors": [
+    "橙",
+    "黄"
+   ],
+   "color_source": "library-sample",
+   "structure_source": "b-structure",
+   "sym": "p1",
+   "entropy": 0.975,
+   "energy": 0.0642,
+   "center_edge": 0.733,
+   "border": false,
+   "border_pct": 0.0,
+   "complexity": 0.121
+  },
+  "109-1": {
+   "pattern_id": "393a00ae-e578-4cc1-ad0d-e68f1e004b36",
+   "code": "109-1",
+   "kuan": "109",
+   "name": "闽南花砖·款109色1",
+   "swatch": [
+    "#d1d1cf",
+    "#2d5a85",
+    "#dadbd9",
+    "#5a505f",
+    "#69829c"
+   ],
+   "colors": [
+    "白",
+    "蓝"
+   ],
+   "color_source": "library-sample",
+   "structure_source": "b-structure",
+   "sym": "pm",
+   "entropy": 0.885,
+   "energy": 0.1111,
+   "center_edge": 1.536,
+   "border": true,
+   "border_pct": 0.237,
+   "complexity": 0.644
+  },
+  "109-2": {
+   "pattern_id": "9def1990-b638-4b6e-b96b-144c42003d3e",
+   "code": "109-2",
+   "kuan": "109",
+   "name": "闽南花砖·款109色2",
+   "swatch": [
+    "#8c998b",
+    "#d7d6d9",
+    "#d9d8dc",
+    "#dbdcdf",
+    "#bcbfbd"
+   ],
+   "colors": [
+    "灰",
+    "白"
+   ],
+   "color_source": "library-sample",
+   "structure_source": "b-structure",
+   "sym": "pm",
+   "entropy": 0.885,
+   "energy": 0.1111,
+   "center_edge": 1.536,
+   "border": true,
+   "border_pct": 0.237,
+   "complexity": 0.644
+  },
+  "109-3": {
+   "pattern_id": "1efb72b3-9017-4b29-9c79-f4153bb33266",
+   "code": "109-3",
+   "kuan": "109",
+   "name": "闽南花砖·款109色3",
+   "swatch": [
+    "#5a4145",
+    "#b1b5ad",
+    "#b7bcb3",
+    "#bdc2b9",
+    "#887f7e"
+   ],
+   "colors": [
+    "红",
+    "灰"
+   ],
+   "color_source": "library-sample",
+   "structure_source": "b-structure",
+   "sym": "pm",
+   "entropy": 0.885,
+   "energy": 0.1111,
+   "center_edge": 1.536,
+   "border": true,
+   "border_pct": 0.237,
+   "complexity": 0.644
+  },
+  "110-1": {
+   "pattern_id": "90a68293-8db4-4603-b02f-ba10beb49797",
+   "code": "110-1",
+   "kuan": "110",
+   "name": "闽南花砖·款110色1",
+   "swatch": [
+    "#807a6b",
+    "#e2d9cf",
+    "#e8e0d6",
+    "#595550",
+    "#998f81"
+   ],
+   "colors": [
+    "黄",
+    "白"
+   ],
+   "color_source": "library-sample",
+   "structure_source": "b-structure",
+   "sym": "p4m",
+   "entropy": 0.848,
+   "energy": 0.1012,
+   "center_edge": 0.9,
+   "border": false,
+   "border_pct": 0.0,
+   "complexity": 0.53
+  },
+  "111-1": {
+   "pattern_id": "27f57311-0c12-416a-8528-9727a0ebdeb1",
+   "code": "111-1",
+   "kuan": "111",
+   "name": "闽南花砖·款111色1",
+   "swatch": [
+    "#655e5a",
+    "#8c988c",
+    "#e1ded2",
+    "#7f5853",
+    "#6f746c"
+   ],
+   "colors": [
+    "灰",
+    "白"
+   ],
+   "color_source": "library-sample",
+   "structure_source": "b-structure",
+   "sym": "p4m",
+   "entropy": 0.796,
+   "energy": 0.0628,
+   "center_edge": 0.367,
+   "border": false,
+   "border_pct": 0.0,
+   "complexity": 0.107
+  },
+  "112-1": {
+   "pattern_id": "ca852fc3-40b4-43e2-bf3c-95802f8fc4c4",
+   "code": "112-1",
+   "kuan": "112",
+   "name": "闽南花砖·款112色1",
+   "swatch": [
+    "#818a8c",
+    "#785b5f",
+    "#dfdad7",
+    "#e4dfdc",
+    "#c8b6a8"
+   ],
+   "colors": [
+    "灰",
+    "红"
+   ],
+   "color_source": "library-sample",
+   "structure_source": "b-structure",
+   "sym": "p2",
+   "entropy": 0.891,
+   "energy": 0.0807,
+   "center_edge": 0.515,
+   "border": false,
+   "border_pct": 0.0,
+   "complexity": 0.315
+  },
+  "113-1": {
+   "pattern_id": "a37dce49-6c26-4455-96ff-c30a9fdcebe4",
+   "code": "113-1",
+   "kuan": "113",
+   "name": "闽南花砖·款113色1",
+   "swatch": [
+    "#ae6f4d",
+    "#cbc8c1",
+    "#624c42",
+    "#d8d7d2",
+    "#beaa97"
+   ],
+   "colors": [
+    "橙",
+    "灰"
+   ],
+   "color_source": "library-sample",
+   "structure_source": "b-structure",
+   "sym": "p4m",
+   "entropy": 0.878,
+   "energy": 0.0962,
+   "center_edge": 1.805,
+   "border": false,
+   "border_pct": 0.0,
+   "complexity": 0.463
+  },
+  "114-1": {
+   "pattern_id": "ecf0b46c-1be4-4f93-b40c-733af26d538b",
+   "code": "114-1",
+   "kuan": "114",
+   "name": "闽南花砖·款114色1",
+   "swatch": [
+    "#bab19f",
+    "#584f41",
+    "#d8d3c1",
+    "#dedac8",
+    "#ac8f73"
+   ],
+   "colors": [
+    "米",
+    "橙"
+   ],
+   "color_source": "library-sample",
+   "structure_source": "b-structure",
+   "sym": "p2",
+   "entropy": 0.783,
+   "energy": 0.0642,
+   "center_edge": 0.349,
+   "border": false,
+   "border_pct": 0.0,
+   "complexity": 0.128
+  },
+  "115-1": {
+   "pattern_id": "58db5b91-d9e2-482a-804f-20ae1f8a1e05",
+   "code": "115-1",
+   "kuan": "115",
+   "name": "闽南花砖·款115色1",
+   "swatch": [
+    "#dfdad1",
+    "#cda443",
+    "#773733",
+    "#426449",
+    "#4e694c"
+   ],
+   "colors": [
+    "白",
+    "黄"
+   ],
+   "color_source": "library-sample",
+   "structure_source": "b-structure",
+   "sym": "pm",
+   "entropy": 0.729,
+   "energy": 0.0441,
+   "center_edge": 1.339,
+   "border": true,
+   "border_pct": 0.237,
+   "complexity": 0.007
+  },
+  "116-1": {
+   "pattern_id": "58909e6e-fa93-426f-800c-706d8603e6d1",
+   "code": "116-1",
+   "kuan": "116",
+   "name": "闽南花砖·款116色1",
+   "swatch": [
+    "#c5baa2",
+    "#624242",
+    "#af8e77",
+    "#ddd7c7",
+    "#e3decf"
+   ],
+   "colors": [
+    "米",
+    "红"
+   ],
+   "color_source": "library-sample",
+   "structure_source": "b-structure",
+   "sym": "p1",
+   "entropy": 0.908,
+   "energy": 0.0931,
+   "center_edge": 0.502,
+   "border": false,
+   "border_pct": 0.0,
+   "complexity": 0.45
+  },
+  "117-1": {
+   "pattern_id": "0cbf400a-b9c1-41c1-a5c0-08ae61905d4f",
+   "code": "117-1",
+   "kuan": "117",
+   "name": "闽南花砖·款117色1",
+   "swatch": [
+    "#ab6653",
+    "#dcd7c7",
+    "#605c73",
+    "#e1ddcd",
+    "#c9a997"
+   ],
+   "colors": [
+    "红",
+    "白"
+   ],
+   "color_source": "library-sample",
+   "structure_source": "b-structure",
+   "sym": "p2",
+   "entropy": 0.925,
+   "energy": 0.0922,
+   "center_edge": 0.698,
+   "border": false,
+   "border_pct": 0.0,
+   "complexity": 0.443
+  },
+  "118-1": {
+   "pattern_id": "baf686f5-75fe-4f61-9119-cb9983feafa7",
+   "code": "118-1",
+   "kuan": "118",
+   "name": "闽南花砖·款118色1",
+   "swatch": [
+    "#c2ad9d",
+    "#775a3d",
+    "#c7b3a3",
+    "#ccb8a8",
+    "#ab8f78"
+   ],
+   "colors": [
+    "米",
+    "橙"
+   ],
+   "color_source": "library-sample",
+   "structure_source": "b-structure",
+   "sym": "p2",
+   "entropy": 0.911,
+   "energy": 0.0726,
+   "center_edge": 1.625,
+   "border": true,
+   "border_pct": 0.237,
+   "complexity": 0.228
+  },
+  "119-1": {
+   "pattern_id": "ebb3a98b-247a-40a3-aec7-869eff3e03c1",
+   "code": "119-1",
+   "kuan": "119",
+   "name": "闽南花砖·款119色1",
+   "swatch": [
+    "#a18b53",
+    "#53451b",
+    "#babf91",
+    "#ece9c4",
+    "#d0e0b0"
+   ],
+   "colors": [
+    "黄",
+    "米"
+   ],
+   "color_source": "library-sample",
+   "structure_source": "b-structure",
+   "sym": "p1",
+   "entropy": 0.987,
+   "energy": 0.1289,
+   "center_edge": 0.875,
+   "border": false,
+   "border_pct": 0.0,
+   "complexity": 0.805
+  },
+  "120-1": {
+   "pattern_id": "c45bee6d-0d34-4c07-a815-44ee00dd4cfd",
+   "code": "120-1",
+   "kuan": "120",
+   "name": "闽南花砖·款120色1",
+   "swatch": [
+    "#cdd8b8",
+    "#0d351a",
+    "#193422",
+    "#969a7f",
+    "#4d4937"
+   ],
+   "colors": [
+    "绿",
+    "黑"
+   ],
+   "color_source": "library-sample",
+   "structure_source": "b-structure",
+   "sym": "p1",
+   "entropy": 0.973,
+   "energy": 0.0958,
+   "center_edge": 1.237,
+   "border": false,
+   "border_pct": 0.0,
+   "complexity": 0.456
+  },
+  "121-1": {
+   "pattern_id": "12498126-058a-402f-be5f-b56644a6f1d2",
+   "code": "121-1",
+   "kuan": "121",
+   "name": "闽南花砖·款121色1",
+   "swatch": [
+    "#82b7b1",
+    "#4f5d77",
+    "#cfb363",
+    "#91977a",
+    "#cfc796"
+   ],
+   "colors": [
+    "青",
+    "蓝"
+   ],
+   "color_source": "library-sample",
+   "structure_source": "b-structure",
+   "sym": "p1",
+   "entropy": 0.978,
+   "energy": 0.0808,
+   "center_edge": 1.624,
+   "border": true,
+   "border_pct": 0.076,
+   "complexity": 0.322
+  },
+  "122-1": {
+   "pattern_id": "ee51ec96-b380-4ffa-a6cd-7a86af044241",
+   "code": "122-1",
+   "kuan": "122",
+   "name": "闽南花砖·款122色1",
+   "swatch": [
+    "#419dcb",
+    "#d1cdca",
+    "#1c577b",
+    "#b4d1df",
+    "#d3d2cf"
+   ],
+   "colors": [
+    "青",
+    "白"
+   ],
+   "color_source": "library-sample",
+   "structure_source": "b-structure",
+   "sym": "p2",
+   "entropy": 0.985,
+   "energy": 0.1145,
+   "center_edge": 1.197,
+   "border": true,
+   "border_pct": 0.067,
+   "complexity": 0.664
+  },
+  "123-1": {
+   "pattern_id": "7275acf7-890e-4169-bdab-ab9499fb5fd7",
+   "code": "123-1",
+   "kuan": "123",
+   "name": "闽南花砖·款123色1",
+   "swatch": [
+    "#4ca0a4",
+    "#d7d6c1",
+    "#d9dec8",
+    "#89cac4",
+    "#56777d"
+   ],
+   "colors": [
+    "青",
+    "白"
+   ],
+   "color_source": "library-sample",
+   "structure_source": "b-structure",
+   "sym": "p1",
+   "entropy": 0.987,
+   "energy": 0.0712,
+   "center_edge": 1.254,
+   "border": false,
+   "border_pct": 0.0,
+   "complexity": 0.188
+  },
+  "124-1": {
+   "pattern_id": "668ecf2a-cefe-4cbb-8c46-71b017f9551c",
+   "code": "124-1",
+   "kuan": "124",
+   "name": "闽南花砖·款124色1",
+   "swatch": [
+    "#aec1b0",
+    "#387952",
+    "#88a08f",
+    "#e6c8bb",
+    "#eff0d1"
+   ],
+   "colors": [
+    "灰",
+    "绿"
+   ],
+   "color_source": "library-sample",
+   "structure_source": "b-structure",
+   "sym": "p1",
+   "entropy": 0.969,
+   "energy": 0.0963,
+   "center_edge": 1.555,
+   "border": true,
+   "border_pct": 0.188,
+   "complexity": 0.47
+  },
+  "125-1": {
+   "pattern_id": "baed4c71-f0a0-4f09-9e6c-752d01351da1",
+   "code": "125-1",
+   "kuan": "125",
+   "name": "闽南花砖·款125色1",
+   "swatch": [
+    "#638776",
+    "#b2ad92",
+    "#6ea68b",
+    "#835753",
+    "#bfc3a7"
+   ],
+   "colors": [
+    "绿",
+    "黄"
+   ],
+   "color_source": "library-sample",
+   "structure_source": "b-structure",
+   "sym": "p1",
+   "entropy": 0.973,
+   "energy": 0.0723,
+   "center_edge": 0.958,
+   "border": false,
+   "border_pct": 0.0,
+   "complexity": 0.208
+  },
+  "126-1": {
+   "pattern_id": "d33d1887-5f3b-42ae-8f2a-c58f81038d05",
+   "code": "126-1",
+   "kuan": "126",
+   "name": "闽南花砖·款126色1",
+   "swatch": [
+    "#c2bcb8",
+    "#e5ddc5",
+    "#a28687",
+    "#f5eed4",
+    "#fcf8df"
+   ],
+   "colors": [
+    "灰",
+    "米"
+   ],
+   "color_source": "library-sample",
+   "structure_source": "b-structure",
+   "sym": "p1",
+   "entropy": 0.963,
+   "energy": 0.0597,
+   "center_edge": 1.769,
+   "border": false,
+   "border_pct": 0.0,
+   "complexity": 0.087
+  },
+  "127-1": {
+   "pattern_id": "bf5b941e-b1c4-4656-8c74-4039ecb9bb00",
+   "code": "127-1",
+   "kuan": "127",
+   "name": "闽南花砖·款127色1",
+   "swatch": [
+    "#73657a",
+    "#1c2734",
+    "#613939",
+    "#9389a2",
+    "#b6afc4"
+   ],
+   "colors": [
+    "紫",
+    "黑"
+   ],
+   "color_source": "library-sample",
+   "structure_source": "b-structure",
+   "sym": "p1",
+   "entropy": 0.956,
+   "energy": 0.1079,
+   "center_edge": 1.02,
+   "border": false,
+   "border_pct": 0.031,
+   "complexity": 0.611
+  },
+  "128-1": {
+   "pattern_id": "b47b5b8e-ad2a-4e44-8927-a61200c8a5bd",
+   "code": "128-1",
+   "kuan": "128",
+   "name": "闽南花砖·款128色1",
+   "swatch": [
+    "#889295",
+    "#705e51",
+    "#96adaf",
+    "#dae3e4",
+    "#a5d4d1"
+   ],
+   "colors": [
+    "灰",
+    "橙"
+   ],
+   "color_source": "library-sample",
+   "structure_source": "b-structure",
+   "sym": "p1",
+   "entropy": 0.986,
+   "energy": 0.0964,
+   "center_edge": 0.875,
+   "border": false,
+   "border_pct": 0.0,
+   "complexity": 0.477
+  },
+  "129-1": {
+   "pattern_id": "469efb2c-aca9-4df2-807b-45693cb27ac6",
+   "code": "129-1",
+   "kuan": "129",
+   "name": "闽南花砖·款129色1",
+   "swatch": [
+    "#e3d8bf",
+    "#0e3c4d",
+    "#cdd0bf",
+    "#116882",
+    "#939b83"
+   ],
+   "colors": [
+    "米",
+    "青"
+   ],
+   "color_source": "library-sample",
+   "structure_source": "b-structure",
+   "sym": "p4m",
+   "entropy": 0.958,
+   "energy": 0.1172,
+   "center_edge": 1.113,
+   "border": false,
+   "border_pct": 0.0,
+   "complexity": 0.718
+  },
+  "130-1": {
+   "pattern_id": "4578ab2b-d19b-4246-99d9-c759cdb6c4d6",
+   "code": "130-1",
+   "kuan": "130",
+   "name": "闽南花砖·款130色1",
+   "swatch": [
+    "#2f3528",
+    "#dbb046",
+    "#618470",
+    "#7fb0a8",
+    "#d9cfaf"
+   ],
+   "colors": [
+    "黑",
+    "黄"
+   ],
+   "color_source": "library-sample",
+   "structure_source": "b-structure",
+   "sym": "pm",
+   "entropy": 0.964,
+   "energy": 0.0976,
+   "center_edge": 1.889,
+   "border": true,
+   "border_pct": 0.237,
+   "complexity": 0.483
+  },
+  "131-1": {
+   "pattern_id": "22f17398-2606-467b-8c55-e5ab9e4f2e38",
+   "code": "131-1",
+   "kuan": "131",
+   "name": "闽南花砖·款131色1",
+   "swatch": [
+    "#dba691",
+    "#ecd8c6",
+    "#a66c59",
+    "#ebc7b3",
+    "#eedcca"
+   ],
+   "colors": [
+    "橙",
+    "米"
+   ],
+   "color_source": "library-sample",
+   "structure_source": "b-structure",
+   "sym": "p1",
+   "entropy": 0.985,
+   "energy": 0.0683,
+   "center_edge": 0.843,
+   "border": false,
+   "border_pct": 0.0,
+   "complexity": 0.154
+  },
+  "132-1": {
+   "pattern_id": "8698f441-10f6-4fb9-84d0-020c025ce39a",
+   "code": "132-1",
+   "kuan": "132",
+   "name": "闽南花砖·款132色1",
+   "swatch": [
+    "#0f1236",
+    "#e0af2d",
+    "#295e52",
+    "#b0a44e",
+    "#e3ba41"
+   ],
+   "colors": [
+    "黑",
+    "黄"
+   ],
+   "color_source": "library-sample",
+   "structure_source": "b-structure",
+   "sym": "p4m",
+   "entropy": 0.966,
+   "energy": 0.167,
+   "center_edge": 1.008,
+   "border": true,
+   "border_pct": 0.094,
+   "complexity": 0.98
+  },
+  "133-1": {
+   "pattern_id": "fe19da3e-839d-4406-b15e-71465dd7c4d8",
+   "code": "133-1",
+   "kuan": "133",
+   "name": "闽南花砖·款133色1",
+   "swatch": [
+    "#b64c40",
+    "#344d4d",
+    "#9baca5",
+    "#d4cebf",
+    "#c8b29f"
+   ],
+   "colors": [
+    "红",
+    "青"
+   ],
+   "color_source": "library-sample",
+   "structure_source": "b-structure",
+   "sym": "p4m",
+   "entropy": 0.962,
+   "energy": 0.098,
+   "center_edge": 1.333,
+   "border": true,
+   "border_pct": 0.223,
+   "complexity": 0.49
+  },
+  "134-1": {
+   "pattern_id": "7978147d-3e18-435b-827a-966dfaf20a81",
+   "code": "134-1",
+   "kuan": "134",
+   "name": "闽南花砖·款134色1",
+   "swatch": [
+    "#b6ac92",
+    "#796c51",
+    "#d6c8b3",
+    "#d9ccb8",
+    "#ddcebc"
+   ],
+   "colors": [
+    "黄",
+    "橙"
+   ],
+   "color_source": "library-sample",
+   "structure_source": "b-structure",
+   "sym": "p1",
+   "entropy": 0.987,
+   "energy": 0.0732,
+   "center_edge": 1.081,
+   "border": false,
+   "border_pct": 0.0,
+   "complexity": 0.235
+  },
+  "135-1": {
+   "pattern_id": "64fe4330-cb05-466c-8141-4bd4a609e551",
+   "code": "135-1",
+   "kuan": "135",
+   "name": "闽南花砖·款135色1",
+   "swatch": [
+    "#67726b",
+    "#b2a18a",
+    "#d3d1d4",
+    "#d6d7da",
+    "#dcdadd"
+   ],
+   "colors": [
+    "灰",
+    "橙"
+   ],
+   "color_source": "library-sample",
+   "structure_source": "b-structure",
+   "sym": "p1",
+   "entropy": 0.944,
+   "energy": 0.0856,
+   "center_edge": 0.786,
+   "border": false,
+   "border_pct": 0.0,
+   "complexity": 0.369
+  },
+  "137-1": {
+   "pattern_id": "8afacf0f-d3dd-4ab5-bd3c-cbe1afdac57a",
+   "code": "137-1",
+   "kuan": "137",
+   "name": "闽南花砖·款137色1",
+   "swatch": [
+    "#b5a991",
+    "#ba9f7b",
+    "#d4d0d1",
+    "#d8d6d7",
+    "#bfb9ae"
+   ],
+   "colors": [
+    "橙",
+    "白"
+   ],
+   "color_source": "library-sample",
+   "structure_source": "b-structure",
+   "sym": "p2",
+   "entropy": 0.857,
+   "energy": 0.0475,
+   "center_edge": 0.993,
+   "border": false,
+   "border_pct": 0.0,
+   "complexity": 0.013
+  },
+  "138-1": {
+   "pattern_id": "25ae124a-c2d0-4003-b50f-3eda724de746",
+   "code": "138-1",
+   "kuan": "138",
+   "name": "闽南花砖·款138色1",
+   "swatch": [
+    "#959b94",
+    "#795d6a",
+    "#d5ccca",
+    "#c3b9b6",
+    "#dad7db"
+   ],
+   "colors": [
+    "灰",
+    "粉"
+   ],
+   "color_source": "library-sample",
+   "structure_source": "b-structure",
+   "sym": "p1",
+   "entropy": 0.929,
+   "energy": 0.101,
+   "center_edge": 1.105,
+   "border": false,
+   "border_pct": 0.0,
+   "complexity": 0.523
+  },
+  "139-1": {
+   "pattern_id": "340d21b0-f14b-45ac-bae1-9188392840ed",
+   "code": "139-1",
+   "kuan": "139",
+   "name": "闽南花砖·款139色1",
+   "swatch": [
+    "#d7ccc1",
+    "#d2c5b9",
+    "#dddcdf",
+    "#8c7467",
+    "#d9d5d5"
+   ],
+   "colors": [
+    "白",
+    "橙"
+   ],
+   "color_source": "library-sample",
+   "structure_source": "b-structure",
+   "sym": "p1",
+   "entropy": 0.89,
+   "energy": 0.0768,
+   "center_edge": 0.865,
+   "border": false,
+   "border_pct": 0.0,
+   "complexity": 0.262
+  },
+  "140-1": {
+   "pattern_id": "a5758d6e-1c32-4dde-910a-0c1a30370004",
+   "code": "140-1",
+   "kuan": "140",
+   "name": "闽南花砖·款140色1",
+   "swatch": [
+    "#cebcac",
+    "#d6cac1",
+    "#7a6f5d",
+    "#c5a27f",
+    "#9a917c"
+   ],
+   "colors": [
+    "米",
+    "白"
+   ],
+   "color_source": "library-sample",
+   "structure_source": "b-structure",
+   "sym": "p1",
+   "entropy": 0.932,
+   "energy": 0.0724,
+   "center_edge": 1.463,
+   "border": false,
+   "border_pct": 0.0,
+   "complexity": 0.215
+  },
+  "142-1": {
+   "pattern_id": "f9b1e950-1512-4107-8d11-664b6bd7c3a8",
+   "code": "142-1",
+   "kuan": "142",
+   "name": "闽南花砖·款142色1",
+   "swatch": [
+    "#b28d70",
+    "#401f1a",
+    "#8d6448",
+    "#bc9f89",
+    "#c4b2a6"
+   ],
+   "colors": [
+    "橙",
+    "黑"
+   ],
+   "color_source": "library-sample",
+   "structure_source": "b-structure",
+   "sym": "p2",
+   "entropy": 0.925,
+   "energy": 0.1221,
+   "center_edge": 0.886,
+   "border": false,
+   "border_pct": 0.0,
+   "complexity": 0.779
+  },
+  "144-1": {
+   "pattern_id": "e8736dd9-f21e-4be7-bcf0-673e30c458f8",
+   "code": "144-1",
+   "kuan": "144",
+   "name": "闽南花砖·款144色1",
+   "swatch": [
+    "#110904",
+    "#43382c",
+    "#918071",
+    "#b6a495",
+    "#ccbfae"
+   ],
+   "colors": [
+    "黑",
+    "橙"
+   ],
+   "color_source": "library-sample",
+   "structure_source": "b-structure",
+   "sym": "p1",
+   "entropy": 0.96,
+   "energy": 0.126,
+   "center_edge": 0.972,
+   "border": true,
+   "border_pct": 0.036,
+   "complexity": 0.785
+  },
+  "145-1": {
+   "pattern_id": "f1ed8827-ea02-4d99-94a2-7acb399e592a",
+   "code": "145-1",
+   "kuan": "145",
+   "name": "闽南花砖·款145色1",
+   "swatch": [
+    "#f5e48a",
+    "#18211f",
+    "#a9a377",
+    "#535c54",
+    "#294647"
+   ],
+   "colors": [
+    "黄",
+    "黑"
+   ],
+   "color_source": "library-sample",
+   "structure_source": "b-structure",
+   "sym": "p1",
+   "entropy": 0.991,
+   "energy": 0.1571,
+   "center_edge": 1.076,
+   "border": false,
+   "border_pct": 0.0,
+   "complexity": 0.946
+  },
+  "146-1": {
+   "pattern_id": "c640b712-ff17-4f04-8651-9e7e832e0e52",
+   "code": "146-1",
+   "kuan": "146",
+   "name": "闽南花砖·款146色1",
+   "swatch": [
+    "#f1ebd6",
+    "#c3c3bc",
+    "#858d90",
+    "#433f43",
+    "#a1a3a3"
+   ],
+   "colors": [
+    "白",
+    "灰"
+   ],
+   "color_source": "library-sample",
+   "structure_source": "b-structure",
+   "sym": "p1",
+   "entropy": 0.957,
+   "energy": 0.135,
+   "center_edge": 2.486,
+   "border": true,
+   "border_pct": 0.237,
+   "complexity": 0.872
+  },
+  "151-1": {
+   "pattern_id": "956aa157-0877-401c-b358-a76226e4b812",
+   "code": "151-1",
+   "kuan": "151",
+   "name": "闽南花砖·款151色1",
+   "swatch": [
+    "#948487",
+    "#434b49",
+    "#bdb7b4",
+    "#c6d1c3",
+    "#d6ded0"
+   ],
+   "colors": [
+    "灰",
+    "白"
+   ],
+   "color_source": "library-sample",
+   "structure_source": "b-structure",
+   "sym": "p1",
+   "entropy": 0.986,
+   "energy": 0.1184,
+   "center_edge": 0.918,
+   "border": false,
+   "border_pct": 0.0,
+   "complexity": 0.732
+  },
+  "152-1": {
+   "pattern_id": "9526711d-2b22-409c-b58d-8241436980cf",
+   "code": "152-1",
+   "kuan": "152",
+   "name": "闽南花砖·款152色1",
+   "swatch": [
+    "#4a3d3d",
+    "#93b6b8",
+    "#5e7873",
+    "#a8d8dd",
+    "#d1edee"
+   ],
+   "colors": [
+    "红",
+    "青"
+   ],
+   "color_source": "library-sample",
+   "structure_source": "b-structure",
+   "sym": "p1",
+   "entropy": 0.985,
+   "energy": 0.1051,
+   "center_edge": 0.736,
+   "border": true,
+   "border_pct": 0.045,
+   "complexity": 0.57
+  },
+  "153-1": {
+   "pattern_id": "763982a7-8bd7-44d6-bf34-40073aeae8a1",
+   "code": "153-1",
+   "kuan": "153",
+   "name": "闽南花砖·款153色1",
+   "swatch": [
+    "#f8f8f6",
+    "#398785",
+    "#fefcfd",
+    "#acd5d2",
+    "#fdfcf5"
+   ],
+   "colors": [
+    "白",
+    "青"
+   ],
+   "color_source": "library-sample",
+   "structure_source": "b-structure",
+   "sym": "p4m",
+   "entropy": 0.986,
+   "energy": 0.089,
+   "center_edge": 2.612,
+   "border": true,
+   "border_pct": 0.237,
+   "complexity": 0.396
+  },
+  "154-1": {
+   "pattern_id": "3d240220-915b-4d30-9dbd-d1cefe83f507",
+   "code": "154-1",
+   "kuan": "154",
+   "name": "闽南花砖·款154色1",
+   "swatch": [
+    "#9dcbbb",
+    "#4f9a4f",
+    "#f3f4f5",
+    "#efeeed",
+    "#77bf8c"
+   ],
+   "colors": [
+    "绿",
+    "白"
+   ],
+   "color_source": "library-sample",
+   "structure_source": "b-structure",
+   "sym": "p2",
+   "entropy": 0.94,
+   "energy": 0.0538,
+   "center_edge": 2.722,
+   "border": true,
+   "border_pct": 0.237,
+   "complexity": 0.047
+  },
+  "156-1": {
+   "pattern_id": "c9f3a0b8-6bc6-4acf-bade-d891c9f3dec5",
+   "code": "156-1",
+   "kuan": "156",
+   "name": "闽南花砖·款156色1",
+   "swatch": [
+    "#79b0b7",
+    "#5e69ae",
+    "#3f477b",
+    "#bbcfb7",
+    "#98b3a6"
+   ],
+   "colors": [
+    "青",
+    "蓝"
+   ],
+   "color_source": "library-sample",
+   "structure_source": "b-structure",
+   "sym": "pm",
+   "entropy": 0.988,
+   "energy": 0.1108,
+   "center_edge": 0.894,
+   "border": false,
+   "border_pct": 0.0,
+   "complexity": 0.638
+  },
+  "157-1": {
+   "pattern_id": "83a94327-080e-46ca-a517-e8e9976b3e74",
+   "code": "157-1",
+   "kuan": "157",
+   "name": "闽南花砖·款157色1",
+   "swatch": [
+    "#95574e",
+    "#798d84",
+    "#bcc3b7",
+    "#c2d4d3",
+    "#91b3b6"
+   ],
+   "colors": [
+    "红",
+    "绿"
+   ],
+   "color_source": "library-sample",
+   "structure_source": "b-structure",
+   "sym": "p1",
+   "entropy": 0.97,
+   "energy": 0.0732,
+   "center_edge": 0.74,
+   "border": false,
+   "border_pct": 0.0,
+   "complexity": 0.242
+  },
+  "158-1": {
+   "pattern_id": "124fb3fc-da41-484d-81aa-ff3b2e3b10ed",
+   "code": "158-1",
+   "kuan": "158",
+   "name": "闽南花砖·款158色1",
+   "swatch": [
+    "#4a2114",
+    "#74543a",
+    "#a69079",
+    "#cbbeae",
+    "#d9d2c7"
+   ],
+   "colors": [
+    "红",
+    "橙"
+   ],
+   "color_source": "library-sample",
+   "structure_source": "b-structure",
+   "sym": "p2",
+   "entropy": 0.891,
+   "energy": 0.0861,
+   "center_edge": 0.97,
+   "border": false,
+   "border_pct": 0.0,
+   "complexity": 0.383
+  },
+  "159-1": {
+   "pattern_id": "b4b14956-9a03-473c-80b5-9b2a053eddd1",
+   "code": "159-1",
+   "kuan": "159",
+   "name": "闽南花砖·款159色1",
+   "swatch": [
+    "#dfd7c5",
+    "#706652",
+    "#e3decb",
+    "#c7b599",
+    "#eae6d5"
+   ],
+   "colors": [
+    "白",
+    "橙"
+   ],
+   "color_source": "library-sample",
+   "structure_source": "b-structure",
+   "sym": "p1",
+   "entropy": 0.941,
+   "energy": 0.1037,
+   "center_edge": 1.224,
+   "border": true,
+   "border_pct": 0.228,
+   "complexity": 0.55
+  },
+  "160-1": {
+   "pattern_id": "91d18f65-3d89-4295-9479-2ec2caebb180",
+   "code": "160-1",
+   "kuan": "160",
+   "name": "闽南花砖·款160色1",
+   "swatch": [
+    "#f0ead3",
+    "#92392e",
+    "#bea383",
+    "#9c4539",
+    "#675d41"
+   ],
+   "colors": [
+    "米",
+    "红"
+   ],
+   "color_source": "library-sample",
+   "structure_source": "b-structure",
+   "sym": "p4m",
+   "entropy": 0.949,
+   "energy": 0.1632,
+   "center_edge": 1.246,
+   "border": false,
+   "border_pct": 0.0,
+   "complexity": 0.973
+  },
+  "161-1": {
+   "pattern_id": "173490e2-dd25-4317-b374-d66640437e5c",
+   "code": "161-1",
+   "kuan": "161",
+   "name": "闽南花砖·款161色1",
+   "swatch": [
+    "#bab8b0",
+    "#595260",
+    "#f9f9f9",
+    "#e5eaee",
+    "#f4efed"
+   ],
+   "colors": [
+    "灰",
+    "紫"
+   ],
+   "color_source": "library-sample",
+   "structure_source": "b-structure",
+   "sym": "p2",
+   "entropy": 0.985,
+   "energy": 0.1543,
+   "center_edge": 1.011,
+   "border": false,
+   "border_pct": 0.0,
+   "complexity": 0.933
+  },
+  "169-1": {
+   "pattern_id": "fb43f2e3-ba42-44e1-9a15-083ae5bcaa09",
+   "code": "169-1",
+   "kuan": "169",
+   "name": "闽南花砖·款169色1",
+   "swatch": [
+    "#1f2e23",
+    "#9c9ea2",
+    "#59645b",
+    "#bfc7b4",
+    "#d5e1bb"
+   ],
+   "colors": [
+    "黑",
+    "灰"
+   ],
+   "color_source": "library-sample",
+   "structure_source": "b-structure",
+   "sym": "p1",
+   "entropy": 0.98,
+   "energy": 0.105,
+   "center_edge": 0.751,
+   "border": false,
+   "border_pct": 0.0,
+   "complexity": 0.564
+  },
+  "171-1": {
+   "pattern_id": "8ba7033e-62a5-4d06-b3f3-72c548fa7289",
+   "code": "171-1",
+   "kuan": "171",
+   "name": "闽南花砖·款171色1",
+   "swatch": [
+    "#545841",
+    "#d7cecd",
+    "#90909e",
+    "#f0e7e7",
+    "#f5eff1"
+   ],
+   "colors": [
+    "绿",
+    "白"
+   ],
+   "color_source": "library-sample",
+   "structure_source": "b-structure",
+   "sym": "p1",
+   "entropy": 0.967,
+   "energy": 0.1199,
+   "center_edge": 0.92,
+   "border": true,
+   "border_pct": 0.054,
+   "complexity": 0.738
+  },
+  "174-1": {
+   "pattern_id": "f9428ab8-58b4-49e4-afeb-321fc9313bc1",
+   "code": "174-1",
+   "kuan": "174",
+   "name": "闽南花砖·款174色1",
+   "swatch": [
+    "#644335",
+    "#180d09",
+    "#918070",
+    "#d2bba4",
+    "#edd8be"
+   ],
+   "colors": [
+    "橙",
+    "黑"
+   ],
+   "color_source": "library-sample",
+   "structure_source": "b-structure",
+   "sym": "p1",
+   "entropy": 0.994,
+   "energy": 0.1336,
+   "center_edge": 1.175,
+   "border": false,
+   "border_pct": 0.0,
+   "complexity": 0.852
+  },
+  "175-1": {
+   "pattern_id": "0d41312c-537a-4ce8-9b32-41266b7e5396",
+   "code": "175-1",
+   "kuan": "175",
+   "name": "闽南花砖·款175色1",
+   "swatch": [
+    "#d8bfad",
+    "#080c1c",
+    "#876f65",
+    "#1c202d",
+    "#573a2f"
+   ],
+   "colors": [
+    "米",
+    "黑"
+   ],
+   "color_source": "library-sample",
+   "structure_source": "b-structure",
+   "sym": "p1",
+   "entropy": 0.993,
+   "energy": 0.1294,
+   "center_edge": 0.91,
+   "border": false,
+   "border_pct": 0.0,
+   "complexity": 0.812
+  },
+  "175-2": {
+   "pattern_id": "3f23e6c0-116d-487f-872f-0fe1c8941721",
+   "code": "175-2",
+   "kuan": "175",
+   "name": "闽南花砖·款175色2",
+   "swatch": [
+    "#ccbb90",
+    "#3b2818",
+    "#937f5e",
+    "#e3cda2",
+    "#f5debc"
+   ],
+   "colors": [
+    "黄",
+    "黑"
+   ],
+   "color_source": "library-sample",
+   "structure_source": "b-structure",
+   "sym": "p1",
+   "entropy": 0.993,
+   "energy": 0.1294,
+   "center_edge": 0.91,
+   "border": false,
+   "border_pct": 0.0,
+   "complexity": 0.812
+  },
+  "176-1": {
+   "pattern_id": "e5f3673a-cb64-483d-baad-43476a67b4b3",
+   "code": "176-1",
+   "kuan": "176",
+   "name": "闽南花砖·款176色1",
+   "swatch": [
+    "#dfcfbc",
+    "#020502",
+    "#6c6655",
+    "#0b0f08",
+    "#282116"
+   ],
+   "colors": [
+    "米",
+    "黑"
+   ],
+   "color_source": "library-sample",
+   "structure_source": "b-structure",
+   "sym": "p1",
+   "entropy": 0.991,
+   "energy": 0.1148,
+   "center_edge": 1.218,
+   "border": true,
+   "border_pct": 0.08,
+   "complexity": 0.671
+  },
+  "177-1": {
+   "pattern_id": "a1d8e460-ed26-4ef3-9de7-ed3d919789f4",
+   "code": "177-1",
+   "kuan": "177",
+   "name": "闽南花砖·款177色1",
+   "swatch": [
+    "#1b190d",
+    "#fbdfb4",
+    "#604731",
+    "#c0aa86",
+    "#fcefca"
+   ],
+   "colors": [
+    "黑",
+    "橙"
+   ],
+   "color_source": "library-sample",
+   "structure_source": "b-structure",
+   "sym": "p1",
+   "entropy": 0.985,
+   "energy": 0.1458,
+   "center_edge": 0.842,
+   "border": false,
+   "border_pct": 0.0,
+   "complexity": 0.906
+  },
+  "178-1": {
+   "pattern_id": "e7b0e67d-84b1-422e-a259-831cc7241574",
+   "code": "178-1",
+   "kuan": "178",
+   "name": "闽南花砖·款178色1",
+   "swatch": [
+    "#b2a48c",
+    "#43271a",
+    "#907f69",
+    "#faedcf",
+    "#dac9af"
+   ],
+   "colors": [
+    "橙",
+    "黑"
+   ],
+   "color_source": "library-sample",
+   "structure_source": "b-structure",
+   "sym": "p1",
+   "entropy": 0.992,
+   "energy": 0.1344,
+   "center_edge": 1.496,
+   "border": false,
+   "border_pct": 0.0,
+   "complexity": 0.866
+  },
+  "179-1": {
+   "pattern_id": "f629f34a-2472-48ed-89d2-c6e7e1a96ee5",
+   "code": "179-1",
+   "kuan": "179",
+   "name": "闽南花砖·款179色1",
+   "swatch": [
+    "#fad29b",
+    "#896954",
+    "#ecc798",
+    "#fad8a4",
+    "#f8eccf"
+   ],
+   "colors": [
+    "橙",
+    "米"
+   ],
+   "color_source": "library-sample",
+   "structure_source": "b-structure",
+   "sym": "p1",
+   "entropy": 0.982,
+   "energy": 0.092,
+   "center_edge": 1.526,
+   "border": true,
+   "border_pct": 0.237,
+   "complexity": 0.436
+  },
+  "180-1": {
+   "pattern_id": "fd3fe29a-5179-426d-b632-fa2a48a08091",
+   "code": "180-1",
+   "kuan": "180",
+   "name": "闽南花砖·款180色1",
+   "swatch": [
+    "#f9dfb6",
+    "#21130a",
+    "#70100e",
+    "#b89070",
+    "#8d2c27"
+   ],
+   "colors": [
+    "橙",
+    "黑"
+   ],
+   "color_source": "library-sample",
+   "structure_source": "b-structure",
+   "sym": "p1",
+   "entropy": 0.987,
+   "energy": 0.1601,
+   "center_edge": 0.774,
+   "border": true,
+   "border_pct": 0.121,
+   "complexity": 0.966
+  },
+  "181-1": {
+   "pattern_id": "847b4a48-46e7-420b-929c-306a32a4f657",
+   "code": "181-1",
+   "kuan": "181",
+   "name": "闽南花砖·款181色1",
+   "swatch": [
+    "#f3d4b0",
+    "#594437",
+    "#f6d7b3",
+    "#d2ba9f",
+    "#f7e2c3"
+   ],
+   "colors": [
+    "橙",
+    "米"
+   ],
+   "color_source": "library-sample",
+   "structure_source": "b-structure",
+   "sym": "p1",
+   "entropy": 0.99,
+   "energy": 0.0848,
+   "center_edge": 1.805,
+   "border": true,
+   "border_pct": 0.237,
+   "complexity": 0.362
+  },
+  "181-2": {
+   "pattern_id": "f15a1c8b-5f6a-432f-b1c4-21383fc53066",
+   "code": "181-2",
+   "kuan": "181",
+   "name": "闽南花砖·款181色2",
+   "swatch": [
+    "#c9b299",
+    "#eecda5",
+    "#f8d5a9",
+    "#775840",
+    "#fbdcb1"
+   ],
+   "colors": [
+    "橙"
+   ],
+   "color_source": "library-sample",
+   "structure_source": "b-structure",
+   "sym": "p1",
+   "entropy": 0.99,
+   "energy": 0.0848,
+   "center_edge": 1.805,
+   "border": true,
+   "border_pct": 0.237,
+   "complexity": 0.362
+  },
+  "182-1": {
+   "pattern_id": "d9c7cc5a-c89f-41d6-b002-68cf5ad5c467",
+   "code": "182-1",
+   "kuan": "182",
+   "name": "闽南花砖·款182色1",
+   "swatch": [
+    "#102916",
+    "#d7b7a7",
+    "#051008",
+    "#5a4e3f",
+    "#2f271b"
+   ],
+   "colors": [
+    "黑",
+    "橙"
+   ],
+   "color_source": "library-sample",
+   "structure_source": "b-structure",
+   "sym": "p1",
+   "entropy": 0.97,
+   "energy": 0.1029,
+   "center_edge": 2.02,
+   "border": false,
+   "border_pct": 0.0,
+   "complexity": 0.544
+  },
+  "183-1": {
+   "pattern_id": "fbb1cbb9-82e5-4abd-b792-1b240195aac7",
+   "code": "183-1",
+   "kuan": "183",
+   "name": "闽南花砖·款183色1",
+   "swatch": [
+    "#151208",
+    "#cfc4b8",
+    "#d3c7ba",
+    "#7a6559",
+    "#d7cbbd"
+   ],
+   "colors": [
+    "黑",
+    "白"
+   ],
+   "color_source": "library-sample",
+   "structure_source": "b-structure",
+   "sym": "p1",
+   "entropy": 0.98,
+   "energy": 0.1275,
+   "center_edge": 1.195,
+   "border": false,
+   "border_pct": 0.0,
+   "complexity": 0.799
+  },
+  "184-1": {
+   "pattern_id": "60cd4fd4-17cb-42e0-8ed7-96598f8017c8",
+   "code": "184-1",
+   "kuan": "184",
+   "name": "闽南花砖·款184色1",
+   "swatch": [
+    "#d9d0c8",
+    "#a79a93",
+    "#d2c7bf",
+    "#675752",
+    "#e4dcd4"
+   ],
+   "colors": [
+    "白",
+    "灰"
+   ],
+   "color_source": "library-sample",
+   "structure_source": "b-structure",
+   "sym": "p1",
+   "entropy": 0.987,
+   "energy": 0.099,
+   "center_edge": 1.408,
+   "border": true,
+   "border_pct": 0.17,
+   "complexity": 0.503
+  },
+  "185-1": {
+   "pattern_id": "056c1b6f-e116-4713-b1fb-e19c7f6491f9",
+   "code": "185-1",
+   "kuan": "185",
+   "name": "闽南花砖·款185色1",
+   "swatch": [
+    "#121a1a",
+    "#515e5d",
+    "#9ea0a9",
+    "#cfced0",
+    "#edece8"
+   ],
+   "colors": [
+    "黑",
+    "青"
+   ],
+   "color_source": "library-sample",
+   "structure_source": "b-structure",
+   "sym": "p1",
+   "entropy": 0.989,
+   "energy": 0.1263,
+   "center_edge": 1.122,
+   "border": false,
+   "border_pct": 0.0,
+   "complexity": 0.792
+  },
+  "186-1": {
+   "pattern_id": "de9850a5-aff7-4412-95bb-6c9685fa15a0",
+   "code": "186-1",
+   "kuan": "186",
+   "name": "闽南花砖·款186色1",
+   "swatch": [
+    "#bab6aa",
+    "#dad6c7",
+    "#504249",
+    "#838b8c",
+    "#b79595"
+   ],
+   "colors": [
+    "灰",
+    "白"
+   ],
+   "color_source": "library-sample",
+   "structure_source": "b-structure",
+   "sym": "p1",
+   "entropy": 0.993,
+   "energy": 0.1103,
+   "center_edge": 1.259,
+   "border": true,
+   "border_pct": 0.237,
+   "complexity": 0.631
+  },
+  "187-1": {
+   "pattern_id": "2049fb0a-e3cd-4456-8f91-48ae436cbac0",
+   "code": "187-1",
+   "kuan": "187",
+   "name": "闽南花砖·款187色1",
+   "swatch": [
+    "#9a7667",
+    "#b29384",
+    "#6d4a39",
+    "#c1b2a2",
+    "#d4d6c7"
+   ],
+   "colors": [
+    "橙",
+    "米"
+   ],
+   "color_source": "library-sample",
+   "structure_source": "b-structure",
+   "sym": "p1",
+   "entropy": 0.993,
+   "energy": 0.0802,
+   "center_edge": 0.961,
+   "border": true,
+   "border_pct": 0.134,
+   "complexity": 0.309
+  },
+  "188-1": {
+   "pattern_id": "f553567d-0b5f-4aa2-9b50-0dd18c4fc86d",
+   "code": "188-1",
+   "kuan": "188",
+   "name": "闽南花砖·款188色1",
+   "swatch": [
+    "#866429",
+    "#5f300e",
+    "#8c9671",
+    "#e5edea",
+    "#b9cbb9"
+   ],
+   "colors": [
+    "橙",
+    "绿"
+   ],
+   "color_source": "library-sample",
+   "structure_source": "b-structure",
+   "sym": "p1",
+   "entropy": 0.994,
+   "energy": 0.1325,
+   "center_edge": 1.133,
+   "border": false,
+   "border_pct": 0.0,
+   "complexity": 0.832
+  },
+  "189-1": {
+   "pattern_id": "bc6d7560-fd9c-486e-acdd-8af100891c1b",
+   "code": "189-1",
+   "kuan": "189",
+   "name": "闽南花砖·款189色1",
+   "swatch": [
+    "#9eaf91",
+    "#b6caab",
+    "#565339",
+    "#f0e6c2",
+    "#d7debc"
+   ],
+   "colors": [
+    "绿",
+    "黄"
+   ],
+   "color_source": "library-sample",
+   "structure_source": "b-structure",
+   "sym": "p1",
+   "entropy": 0.991,
+   "energy": 0.1068,
+   "center_edge": 1.53,
+   "border": true,
+   "border_pct": 0.174,
+   "complexity": 0.597
+  },
+  "190-1": {
+   "pattern_id": "95134608-ebbd-4b3d-b30a-0117c2b224a6",
+   "code": "190-1",
+   "kuan": "190",
+   "name": "闽南花砖·款190色1",
+   "swatch": [
+    "#8c9581",
+    "#9fa795",
+    "#525939",
+    "#abb2a1",
+    "#c0c1ae"
+   ],
+   "colors": [
+    "绿",
+    "灰"
+   ],
+   "color_source": "library-sample",
+   "structure_source": "b-structure",
+   "sym": "p1",
+   "entropy": 0.988,
+   "energy": 0.0675,
+   "center_edge": 1.879,
+   "border": true,
+   "border_pct": 0.237,
+   "complexity": 0.141
+  },
+  "192-1": {
+   "pattern_id": "d97617ac-e5a4-4764-aae8-1b79591f0007",
+   "code": "192-1",
+   "kuan": "192",
+   "name": "闽南花砖·款192色1",
+   "swatch": [
+    "#b4cfc8",
+    "#252c4c",
+    "#868a7e",
+    "#dce4dc",
+    "#d5cec2"
+   ],
+   "colors": [
+    "青",
+    "蓝"
+   ],
+   "color_source": "library-sample",
+   "structure_source": "b-structure",
+   "sym": "p1",
+   "entropy": 0.996,
+   "energy": 0.1328,
+   "center_edge": 0.871,
+   "border": false,
+   "border_pct": 0.0,
+   "complexity": 0.839
+  }
+ }
+}

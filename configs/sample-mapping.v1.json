@@ -1,0 +1,28 @@
+{
+  "schema_version": "sample-mapping.v1",
+  "items": [
+    {
+      "pattern_code": "SYNTHETIC-001",
+      "pattern_name": "合成示例图案001",
+      "relative_path": "synthetic/tile-001.png",
+      "physical_tile_id": "synthetic-physical-001",
+      "capture_batch_id": "synthetic-capture-001",
+      "variant": "default",
+      "split": "train",
+      "source": "synthetic",
+      "aliases": ["合成示例001"],
+      "labels": [
+        {
+          "pattern_code": "SYNTHETIC-001",
+          "label_role": "primary",
+          "confirmation_status": "confirmed"
+        }
+      ],
+      "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+      "metadata": {
+        "data_origin": "synthetic",
+        "note": "虚构格式示例；使用前必须替换为实际自造图像哈希与明确映射"
+      }
+    }
+  ]
+}

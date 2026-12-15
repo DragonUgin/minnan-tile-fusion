@@ -1,0 +1,1552 @@
+{
+ "008": {
+  "sym": "p1",
+  "sym_scores": {
+   "r180": 0.461,
+   "r90": 0.655,
+   "flipH": 0.683,
+   "flipV": 0.691
+  },
+  "entropy": 0.908,
+  "energy": 0.062,
+  "center_edge": 1.469,
+  "border": true,
+  "border_pct": 0.103,
+  "family": "中性",
+  "file": "images/0003_MVIMG_20261018_114113_c00.png",
+  "code": "008-2-002-01-3",
+  "n_images": 5,
+  "n_colorways": 2,
+  "swatch": [
+   "#b4aca0",
+   "#a29480",
+   "#463d3c",
+   "#4b666d",
+   "#324d53"
+  ],
+  "colors": [
+   "灰",
+   "橙"
+  ],
+  "complexity": 0.184
+ },
+ "029": {
+  "sym": "p1",
+  "sym_scores": {
+   "r180": 0.31,
+   "r90": 0.201,
+   "flipH": 0.201,
+   "flipV": 0.235
+  },
+  "entropy": 0.928,
+  "energy": 0.0797,
+  "center_edge": 1.296,
+  "border": true,
+  "border_pct": 0.071,
+  "family": "暖",
+  "file": "images/0062_1081_vlm_jpg.png",
+  "code": "029-2-016-01-1",
+  "n_images": 10,
+  "n_colorways": 2,
+  "swatch": [
+   "#cbbdac",
+   "#ac8d77",
+   "#727266",
+   "#715454",
+   "#bdae9c"
+  ],
+  "colors": [
+   "米",
+   "橙"
+  ],
+  "complexity": 0.449
+ },
+ "003": {
+  "sym": "pm",
+  "sym_scores": {
+   "r180": 0.494,
+   "r90": 0.2,
+   "flipH": 0.513,
+   "flipV": 0.841
+  },
+  "entropy": 0.9,
+  "energy": 0.0818,
+  "center_edge": 1.2,
+  "border": true,
+  "border_pct": 0.121,
+  "family": "暖",
+  "file": "images/0206_003-1-001-01-2（基准图）.png",
+  "code": "003-1-001-01-2",
+  "n_images": 3,
+  "n_colorways": 1,
+  "swatch": [
+   "#758d79",
+   "#c2c8bf",
+   "#c29d5f",
+   "#dae4df",
+   "#4d473a"
+  ],
+  "colors": [
+   "绿",
+   "灰"
+  ],
+  "complexity": 0.531
+ },
+ "004": {
+  "sym": "p1",
+  "sym_scores": {
+   "r180": 0.317,
+   "r90": 0.143,
+   "flipH": 0.146,
+   "flipV": 0.157
+  },
+  "entropy": 0.891,
+  "energy": 0.0623,
+  "center_edge": 0.757,
+  "border": false,
+  "border_pct": 0.0,
+  "family": "冷",
+  "file": "images/0208_004-1-001-02-1（基准图）.png",
+  "code": "004-1-001-02-1",
+  "n_images": 9,
+  "n_colorways": 1,
+  "swatch": [
+   "#c0cad3",
+   "#9ba2a8",
+   "#98764d",
+   "#3a4343",
+   "#5b6d6b"
+  ],
+  "colors": [
+   "白",
+   "灰"
+  ],
+  "complexity": 0.204
+ },
+ "009": {
+  "sym": "p1",
+  "sym_scores": {
+   "r180": 0.502,
+   "r90": 0.102,
+   "flipH": 0.076,
+   "flipV": 0.107
+  },
+  "entropy": 0.936,
+  "energy": 0.071,
+  "center_edge": 1.048,
+  "border": false,
+  "border_pct": 0.0,
+  "family": "暖",
+  "file": "images/0219_009-1-005-00-0（基准图）.png",
+  "code": "009-1-005-00-0",
+  "n_images": 4,
+  "n_colorways": 1,
+  "swatch": [
+   "#c7bfaa",
+   "#665e4a",
+   "#ada07e",
+   "#d9dddf",
+   "#745250"
+  ],
+  "colors": [
+   "米",
+   "黄"
+  ],
+  "complexity": 0.306
+ },
+ "010": {
+  "sym": "p4m",
+  "sym_scores": {
+   "r180": 0.944,
+   "r90": 0.935,
+   "flipH": 0.849,
+   "flipV": 0.872
+  },
+  "entropy": 0.948,
+  "energy": 0.0814,
+  "center_edge": 1.439,
+  "border": true,
+  "border_pct": 0.147,
+  "family": "暖",
+  "file": "images/0220_010-1-003-01-1（基准图）.png",
+  "code": "010-1-003-01-1",
+  "n_images": 2,
+  "n_colorways": 1,
+  "swatch": [
+   "#d3d0c8",
+   "#8e8f7a",
+   "#b0935d",
+   "#c1ad80",
+   "#434444"
+  ],
+  "colors": [
+   "白",
+   "黄"
+  ],
+  "complexity": 0.49
+ },
+ "011": {
+  "sym": "p1",
+  "sym_scores": {
+   "r180": 0.584,
+   "r90": 0.11,
+   "flipH": 0.128,
+   "flipV": 0.126
+  },
+  "entropy": 0.911,
+  "energy": 0.0555,
+  "center_edge": 1.274,
+  "border": false,
+  "border_pct": 0.0,
+  "family": "中性",
+  "file": "images/0221_011-1-003-01-1（基准图）.png",
+  "code": "011-1-003-01-1",
+  "n_images": 2,
+  "n_colorways": 1,
+  "swatch": [
+   "#cccbc7",
+   "#b0aca3",
+   "#4d433e",
+   "#6e7473",
+   "#a99060"
+  ],
+  "colors": [
+   "灰",
+   "橙"
+  ],
+  "complexity": 0.082
+ },
+ "012": {
+  "sym": "p1",
+  "sym_scores": {
+   "r180": 0.261,
+   "r90": 0.144,
+   "flipH": 0.132,
+   "flipV": 0.159
+  },
+  "entropy": 0.943,
+  "energy": 0.0824,
+  "center_edge": 1.488,
+  "border": true,
+  "border_pct": 0.138,
+  "family": "暖",
+  "file": "images/0222_012-1-003-01-1（基准图）.png",
+  "code": "012-1-003-01-1",
+  "n_images": 2,
+  "n_colorways": 1,
+  "swatch": [
+   "#c8c2b6",
+   "#aea493",
+   "#4b473e",
+   "#707067",
+   "#2d3340"
+  ],
+  "colors": [
+   "灰",
+   "橙"
+  ],
+  "complexity": 0.551
+ },
+ "013": {
+  "sym": "p1",
+  "sym_scores": {
+   "r180": 0.196,
+   "r90": 0.181,
+   "flipH": 0.148,
+   "flipV": 0.244
+  },
+  "entropy": 0.969,
+  "energy": 0.1066,
+  "center_edge": 1.382,
+  "border": true,
+  "border_pct": 0.201,
+  "family": "暖",
+  "file": "images/0223_013-1-003-01-1（基准图）.png",
+  "code": "013-1-003-01-1",
+  "n_images": 2,
+  "n_colorways": 1,
+  "swatch": [
+   "#3a3833",
+   "#a3834f",
+   "#b8afa4",
+   "#a39582",
+   "#6b645b"
+  ],
+  "colors": [
+   "黑",
+   "橙"
+  ],
+  "complexity": 0.673
+ },
+ "014": {
+  "sym": "p1",
+  "sym_scores": {
+   "r180": 0.192,
+   "r90": 0.147,
+   "flipH": 0.14,
+   "flipV": 0.151
+  },
+  "entropy": 0.959,
+  "energy": 0.1546,
+  "center_edge": 0.952,
+  "border": false,
+  "border_pct": 0.0,
+  "family": "中性",
+  "file": "images/0224_014-1-003-01-1（基准图）.png",
+  "code": "014-1-003-01-1",
+  "n_images": 2,
+  "n_colorways": 1,
+  "swatch": [
+   "#c3beb5",
+   "#b8b1a7",
+   "#272523",
+   "#3e4245",
+   "#7e7a75"
+  ],
+  "colors": [
+   "灰",
+   "黑"
+  ],
+  "complexity": 0.98
+ },
+ "015": {
+  "sym": "p2",
+  "sym_scores": {
+   "r180": 0.932,
+   "r90": 0.08,
+   "flipH": 0.426,
+   "flipV": 0.399
+  },
+  "entropy": 0.897,
+  "energy": 0.0694,
+  "center_edge": 1.213,
+  "border": true,
+  "border_pct": 0.17,
+  "family": "暖",
+  "file": "images/0225_015-1-003-01-1（基准图）.png",
+  "code": "015-1-003-01-1",
+  "n_images": 2,
+  "n_colorways": 1,
+  "swatch": [
+   "#c3bdb7",
+   "#4f3028",
+   "#b99a5f",
+   "#ab8a52",
+   "#5e3f35"
+  ],
+  "colors": [
+   "灰",
+   "红"
+  ],
+  "complexity": 0.265
+ },
+ "016": {
+  "sym": "p4m",
+  "sym_scores": {
+   "r180": 0.852,
+   "r90": 0.83,
+   "flipH": 0.822,
+   "flipV": 0.889
+  },
+  "entropy": 0.98,
+  "energy": 0.0831,
+  "center_edge": 0.179,
+  "border": false,
+  "border_pct": 0.0,
+  "family": "中性",
+  "file": "images/0226_016-1-003-01-1（基准图）.png",
+  "code": "016-1-003-01-1",
+  "n_images": 2,
+  "n_colorways": 1,
+  "swatch": [
+   "#beb4ab",
+   "#222837",
+   "#b3a99f",
+   "#817b7c",
+   "#4d4d54"
+  ],
+  "colors": [
+   "灰",
+   "黑"
+  ],
+  "complexity": 0.571
+ },
+ "017": {
+  "sym": "p2",
+  "sym_scores": {
+   "r180": 0.893,
+   "r90": 0.4,
+   "flipH": 0.395,
+   "flipV": 0.406
+  },
+  "entropy": 0.973,
+  "energy": 0.1203,
+  "center_edge": 1.2,
+  "border": true,
+  "border_pct": 0.045,
+  "family": "暖",
+  "file": "images/0227_017-1-003-01-1（基准图）.png",
+  "code": "017-1-003-01-1",
+  "n_images": 2,
+  "n_colorways": 1,
+  "swatch": [
+   "#c1bcb1",
+   "#a49b72",
+   "#2a2a27",
+   "#8e8b6b",
+   "#66635c"
+  ],
+  "colors": [
+   "灰",
+   "黄"
+  ],
+  "complexity": 0.837
+ },
+ "018": {
+  "sym": "pm",
+  "sym_scores": {
+   "r180": 0.748,
+   "r90": 0.658,
+   "flipH": 0.782,
+   "flipV": 0.871
+  },
+  "entropy": 0.966,
+  "energy": 0.0563,
+  "center_edge": 1.002,
+  "border": true,
+  "border_pct": 0.067,
+  "family": "暖",
+  "file": "images/0228_018-1-003-01-1（基准图）.png",
+  "code": "018-1-003-01-1",
+  "n_images": 2,
+  "n_colorways": 1,
+  "swatch": [
+   "#adaaa0",
+   "#999487",
+   "#807a5b",
+   "#352d24",
+   "#61594b"
+  ],
+  "colors": [
+   "灰",
+   "黄"
+  ],
+  "complexity": 0.102
+ },
+ "019": {
+  "sym": "p1",
+  "sym_scores": {
+   "r180": 0.165,
+   "r90": 0.094,
+   "flipH": 0.809,
+   "flipV": 0.157
+  },
+  "entropy": 0.978,
+  "energy": 0.0903,
+  "center_edge": 0.824,
+  "border": true,
+  "border_pct": 0.107,
+  "family": "暖",
+  "file": "images/0229_019-1-004-01-2（基准图）.png",
+  "code": "019-1-004-01-2",
+  "n_images": 2,
+  "n_colorways": 1,
+  "swatch": [
+   "#b0ae99",
+   "#7f3840",
+   "#606839",
+   "#94946f",
+   "#ad7f82"
+  ],
+  "colors": [
+   "黄",
+   "红"
+  ],
+  "complexity": 0.612
+ },
+ "022": {
+  "sym": "p1",
+  "sym_scores": {
+   "r180": 0.484,
+   "r90": 0.155,
+   "flipH": 0.154,
+   "flipV": 0.156
+  },
+  "entropy": 0.949,
+  "energy": 0.0574,
+  "center_edge": 0.981,
+  "border": false,
+  "border_pct": 0.0,
+  "family": "暖",
+  "file": "images/0230_022-1-004-00-1（基准图）.png",
+  "code": "022-1-004-00-1",
+  "n_images": 18,
+  "n_colorways": 1,
+  "swatch": [
+   "#696157",
+   "#767065",
+   "#a6a197",
+   "#9c896f",
+   "#533c3d"
+  ],
+  "colors": [
+   "橙",
+   "灰"
+  ],
+  "complexity": 0.143
+ },
+ "024": {
+  "sym": "p2",
+  "sym_scores": {
+   "r180": 0.849,
+   "r90": 0.603,
+   "flipH": 0.876,
+   "flipV": 0.816
+  },
+  "entropy": 0.966,
+  "energy": 0.1177,
+  "center_edge": 0.855,
+  "border": true,
+  "border_pct": 0.085,
+  "family": "暖",
+  "file": "images/0239_024-1-006-01-1（基准图）.png",
+  "code": "024-1-006-01-1",
+  "n_images": 2,
+  "n_colorways": 1,
+  "swatch": [
+   "#cbc3b9",
+   "#b9a18b",
+   "#50312e",
+   "#324233",
+   "#837b76"
+  ],
+  "colors": [
+   "灰",
+   "橙"
+  ],
+  "complexity": 0.796
+ },
+ "025": {
+  "sym": "p1",
+  "sym_scores": {
+   "r180": 0.73,
+   "r90": 0.79,
+   "flipH": 0.805,
+   "flipV": 0.777
+  },
+  "entropy": 0.946,
+  "energy": 0.0719,
+  "center_edge": 1.651,
+  "border": true,
+  "border_pct": 0.125,
+  "family": "暖",
+  "file": "images/0245_基准图.png",
+  "code": "025-1-000-00-0",
+  "n_images": 51,
+  "n_colorways": 1,
+  "swatch": [
+   "#d6cfc1",
+   "#b1a89a",
+   "#7b705f",
+   "#52483e",
+   "#976c51"
+  ],
+  "colors": [
+   "白",
+   "橙"
+  ],
+  "complexity": 0.347
+ },
+ "026": {
+  "sym": "p1",
+  "sym_scores": {
+   "r180": 0.394,
+   "r90": 0.452,
+   "flipH": 0.512,
+   "flipV": 0.644
+  },
+  "entropy": 0.942,
+  "energy": 0.0635,
+  "center_edge": 1.105,
+  "border": false,
+  "border_pct": 0.0,
+  "family": "暖",
+  "file": "images/0247_026-1-007-02-1_2（基准图）.png",
+  "code": "026-1-007-02-1",
+  "n_images": 6,
+  "n_colorways": 1,
+  "swatch": [
+   "#c4b489",
+   "#a1712c",
+   "#b28e45",
+   "#4b3b23",
+   "#85512d"
+  ],
+  "colors": [
+   "黄",
+   "橙"
+  ],
+  "complexity": 0.224
+ },
+ "027": {
+  "sym": "pm",
+  "sym_scores": {
+   "r180": 0.634,
+   "r90": 0.584,
+   "flipH": 0.84,
+   "flipV": 0.667
+  },
+  "entropy": 0.897,
+  "energy": 0.1145,
+  "center_edge": 0.468,
+  "border": false,
+  "border_pct": 0.0,
+  "family": "冷",
+  "file": "images/0250_027-1-008-01-1.png",
+  "code": "027-2-008-01-1",
+  "n_images": 6,
+  "n_colorways": 2,
+  "swatch": [
+   "#b1ae88",
+   "#4795a0",
+   "#a1afa7",
+   "#142722",
+   "#8a3845"
+  ],
+  "colors": [
+   "黄",
+   "青"
+  ],
+  "complexity": 0.755
+ },
+ "028": {
+  "sym": "p1",
+  "sym_scores": {
+   "r180": 0.566,
+   "r90": 0.177,
+   "flipH": 0.636,
+   "flipV": 0.78
+  },
+  "entropy": 0.929,
+  "energy": 0.0714,
+  "center_edge": 1.03,
+  "border": true,
+  "border_pct": 0.062,
+  "family": "暖",
+  "file": "images/0252_028-1-007-01-2（基准图）.png",
+  "code": "028-1-007-01-2",
+  "n_images": 6,
+  "n_colorways": 1,
+  "swatch": [
+   "#b2a68a",
+   "#8d6d56",
+   "#544435",
+   "#54535c",
+   "#2f2c32"
+  ],
+  "colors": [
+   "黄",
+   "橙"
+  ],
+  "complexity": 0.327
+ },
+ "030": {
+  "sym": "p1",
+  "sym_scores": {
+   "r180": 0.576,
+   "r90": 0.117,
+   "flipH": 0.493,
+   "flipV": 0.282
+  },
+  "entropy": 0.926,
+  "energy": 0.044,
+  "center_edge": 1.356,
+  "border": true,
+  "border_pct": 0.237,
+  "family": "暖",
+  "file": "images/0257_030-1-007-02-2（基准图）.png",
+  "code": "030-1-007-02-2",
+  "n_images": 2,
+  "n_colorways": 1,
+  "swatch": [
+   "#a48a64",
+   "#cdbea0",
+   "#422f28",
+   "#694c38",
+   "#4c5d5c"
+  ],
+  "colors": [
+   "橙",
+   "米"
+  ],
+  "complexity": 0.0
+ },
+ "031": {
+  "sym": "p1",
+  "sym_scores": {
+   "r180": 0.385,
+   "r90": 0.317,
+   "flipH": 0.373,
+   "flipV": 0.321
+  },
+  "entropy": 0.981,
+  "energy": 0.0725,
+  "center_edge": 1.893,
+  "border": false,
+  "border_pct": 0.0,
+  "family": "暖",
+  "file": "images/0259_031-1-008-01-1_2（基准图）.png",
+  "code": "031-1-008-01-1",
+  "n_images": 10,
+  "n_colorways": 3,
+  "swatch": [
+   "#c8c0b2",
+   "#a4917c",
+   "#95743a",
+   "#858393",
+   "#2c3624"
+  ],
+  "colors": [
+   "灰",
+   "橙"
+  ],
+  "complexity": 0.367
+ },
+ "032": {
+  "sym": "p1",
+  "sym_scores": {
+   "r180": 0.173,
+   "r90": 0.115,
+   "flipH": 0.635,
+   "flipV": 0.18
+  },
+  "entropy": 0.991,
+  "energy": 0.1313,
+  "center_edge": 1.207,
+  "border": true,
+  "border_pct": 0.152,
+  "family": "冷",
+  "file": "images/0261_032-1-008-01-1（基准图）.png",
+  "code": "032-1-008-01-1",
+  "n_images": 4,
+  "n_colorways": 1,
+  "swatch": [
+   "#c0bca4",
+   "#748670",
+   "#192d4a",
+   "#23371d",
+   "#894447"
+  ],
+  "colors": [
+   "米",
+   "绿"
+  ],
+  "complexity": 0.878
+ },
+ "033": {
+  "sym": "p1",
+  "sym_scores": {
+   "r180": 0.112,
+   "r90": 0.076,
+   "flipH": 0.39,
+   "flipV": 0.123
+  },
+  "entropy": 0.986,
+  "energy": 0.0802,
+  "center_edge": 1.422,
+  "border": false,
+  "border_pct": 0.0,
+  "family": "暖",
+  "file": "images/0263_033-1-008-01-1（基准图）.png",
+  "code": "033-1-008-01-1",
+  "n_images": 8,
+  "n_colorways": 1,
+  "swatch": [
+   "#3e8a73",
+   "#b3b98f",
+   "#412923",
+   "#23482e",
+   "#567e49"
+  ],
+  "colors": [
+   "青",
+   "黄"
+  ],
+  "complexity": 0.469
+ },
+ "034": {
+  "sym": "p1",
+  "sym_scores": {
+   "r180": 0.393,
+   "r90": 0.237,
+   "flipH": 0.657,
+   "flipV": 0.44
+  },
+  "entropy": 0.989,
+  "energy": 0.0814,
+  "center_edge": 1.155,
+  "border": false,
+  "border_pct": 0.0,
+  "family": "暖",
+  "file": "images/0264_034-1-008-01-1（基准图）.png",
+  "code": "034-1-008-01-1",
+  "n_images": 2,
+  "n_colorways": 1,
+  "swatch": [
+   "#3b572d",
+   "#243320",
+   "#ccd7c9",
+   "#a79ba4",
+   "#6f927c"
+  ],
+  "colors": [
+   "绿",
+   "黑"
+  ],
+  "complexity": 0.51
+ },
+ "038": {
+  "sym": "p1",
+  "sym_scores": {
+   "r180": 0.11,
+   "r90": 0.086,
+   "flipH": 0.111,
+   "flipV": 0.097
+  },
+  "entropy": 0.987,
+  "energy": 0.0859,
+  "center_edge": 1.329,
+  "border": false,
+  "border_pct": 0.0,
+  "family": "暖",
+  "file": "images/0265_037-1-009-00-1（基准图）.png",
+  "code": "038-1-009-00-1",
+  "n_images": 2,
+  "n_colorways": 1,
+  "swatch": [
+   "#6b9788",
+   "#4c4f4b",
+   "#dfc895",
+   "#987f5f",
+   "#748aa7"
+  ],
+  "colors": [
+   "绿",
+   "灰"
+  ],
+  "complexity": 0.592
+ },
+ "039": {
+  "sym": "p1",
+  "sym_scores": {
+   "r180": 0.752,
+   "r90": 0.355,
+   "flipH": 0.638,
+   "flipV": 0.716
+  },
+  "entropy": 0.881,
+  "energy": 0.1464,
+  "center_edge": 1.051,
+  "border": true,
+  "border_pct": 0.089,
+  "family": "暖",
+  "file": "images/0266_039-1-010-00-2（基准图）.png",
+  "code": "039-1-010-00-2",
+  "n_images": 4,
+  "n_colorways": 1,
+  "swatch": [
+   "#404a42",
+   "#d7c9ae",
+   "#6a6d64",
+   "#a8ac98",
+   "#c1c5c1"
+  ],
+  "colors": [
+   "绿",
+   "米"
+  ],
+  "complexity": 0.959
+ },
+ "040": {
+  "sym": "p4m",
+  "sym_scores": {
+   "r180": 0.807,
+   "r90": 0.886,
+   "flipH": 0.799,
+   "flipV": 0.943
+  },
+  "entropy": 0.93,
+  "energy": 0.1355,
+  "center_edge": 0.93,
+  "border": false,
+  "border_pct": 0.0,
+  "family": "中性",
+  "file": "images/0271_040-1-101-00-1_3（基准图）.png",
+  "code": "040-1-101-00-1",
+  "n_images": 8,
+  "n_colorways": 1,
+  "swatch": [
+   "#8d938c",
+   "#0b140f",
+   "#e8e2dc",
+   "#51584f",
+   "#cd9980"
+  ],
+  "colors": [
+   "灰",
+   "黑"
+  ],
+  "complexity": 0.918
+ },
+ "041": {
+  "sym": "p1",
+  "sym_scores": {
+   "r180": 0.361,
+   "r90": 0.374,
+   "flipH": 0.328,
+   "flipV": 0.54
+  },
+  "entropy": 0.968,
+  "energy": 0.1073,
+  "center_edge": 1.609,
+  "border": false,
+  "border_pct": 0.0,
+  "family": "暖",
+  "file": "images/0273_041-1-103-00-1（基准图）.png",
+  "code": "041-1-103-00-1",
+  "n_images": 12,
+  "n_colorways": 3,
+  "swatch": [
+   "#e7e2dc",
+   "#495a3c",
+   "#2f8ea2",
+   "#96683a",
+   "#6f1414"
+  ],
+  "colors": [
+   "白",
+   "绿"
+  ],
+  "complexity": 0.694
+ },
+ "042": {
+  "sym": "p1",
+  "sym_scores": {
+   "r180": 0.68,
+   "r90": 0.495,
+   "flipH": 0.337,
+   "flipV": 0.383
+  },
+  "entropy": 0.931,
+  "energy": 0.0746,
+  "center_edge": 1.079,
+  "border": false,
+  "border_pct": 0.0,
+  "family": "暖",
+  "file": "images/0276_042-1-011-00-1（基准图）.png",
+  "code": "042-1-011-00-1",
+  "n_images": 2,
+  "n_colorways": 1,
+  "swatch": [
+   "#c2c2b5",
+   "#968f85",
+   "#486150",
+   "#615a50",
+   "#26241e"
+  ],
+  "colors": [
+   "灰",
+   "绿"
+  ],
+  "complexity": 0.388
+ },
+ "043": {
+  "sym": "p1",
+  "sym_scores": {
+   "r180": 0.291,
+   "r90": 0.121,
+   "flipH": 0.62,
+   "flipV": 0.306
+  },
+  "entropy": 0.981,
+  "energy": 0.1115,
+  "center_edge": 1.165,
+  "border": true,
+  "border_pct": 0.237,
+  "family": "暖",
+  "file": "images/0277_043-1-012-01-2（基准图）.png",
+  "code": "043-1-012-01-2",
+  "n_images": 2,
+  "n_colorways": 1,
+  "swatch": [
+   "#44534d",
+   "#e6decb",
+   "#d7a35a",
+   "#61746c",
+   "#a0b6a8"
+  ],
+  "colors": [
+   "绿",
+   "白"
+  ],
+  "complexity": 0.735
+ },
+ "044": {
+  "sym": "p4m",
+  "sym_scores": {
+   "r180": 0.815,
+   "r90": 0.835,
+   "flipH": 0.8,
+   "flipV": 0.859
+  },
+  "entropy": 0.939,
+  "energy": 0.1053,
+  "center_edge": 1.762,
+  "border": false,
+  "border_pct": 0.0,
+  "family": "冷",
+  "file": "images/0278_044-1-012-01-1（基准图）.png",
+  "code": "044-1-012-01-1",
+  "n_images": 2,
+  "n_colorways": 1,
+  "swatch": [
+   "#e2dec5",
+   "#8fbbb1",
+   "#5b6e64",
+   "#48564f",
+   "#adac92"
+  ],
+  "colors": [
+   "米",
+   "青"
+  ],
+  "complexity": 0.633
+ },
+ "045": {
+  "sym": "p1",
+  "sym_scores": {
+   "r180": 0.204,
+   "r90": 0.164,
+   "flipH": 0.234,
+   "flipV": 0.143
+  },
+  "entropy": 0.949,
+  "energy": 0.1096,
+  "center_edge": 1.039,
+  "border": true,
+  "border_pct": 0.067,
+  "family": "暖",
+  "file": "images/0279_045-1-013-01-1（基准图）.png",
+  "code": "045-1-013-01-1",
+  "n_images": 2,
+  "n_colorways": 1,
+  "swatch": [
+   "#dcd2c5",
+   "#775754",
+   "#b38a5d",
+   "#787f74",
+   "#a69d94"
+  ],
+  "colors": [
+   "白",
+   "红"
+  ],
+  "complexity": 0.714
+ },
+ "046": {
+  "sym": "p1",
+  "sym_scores": {
+   "r180": 0.272,
+   "r90": 0.104,
+   "flipH": 0.139,
+   "flipV": 0.196
+  },
+  "entropy": 0.98,
+  "energy": 0.0775,
+  "center_edge": 0.754,
+  "border": false,
+  "border_pct": 0.0,
+  "family": "暖",
+  "file": "images/0280_046-1-014-01-1（基准图）.png",
+  "code": "046-1-014-01-1",
+  "n_images": 2,
+  "n_colorways": 1,
+  "swatch": [
+   "#cfcab9",
+   "#cca960",
+   "#7b8983",
+   "#384639",
+   "#384472"
+  ],
+  "colors": [
+   "白",
+   "橙"
+  ],
+  "complexity": 0.429
+ },
+ "047": {
+  "sym": "p1",
+  "sym_scores": {
+   "r180": 0.453,
+   "r90": 0.141,
+   "flipH": 0.388,
+   "flipV": 0.409
+  },
+  "entropy": 0.986,
+  "energy": 0.1219,
+  "center_edge": 1.125,
+  "border": false,
+  "border_pct": 0.022,
+  "family": "暖",
+  "file": "images/0281_047-1-014-01-2（基准图）.png",
+  "code": "047-1-014-01-2",
+  "n_images": 2,
+  "n_colorways": 1,
+  "swatch": [
+   "#1f2e2a",
+   "#456457",
+   "#e9bc64",
+   "#efd89d",
+   "#9db7ae"
+  ],
+  "colors": [
+   "黑",
+   "绿"
+  ],
+  "complexity": 0.857
+ },
+ "048": {
+  "sym": "p4",
+  "sym_scores": {
+   "r180": 0.835,
+   "r90": 0.859,
+   "flipH": 0.623,
+   "flipV": 0.602
+  },
+  "entropy": 0.959,
+  "energy": 0.076,
+  "center_edge": 1.492,
+  "border": false,
+  "border_pct": 0.0,
+  "family": "冷",
+  "file": "images/0283_048-1-015-01-1_2（基准图）.png",
+  "code": "048-1-015-01-1",
+  "n_images": 4,
+  "n_colorways": 1,
+  "swatch": [
+   "#bebcc1",
+   "#a09da3",
+   "#384772",
+   "#757d96",
+   "#696362"
+  ],
+  "colors": [
+   "灰",
+   "蓝"
+  ],
+  "complexity": 0.408
+ },
+ "049": {
+  "sym": "pm",
+  "sym_scores": {
+   "r180": 0.76,
+   "r90": 0.571,
+   "flipH": 0.841,
+   "flipV": 0.773
+  },
+  "entropy": 0.979,
+  "energy": 0.0535,
+  "center_edge": 1.888,
+  "border": true,
+  "border_pct": 0.228,
+  "family": "冷",
+  "file": "images/0284_049-1-015-01-1（基准图）.png",
+  "code": "049-1-015-01-1",
+  "n_images": 2,
+  "n_colorways": 1,
+  "swatch": [
+   "#c0bdc0",
+   "#8389a0",
+   "#626983",
+   "#a1a0aa",
+   "#333d5c"
+  ],
+  "colors": [
+   "灰",
+   "蓝"
+  ],
+  "complexity": 0.041
+ },
+ "051": {
+  "sym": "p1",
+  "sym_scores": {
+   "r180": 0.212,
+   "r90": 0.231,
+   "flipH": 0.236,
+   "flipV": 0.282
+  },
+  "entropy": 0.981,
+  "energy": 0.1059,
+  "center_edge": 1.189,
+  "border": false,
+  "border_pct": 0.0,
+  "family": "暖",
+  "file": "images/0285_051-1-016-01-1（基准图）.png",
+  "code": "051-1-016-01-1",
+  "n_images": 10,
+  "n_colorways": 3,
+  "swatch": [
+   "#bbb3aa",
+   "#d0cbc4",
+   "#5f6561",
+   "#61494c",
+   "#958b7f"
+  ],
+  "colors": [
+   "灰",
+   "白"
+  ],
+  "complexity": 0.653
+ },
+ "052": {
+  "sym": "p1",
+  "sym_scores": {
+   "r180": 0.305,
+   "r90": 0.115,
+   "flipH": 0.146,
+   "flipV": 0.131
+  },
+  "entropy": 0.949,
+  "energy": 0.1157,
+  "center_edge": 1.265,
+  "border": false,
+  "border_pct": 0.0,
+  "family": "暖",
+  "file": "images/0289_052-1-016-01-1（基准图）.png",
+  "code": "052-1-016-01-1",
+  "n_images": 4,
+  "n_colorways": 1,
+  "swatch": [
+   "#cdc6b5",
+   "#5f675b",
+   "#734c4c",
+   "#ac8a62",
+   "#9b9082"
+  ],
+  "colors": [
+   "白",
+   "灰"
+  ],
+  "complexity": 0.776
+ },
+ "053": {
+  "sym": "p1",
+  "sym_scores": {
+   "r180": 0.222,
+   "r90": 0.177,
+   "flipH": 0.129,
+   "flipV": 0.213
+  },
+  "entropy": 0.957,
+  "energy": 0.0517,
+  "center_edge": 0.245,
+  "border": false,
+  "border_pct": 0.0,
+  "family": "中性",
+  "file": "images/0291_053-1-017-01-1（基准图）.png",
+  "code": "053-1-017-01-1",
+  "n_images": 8,
+  "n_colorways": 4,
+  "swatch": [
+   "#c8c6c0",
+   "#b6b2a8",
+   "#202b2f",
+   "#887e75",
+   "#3e5a5d"
+  ],
+  "colors": [
+   "灰",
+   "黑"
+  ],
+  "complexity": 0.02
+ },
+ "057": {
+  "sym": "p1",
+  "sym_scores": {
+   "r180": 0.171,
+   "r90": 0.092,
+   "flipH": 0.208,
+   "flipV": 0.114
+  },
+  "entropy": 0.984,
+  "energy": 0.0707,
+  "center_edge": 1.391,
+  "border": true,
+  "border_pct": 0.04,
+  "family": "中性",
+  "file": "images/0295_057-1-017-01-2（基准图）.png",
+  "code": "057-1-017-01-2",
+  "n_images": 2,
+  "n_colorways": 1,
+  "swatch": [
+   "#e4e4de",
+   "#c7c8bd",
+   "#9aa099",
+   "#66685f",
+   "#232824"
+  ],
+  "colors": [
+   "白",
+   "灰"
+  ],
+  "complexity": 0.286
+ },
+ "058": {
+  "sym": "p1",
+  "sym_scores": {
+   "r180": 0.115,
+   "r90": 0.132,
+   "flipH": 0.139,
+   "flipV": 0.132
+  },
+  "entropy": 0.979,
+  "energy": 0.0579,
+  "center_edge": 0.865,
+  "border": false,
+  "border_pct": 0.0,
+  "family": "冷",
+  "file": "images/0296_058-1-017-01-1（基准图）.png",
+  "code": "058-1-017-01-1",
+  "n_images": 2,
+  "n_colorways": 1,
+  "swatch": [
+   "#c3c8c0",
+   "#558b99",
+   "#87b3c1",
+   "#9c9e8d",
+   "#535b51"
+  ],
+  "colors": [
+   "灰",
+   "青"
+  ],
+  "complexity": 0.163
+ },
+ "059": {
+  "sym": "pm",
+  "sym_scores": {
+   "r180": 0.747,
+   "r90": 0.694,
+   "flipH": 0.852,
+   "flipV": 0.788
+  },
+  "entropy": 0.864,
+  "energy": 0.143,
+  "center_edge": 0.836,
+  "border": false,
+  "border_pct": 0.0,
+  "family": "冷",
+  "file": "images/0297_059-1-018-01-2（基准图）.png",
+  "code": "059-1-018-01-2",
+  "n_images": 2,
+  "n_colorways": 1,
+  "swatch": [
+   "#f8f9fa",
+   "#b3d2d7",
+   "#254a48",
+   "#4a7a7a",
+   "#94847a"
+  ],
+  "colors": [
+   "白",
+   "青"
+  ],
+  "complexity": 0.939
+ },
+ "060": {
+  "sym": "p1",
+  "sym_scores": {
+   "r180": 0.403,
+   "r90": 0.09,
+   "flipH": 0.364,
+   "flipV": 0.347
+  },
+  "entropy": 0.978,
+  "energy": 0.057,
+  "center_edge": 1.539,
+  "border": false,
+  "border_pct": 0.0,
+  "family": "暖",
+  "file": "images/0298_060-1-018-01-1（基准图）.png",
+  "code": "060-1-018-01-1",
+  "n_images": 5,
+  "n_colorways": 2,
+  "swatch": [
+   "#c5b4a8",
+   "#a0897c",
+   "#70acb1",
+   "#984e60",
+   "#1e281d"
+  ],
+  "colors": [
+   "橙",
+   "青"
+  ],
+  "complexity": 0.122
+ },
+ "061": {
+  "sym": "p1",
+  "sym_scores": {
+   "r180": 0.291,
+   "r90": 0.055,
+   "flipH": 0.411,
+   "flipV": 0.357
+  },
+  "entropy": 0.985,
+  "energy": 0.0535,
+  "center_edge": 1.646,
+  "border": true,
+  "border_pct": 0.237,
+  "family": "暖",
+  "file": "images/0299_061-1-018-01-2（基准图）.png",
+  "code": "061-1-018-01-2",
+  "n_images": 2,
+  "n_colorways": 1,
+  "swatch": [
+   "#9d969b",
+   "#6f696b",
+   "#d5c9c9",
+   "#ab4356",
+   "#cf7d89"
+  ],
+  "colors": [
+   "灰",
+   "白"
+  ],
+  "complexity": 0.061
+ },
+ "062": {
+  "sym": "p1",
+  "sym_scores": {
+   "r180": 0.12,
+   "r90": 0.087,
+   "flipH": 0.101,
+   "flipV": 0.099
+  },
+  "entropy": 0.988,
+  "energy": 0.1321,
+  "center_edge": 0.87,
+  "border": false,
+  "border_pct": 0.0,
+  "family": "暖",
+  "file": "images/0300_062-1-019-01-1（基准图）.png",
+  "code": "062-1-019-01-1",
+  "n_images": 2,
+  "n_colorways": 1,
+  "swatch": [
+   "#deccb9",
+   "#9e6b4b",
+   "#4a4441",
+   "#6c6460",
+   "#beab9a"
+  ],
+  "colors": [
+   "米",
+   "橙"
+  ],
+  "complexity": 0.898
+ },
+ "063": {
+  "sym": "p1",
+  "sym_scores": {
+   "r180": 0.46,
+   "r90": 0.177,
+   "flipH": 0.772,
+   "flipV": 0.479
+  },
+  "entropy": 0.915,
+  "energy": 0.1574,
+  "center_edge": 0.977,
+  "border": true,
+  "border_pct": 0.04,
+  "family": "暖",
+  "file": "images/0301_063-1-019-01-2（基准图）.png",
+  "code": "063-1-019-01-2",
+  "n_images": 2,
+  "n_colorways": 1,
+  "swatch": [
+   "#e6d8bb",
+   "#3c2f27",
+   "#cea777",
+   "#a47e58",
+   "#5c4635"
+  ],
+  "colors": [
+   "米",
+   "黑"
+  ],
+  "complexity": 1.0
+ },
+ "108": {
+  "sym": "p1",
+  "sym_scores": {
+   "r180": 0.16,
+   "r90": 0.141,
+   "flipH": 0.139,
+   "flipV": 0.197
+  },
+  "entropy": 0.975,
+  "energy": 0.0642,
+  "center_edge": 0.733,
+  "border": false,
+  "border_pct": 0.0,
+  "family": "暖",
+  "file": "images/0363_108-1-018-00-0（基准图）.png",
+  "code": "108-1-018-00-0",
+  "n_images": 4,
+  "n_colorways": 1,
+  "swatch": [
+   "#a39587",
+   "#d0c7b5",
+   "#484a36",
+   "#d1dcb4",
+   "#9398a9"
+  ],
+  "colors": [
+   "橙",
+   "米"
+  ],
+  "complexity": 0.245
+ },
+ "171": {
+  "sym": "p1",
+  "sym_scores": {
+   "r180": 0.447,
+   "r90": 0.068,
+   "flipH": 0.447,
+   "flipV": 0.597
+  },
+  "entropy": 0.967,
+  "energy": 0.1199,
+  "center_edge": 0.92,
+  "border": true,
+  "border_pct": 0.054,
+  "family": "中性",
+  "file": "images/0413_171-1-017-00-0（基准图）.png",
+  "code": "171-1-017-00-0",
+  "n_images": 2,
+  "n_colorways": 1,
+  "swatch": [
+   "#f0e8e9",
+   "#4d543b",
+   "#cec5b8",
+   "#9e97d2",
+   "#7f8268"
+  ],
+  "colors": [
+   "白",
+   "绿"
+  ],
+  "complexity": 0.816
+ }
+}

@@ -1,0 +1,2 @@
+pattern_code,pattern_name,relative_path,physical_tile_id,capture_batch_id,variant,split,source,aliases,labels,sha256,metadata
+SYNTHETIC-001,合成示例图案001,synthetic/tile-001.png,synthetic-physical-001,synthetic-capture-001,default,train,synthetic,合成示例001,"[{""pattern_code"":""SYNTHETIC-001"",""label_role"":""primary"",""confirmation_status"":""confirmed""}]",0000000000000000000000000000000000000000000000000000000000000000,"{""data_origin"":""synthetic"",""note"":""虚构格式示例，使用前替换哈希与映射""}"

@@ -1,0 +1,1583 @@
+{
+ "003": {
+  "kuan": "003",
+  "n_images": 3,
+  "n_colorways": 1,
+  "colorways": [
+   "1"
+  ],
+  "places": [
+   "鼓浪屿·内厝澳路57-3"
+  ],
+  "codes": [
+   "003-1-000-00-0",
+   "003-1-001-01-2"
+  ],
+  "file": "0001_IMG_20261018_110416_c00.png",
+  "base_code": "003-1-001-01-2",
+  "thumb_url": "/v1/thumb/003.jpg",
+  "role": [
+   "0",
+   "2"
+  ],
+  "levels": [
+   "A"
+  ],
+  "rights": [],
+  "sources": [
+   "导入",
+   "自采"
+  ],
+  "public_ok": true,
+  "notes": []
+ },
+ "004": {
+  "kuan": "004",
+  "n_images": 9,
+  "n_colorways": 1,
+  "colorways": [
+   "1"
+  ],
+  "places": [
+   "鼓浪屿·内厝澳路57-3"
+  ],
+  "codes": [
+   "004-1-000-00-0",
+   "004-1-001-02-1"
+  ],
+  "file": "0002_MVIMG_20261018_110655_c00.png",
+  "base_code": "004-1-001-02-1",
+  "thumb_url": "/v1/thumb/004.jpg",
+  "role": [
+   "0",
+   "1"
+  ],
+  "levels": [
+   "A"
+  ],
+  "rights": [],
+  "sources": [
+   "导入",
+   "自采"
+  ],
+  "public_ok": true,
+  "notes": []
+ },
+ "008": {
+  "kuan": "008",
+  "n_images": 5,
+  "n_colorways": 2,
+  "colorways": [
+   "1",
+   "2"
+  ],
+  "places": [
+   "鼓浪屿·中华路57"
+  ],
+  "codes": [
+   "008-1-002-01-1",
+   "008-1-002-01-2",
+   "008-2-002-01-3"
+  ],
+  "file": "0006_MVIMG_20261018_114300_c00.png",
+  "base_code": "008-1-002-01-1",
+  "thumb_url": "/v1/thumb/008.jpg",
+  "role": [
+   "1",
+   "2",
+   "3"
+  ],
+  "levels": [
+   "A"
+  ],
+  "rights": [],
+  "sources": [
+   "导入",
+   "自采"
+  ],
+  "public_ok": true,
+  "notes": []
+ },
+ "009": {
+  "kuan": "009",
+  "n_images": 4,
+  "n_colorways": 1,
+  "colorways": [
+   "1"
+  ],
+  "places": [
+   "鼓浪屿·中华路57",
+   "鼓浪屿·龙头路·夏商民兴超市"
+  ],
+  "codes": [
+   "009-1-002-02-1",
+   "009-1-005-00-0"
+  ],
+  "file": "0005_MVIMG_20261018_114209_c01.png",
+  "base_code": "009-1-002-02-1",
+  "thumb_url": "/v1/thumb/009.jpg",
+  "role": [
+   "0",
+   "1"
+  ],
+  "levels": [
+   "A"
+  ],
+  "rights": [
+   "可公开"
+  ],
+  "sources": [
+   "导入",
+   "自采"
+  ],
+  "public_ok": true,
+  "notes": []
+ },
+ "010": {
+  "kuan": "010",
+  "n_images": 2,
+  "n_colorways": 1,
+  "colorways": [
+   "1"
+  ],
+  "places": [
+   "鼓浪屿·安海路（门牌待定）"
+  ],
+  "codes": [
+   "010-1-003-01-1"
+  ],
+  "file": "0007_MVIMG_20261018_114631_c00.png",
+  "base_code": "010-1-003-01-1",
+  "thumb_url": "/v1/thumb/010.jpg",
+  "role": [
+   "1"
+  ],
+  "levels": [
+   "A"
+  ],
+  "rights": [],
+  "sources": [
+   "自采"
+  ],
+  "public_ok": true,
+  "notes": []
+ },
+ "011": {
+  "kuan": "011",
+  "n_images": 2,
+  "n_colorways": 1,
+  "colorways": [
+   "1"
+  ],
+  "places": [
+   "鼓浪屿·安海路（门牌待定）"
+  ],
+  "codes": [
+   "011-1-003-01-1"
+  ],
+  "file": "0008_MVIMG_20261018_114638_c00.png",
+  "base_code": "011-1-003-01-1",
+  "thumb_url": "/v1/thumb/011.jpg",
+  "role": [
+   "1"
+  ],
+  "levels": [
+   "A"
+  ],
+  "rights": [],
+  "sources": [
+   "自采"
+  ],
+  "public_ok": true,
+  "notes": []
+ },
+ "012": {
+  "kuan": "012",
+  "n_images": 2,
+  "n_colorways": 1,
+  "colorways": [
+   "1"
+  ],
+  "places": [
+   "鼓浪屿·安海路（门牌待定）"
+  ],
+  "codes": [
+   "012-1-003-01-1"
+  ],
+  "file": "0009_MVIMG_20261018_114644_c00.png",
+  "base_code": "012-1-003-01-1",
+  "thumb_url": "/v1/thumb/012.jpg",
+  "role": [
+   "1"
+  ],
+  "levels": [
+   "A"
+  ],
+  "rights": [],
+  "sources": [
+   "自采"
+  ],
+  "public_ok": true,
+  "notes": []
+ },
+ "013": {
+  "kuan": "013",
+  "n_images": 2,
+  "n_colorways": 1,
+  "colorways": [
+   "1"
+  ],
+  "places": [
+   "鼓浪屿·安海路（门牌待定）"
+  ],
+  "codes": [
+   "013-1-003-01-1"
+  ],
+  "file": "0010_MVIMG_20261018_114709_c03.png",
+  "base_code": "013-1-003-01-1",
+  "thumb_url": "/v1/thumb/013.jpg",
+  "role": [
+   "1"
+  ],
+  "levels": [
+   "A"
+  ],
+  "rights": [],
+  "sources": [
+   "自采"
+  ],
+  "public_ok": true,
+  "notes": []
+ },
+ "014": {
+  "kuan": "014",
+  "n_images": 2,
+  "n_colorways": 1,
+  "colorways": [
+   "1"
+  ],
+  "places": [
+   "鼓浪屿·安海路（门牌待定）"
+  ],
+  "codes": [
+   "014-1-003-01-1"
+  ],
+  "file": "0011_MVIMG_20261018_114724_c00.png",
+  "base_code": "014-1-003-01-1",
+  "thumb_url": "/v1/thumb/014.jpg",
+  "role": [
+   "1"
+  ],
+  "levels": [
+   "A"
+  ],
+  "rights": [],
+  "sources": [
+   "自采"
+  ],
+  "public_ok": true,
+  "notes": []
+ },
+ "015": {
+  "kuan": "015",
+  "n_images": 2,
+  "n_colorways": 1,
+  "colorways": [
+   "1"
+  ],
+  "places": [
+   "鼓浪屿·安海路（门牌待定）"
+  ],
+  "codes": [
+   "015-1-003-01-1"
+  ],
+  "file": "0012_MVIMG_20261018_114737_c00.png",
+  "base_code": "015-1-003-01-1",
+  "thumb_url": "/v1/thumb/015.jpg",
+  "role": [
+   "1"
+  ],
+  "levels": [
+   "A"
+  ],
+  "rights": [],
+  "sources": [
+   "自采"
+  ],
+  "public_ok": true,
+  "notes": []
+ },
+ "016": {
+  "kuan": "016",
+  "n_images": 2,
+  "n_colorways": 1,
+  "colorways": [
+   "1"
+  ],
+  "places": [
+   "鼓浪屿·安海路（门牌待定）"
+  ],
+  "codes": [
+   "016-1-003-01-1"
+  ],
+  "file": "0013_MVIMG_20261018_114744_c00.png",
+  "base_code": "016-1-003-01-1",
+  "thumb_url": "/v1/thumb/016.jpg",
+  "role": [
+   "1"
+  ],
+  "levels": [
+   "A"
+  ],
+  "rights": [],
+  "sources": [
+   "自采"
+  ],
+  "public_ok": true,
+  "notes": []
+ },
+ "017": {
+  "kuan": "017",
+  "n_images": 2,
+  "n_colorways": 1,
+  "colorways": [
+   "1"
+  ],
+  "places": [
+   "鼓浪屿·安海路（门牌待定）"
+  ],
+  "codes": [
+   "017-1-003-01-1"
+  ],
+  "file": "0014_MVIMG_20261018_114756_c01.png",
+  "base_code": "017-1-003-01-1",
+  "thumb_url": "/v1/thumb/017.jpg",
+  "role": [
+   "1"
+  ],
+  "levels": [
+   "A"
+  ],
+  "rights": [],
+  "sources": [
+   "自采"
+  ],
+  "public_ok": true,
+  "notes": []
+ },
+ "018": {
+  "kuan": "018",
+  "n_images": 2,
+  "n_colorways": 1,
+  "colorways": [
+   "1"
+  ],
+  "places": [
+   "鼓浪屿·安海路（门牌待定）"
+  ],
+  "codes": [
+   "018-1-003-01-1"
+  ],
+  "file": "0015_MVIMG_20261018_114756_c03.png",
+  "base_code": "018-1-003-01-1",
+  "thumb_url": "/v1/thumb/018.jpg",
+  "role": [
+   "1"
+  ],
+  "levels": [
+   "A"
+  ],
+  "rights": [],
+  "sources": [
+   "自采"
+  ],
+  "public_ok": true,
+  "notes": []
+ },
+ "019": {
+  "kuan": "019",
+  "n_images": 2,
+  "n_colorways": 1,
+  "colorways": [
+   "1"
+  ],
+  "places": [
+   "鼓浪屿·杨家园（安海路25号/福州路）"
+  ],
+  "codes": [
+   "019-1-004-01-2"
+  ],
+  "file": "0016_MVIMG_20261018_115658_c00.png",
+  "base_code": "019-1-004-01-2",
+  "thumb_url": "/v1/thumb/019.jpg",
+  "role": [
+   "2"
+  ],
+  "levels": [
+   "A"
+  ],
+  "rights": [],
+  "sources": [
+   "自采"
+  ],
+  "public_ok": true,
+  "notes": []
+ },
+ "022": {
+  "kuan": "022",
+  "n_images": 18,
+  "n_colorways": 1,
+  "colorways": [
+   "1"
+  ],
+  "places": [
+   "鼓浪屿·杨家园（安海路25号/福州路）"
+  ],
+  "codes": [
+   "022-1-004-00-1",
+   "022-1-004-02-1"
+  ],
+  "file": "0025_MVIMG_20261018_115805_c08.png",
+  "base_code": "022-1-004-02-1",
+  "thumb_url": "/v1/thumb/022.jpg",
+  "role": [
+   "1"
+  ],
+  "levels": [
+   "A"
+  ],
+  "rights": [],
+  "sources": [
+   "导入",
+   "自采"
+  ],
+  "public_ok": true,
+  "notes": []
+ },
+ "024": {
+  "kuan": "024",
+  "n_images": 2,
+  "n_colorways": 1,
+  "colorways": [
+   "1"
+  ],
+  "places": [
+   "鼓浪屿·福建路·警察署旁"
+  ],
+  "codes": [
+   "024-1-006-01-1"
+  ],
+  "file": "0026_MVIMG_20261018_135319_c00.png",
+  "base_code": "024-1-006-01-1",
+  "thumb_url": "/v1/thumb/024.jpg",
+  "role": [
+   "1"
+  ],
+  "levels": [
+   "A"
+  ],
+  "rights": [],
+  "sources": [
+   "自采"
+  ],
+  "public_ok": true,
+  "notes": []
+ },
+ "025": {
+  "kuan": "025",
+  "n_images": 51,
+  "n_colorways": 1,
+  "colorways": [
+   "1"
+  ],
+  "places": [
+   "鼓浪屿·福建路·海天堂构"
+  ],
+  "codes": [
+   "025-1-000-00-0",
+   "025-1-000-00-1",
+   "025-1-007-01-1"
+  ],
+  "file": "0032_MVIMG_20261018_140423_c01.png",
+  "base_code": "025-1-007-01-1",
+  "thumb_url": "/v1/thumb/025.jpg",
+  "role": [
+   "0",
+   "1"
+  ],
+  "levels": [
+   "A"
+  ],
+  "rights": [],
+  "sources": [
+   "导入",
+   "自采"
+  ],
+  "public_ok": true,
+  "notes": []
+ },
+ "026": {
+  "kuan": "026",
+  "n_images": 6,
+  "n_colorways": 1,
+  "colorways": [
+   "1"
+  ],
+  "places": [
+   "鼓浪屿·福建路·海天堂构"
+  ],
+  "codes": [
+   "026-1-007-02-1"
+  ],
+  "file": "0041_MVIMG_20261018_143714_c01.png",
+  "base_code": "026-1-007-02-1",
+  "thumb_url": "/v1/thumb/026.jpg",
+  "role": [
+   "1"
+  ],
+  "levels": [
+   "A"
+  ],
+  "rights": [],
+  "sources": [
+   "导入",
+   "自采"
+  ],
+  "public_ok": true,
+  "notes": []
+ },
+ "027": {
+  "kuan": "027",
+  "n_images": 6,
+  "n_colorways": 2,
+  "colorways": [
+   "1",
+   "2"
+  ],
+  "places": [
+   "鼓浪屿·福建路·海天堂构",
+   "厦门·新华书店（地址待核）"
+  ],
+  "codes": [
+   "027-1-007-03-1",
+   "027-1-008-01-1",
+   "027-2-008-01-1"
+  ],
+  "file": "0048_MVIMG_20261018_130906.png",
+  "base_code": "027-1-008-01-1",
+  "thumb_url": "/v1/thumb/027.jpg",
+  "role": [
+   "1"
+  ],
+  "levels": [
+   "A"
+  ],
+  "rights": [],
+  "sources": [
+   "导入",
+   "自采"
+  ],
+  "public_ok": true,
+  "notes": []
+ },
+ "028": {
+  "kuan": "028",
+  "n_images": 6,
+  "n_colorways": 1,
+  "colorways": [
+   "1"
+  ],
+  "places": [
+   "鼓浪屿·福建路·海天堂构"
+  ],
+  "codes": [
+   "028-1-000-00-1",
+   "028-1-000-00-2",
+   "028-1-007-01-2"
+  ],
+  "file": "0034_MVIMG_20261018_143621_c00.png",
+  "base_code": "028-1-007-01-2",
+  "thumb_url": "/v1/thumb/028.jpg",
+  "role": [
+   "1",
+   "2"
+  ],
+  "levels": [
+   "A"
+  ],
+  "rights": [],
+  "sources": [
+   "导入",
+   "自采"
+  ],
+  "public_ok": true,
+  "notes": []
+ },
+ "029": {
+  "kuan": "029",
+  "n_images": 10,
+  "n_colorways": 2,
+  "colorways": [
+   "1",
+   "2"
+  ],
+  "places": [
+   "鼓浪屿·福建路·海天堂构",
+   "晋江安海·灵水·灵霞南路52号 吴垂鋀大厝",
+   "厦门（来源声称）"
+  ],
+  "codes": [
+   "029-1-007-01-3",
+   "029-1-102-00-1",
+   "029-2-016-01-1"
+  ],
+  "file": "0038_MVIMG_20261018_143643_c01.png",
+  "base_code": "029-1-007-01-3",
+  "thumb_url": "/v1/thumb/029.jpg",
+  "role": [
+   "1",
+   "3"
+  ],
+  "levels": [
+   "A",
+   "B"
+  ],
+  "rights": [
+   "仅内部"
+  ],
+  "sources": [
+   "外部参照",
+   "导入",
+   "自采"
+  ],
+  "public_ok": true,
+  "notes": []
+ },
+ "030": {
+  "kuan": "030",
+  "n_images": 2,
+  "n_colorways": 1,
+  "colorways": [
+   "1"
+  ],
+  "places": [
+   "鼓浪屿·福建路·海天堂构"
+  ],
+  "codes": [
+   "030-1-007-02-2"
+  ],
+  "file": "0040_MVIMG_20261018_143714_c00.png",
+  "base_code": "030-1-007-02-2",
+  "thumb_url": "/v1/thumb/030.jpg",
+  "role": [
+   "2"
+  ],
+  "levels": [
+   "A"
+  ],
+  "rights": [],
+  "sources": [
+   "自采"
+  ],
+  "public_ok": true,
+  "notes": []
+ },
+ "031": {
+  "kuan": "031",
+  "n_images": 10,
+  "n_colorways": 3,
+  "colorways": [
+   "1",
+   "2",
+   "3"
+  ],
+  "places": [
+   "厦门·新华书店（地址待核）",
+   "陈慈黉故居（来源声称）"
+  ],
+  "codes": [
+   "031-1-008-01-1",
+   "031-2-104-00-1",
+   "031-3-000-00-1"
+  ],
+  "file": "0045_MVIMG_20261018_130706_cell0.png",
+  "base_code": "031-1-008-01-1",
+  "thumb_url": "/v1/thumb/031.jpg",
+  "role": [
+   "1"
+  ],
+  "levels": [
+   "A",
+   "B"
+  ],
+  "rights": [
+   "仅内部"
+  ],
+  "sources": [
+   "外部参照",
+   "导入",
+   "自采"
+  ],
+  "public_ok": true,
+  "notes": []
+ },
+ "032": {
+  "kuan": "032",
+  "n_images": 4,
+  "n_colorways": 1,
+  "colorways": [
+   "1"
+  ],
+  "places": [
+   "厦门·新华书店（地址待核）",
+   "陈慈黉故居（来源声称）"
+  ],
+  "codes": [
+   "032-1-008-01-1",
+   "032-1-104-00-1"
+  ],
+  "file": "0043_IMG_20261018_130836.png",
+  "base_code": "032-1-008-01-1",
+  "thumb_url": "/v1/thumb/032.jpg",
+  "role": [
+   "1"
+  ],
+  "levels": [
+   "A",
+   "B"
+  ],
+  "rights": [
+   "仅内部"
+  ],
+  "sources": [
+   "外部参照",
+   "导入",
+   "自采"
+  ],
+  "public_ok": true,
+  "notes": []
+ },
+ "033": {
+  "kuan": "033",
+  "n_images": 8,
+  "n_colorways": 1,
+  "colorways": [
+   "1"
+  ],
+  "places": [
+   "厦门·新华书店（地址待核）"
+  ],
+  "codes": [
+   "033-1-000-00-1",
+   "033-1-008-01-1"
+  ],
+  "file": "0046_MVIMG_20261018_130706_cell1.png",
+  "base_code": "033-1-008-01-1",
+  "thumb_url": "/v1/thumb/033.jpg",
+  "role": [
+   "1"
+  ],
+  "levels": [
+   "A"
+  ],
+  "rights": [],
+  "sources": [
+   "导入",
+   "自采"
+  ],
+  "public_ok": true,
+  "notes": []
+ },
+ "034": {
+  "kuan": "034",
+  "n_images": 2,
+  "n_colorways": 1,
+  "colorways": [
+   "1"
+  ],
+  "places": [
+   "厦门·新华书店（地址待核）"
+  ],
+  "codes": [
+   "034-1-008-01-1"
+  ],
+  "file": "0047_MVIMG_20261018_130744.png",
+  "base_code": "034-1-008-01-1",
+  "thumb_url": "/v1/thumb/034.jpg",
+  "role": [
+   "1"
+  ],
+  "levels": [
+   "A"
+  ],
+  "rights": [],
+  "sources": [
+   "自采"
+  ],
+  "public_ok": true,
+  "notes": []
+ },
+ "038": {
+  "kuan": "038",
+  "n_images": 2,
+  "n_colorways": 1,
+  "colorways": [
+   "1"
+  ],
+  "places": [
+   "晋江·五店市·喜园"
+  ],
+  "codes": [
+   "038-1-009-00-1"
+  ],
+  "file": "0049_clean_10_jpg.png",
+  "base_code": "038-1-009-00-1",
+  "thumb_url": "/v1/thumb/038.jpg",
+  "role": [
+   "1"
+  ],
+  "levels": [
+   "A"
+  ],
+  "rights": [],
+  "sources": [
+   "自采"
+  ],
+  "public_ok": true,
+  "notes": []
+ },
+ "039": {
+  "kuan": "039",
+  "n_images": 4,
+  "n_colorways": 1,
+  "colorways": [
+   "1"
+  ],
+  "places": [
+   "晋江·五店市·簪上头",
+   "泉州（来源声称）"
+  ],
+  "codes": [
+   "039-1-010-00-2",
+   "039-1-101-00-2"
+  ],
+  "file": "0050_clean_01_jpg.png",
+  "base_code": "039-1-010-00-2",
+  "thumb_url": "/v1/thumb/039.jpg",
+  "role": [
+   "2"
+  ],
+  "levels": [
+   "A",
+   "B"
+  ],
+  "rights": [
+   "仅内部"
+  ],
+  "sources": [
+   "外部参照",
+   "导入",
+   "自采"
+  ],
+  "public_ok": true,
+  "notes": []
+ },
+ "040": {
+  "kuan": "040",
+  "n_images": 8,
+  "n_colorways": 1,
+  "colorways": [
+   "1"
+  ],
+  "places": [
+   "晋江·五店市·簪上头",
+   "泉州（来源声称）"
+  ],
+  "codes": [
+   "040-1-010-00-1",
+   "040-1-101-00-1"
+  ],
+  "file": "0051_clean_02_jpg.png",
+  "base_code": "040-1-010-00-1",
+  "thumb_url": "/v1/thumb/040.jpg",
+  "role": [
+   "1"
+  ],
+  "levels": [
+   "A",
+   "B"
+  ],
+  "rights": [
+   "仅内部"
+  ],
+  "sources": [
+   "外部参照",
+   "导入",
+   "自采"
+  ],
+  "public_ok": true,
+  "notes": []
+ },
+ "041": {
+  "kuan": "041",
+  "n_images": 12,
+  "n_colorways": 3,
+  "colorways": [
+   "1",
+   "2",
+   "3"
+  ],
+  "places": [
+   "晋江·五店市·簪上头",
+   "中山路（来源声称）",
+   "陈慈黉故居（来源声称）"
+  ],
+  "codes": [
+   "041-1-010-00-1",
+   "041-1-103-00-1",
+   "041-1-900-00-1",
+   "041-2-104-00-1",
+   "041-3-000-00-1"
+  ],
+  "file": "0052_clean_03_jpg.png",
+  "base_code": "041-1-010-00-1",
+  "thumb_url": "/v1/thumb/041.jpg",
+  "role": [
+   "1"
+  ],
+  "levels": [
+   "A",
+   "B"
+  ],
+  "rights": [
+   "仅内部"
+  ],
+  "sources": [
+   "外部参照",
+   "导入",
+   "自采"
+  ],
+  "public_ok": true,
+  "notes": []
+ },
+ "042": {
+  "kuan": "042",
+  "n_images": 2,
+  "n_colorways": 1,
+  "colorways": [
+   "1"
+  ],
+  "places": [
+   "晋江·埔顶路33 1966番仔楼"
+  ],
+  "codes": [
+   "042-1-011-00-1"
+  ],
+  "file": "0053_1071_poly.png",
+  "base_code": "042-1-011-00-1",
+  "thumb_url": "/v1/thumb/042.jpg",
+  "role": [
+   "1"
+  ],
+  "levels": [
+   "A"
+  ],
+  "rights": [],
+  "sources": [
+   "自采"
+  ],
+  "public_ok": true,
+  "notes": []
+ },
+ "043": {
+  "kuan": "043",
+  "n_images": 2,
+  "n_colorways": 1,
+  "colorways": [
+   "1"
+  ],
+  "places": [
+   "晋江东石·古檗山庄·景庵"
+  ],
+  "codes": [
+   "043-1-012-01-2"
+  ],
+  "file": "0054_gubo_823_band.png",
+  "base_code": "043-1-012-01-2",
+  "thumb_url": "/v1/thumb/043.jpg",
+  "role": [
+   "2"
+  ],
+  "levels": [
+   "A"
+  ],
+  "rights": [],
+  "sources": [
+   "自采"
+  ],
+  "public_ok": true,
+  "notes": []
+ },
+ "044": {
+  "kuan": "044",
+  "n_images": 2,
+  "n_colorways": 1,
+  "colorways": [
+   "1"
+  ],
+  "places": [
+   "晋江东石·古檗山庄·景庵"
+  ],
+  "codes": [
+   "044-1-012-01-1"
+  ],
+  "file": "0055_gubo_827_tile.png",
+  "base_code": "044-1-012-01-1",
+  "thumb_url": "/v1/thumb/044.jpg",
+  "role": [
+   "1"
+  ],
+  "levels": [
+   "A"
+  ],
+  "rights": [],
+  "sources": [
+   "自采"
+  ],
+  "public_ok": true,
+  "notes": []
+ },
+ "045": {
+  "kuan": "045",
+  "n_images": 2,
+  "n_colorways": 1,
+  "colorways": [
+   "1"
+  ],
+  "places": [
+   "晋江·梧林古村落·华侨书屋"
+  ],
+  "codes": [
+   "045-1-013-01-1"
+  ],
+  "file": "0056_wulin_836_whole.png",
+  "base_code": "045-1-013-01-1",
+  "thumb_url": "/v1/thumb/045.jpg",
+  "role": [
+   "1"
+  ],
+  "levels": [
+   "A"
+  ],
+  "rights": [],
+  "sources": [
+   "自采"
+  ],
+  "public_ok": true,
+  "notes": []
+ },
+ "046": {
+  "kuan": "046",
+  "n_images": 2,
+  "n_colorways": 1,
+  "colorways": [
+   "1"
+  ],
+  "places": [
+   "南安水头·侨鲤小院旁番仔楼（程边村中南小区91号）"
+  ],
+  "codes": [
+   "046-1-014-01-1"
+  ],
+  "file": "0057_421_vlm_jpg.png",
+  "base_code": "046-1-014-01-1",
+  "thumb_url": "/v1/thumb/046.jpg",
+  "role": [
+   "1"
+  ],
+  "levels": [
+   "A"
+  ],
+  "rights": [],
+  "sources": [
+   "自采"
+  ],
+  "public_ok": true,
+  "notes": []
+ },
+ "047": {
+  "kuan": "047",
+  "n_images": 2,
+  "n_colorways": 1,
+  "colorways": [
+   "1"
+  ],
+  "places": [
+   "南安水头·侨鲤小院旁番仔楼（程边村中南小区91号）"
+  ],
+  "codes": [
+   "047-1-014-01-2"
+  ],
+  "file": "0058_shuitou_839_frame.png",
+  "base_code": "047-1-014-01-2",
+  "thumb_url": "/v1/thumb/047.jpg",
+  "role": [
+   "2"
+  ],
+  "levels": [
+   "A"
+  ],
+  "rights": [],
+  "sources": [
+   "自采"
+  ],
+  "public_ok": true,
+  "notes": []
+ },
+ "048": {
+  "kuan": "048",
+  "n_images": 4,
+  "n_colorways": 1,
+  "colorways": [
+   "1"
+  ],
+  "places": [
+   "晋江安海·灵水·埔顶路30 废弃古宅"
+  ],
+  "codes": [
+   "048-1-015-01-1"
+  ],
+  "file": "0060_1116_vlm_jpg.png",
+  "base_code": "048-1-015-01-1",
+  "thumb_url": "/v1/thumb/048.jpg",
+  "role": [
+   "1"
+  ],
+  "levels": [
+   "A"
+  ],
+  "rights": [],
+  "sources": [
+   "导入",
+   "自采"
+  ],
+  "public_ok": true,
+  "notes": []
+ },
+ "049": {
+  "kuan": "049",
+  "n_images": 2,
+  "n_colorways": 1,
+  "colorways": [
+   "1"
+  ],
+  "places": [
+   "晋江安海·灵水·埔顶路30 废弃古宅"
+  ],
+  "codes": [
+   "049-1-015-01-1"
+  ],
+  "file": "0061_1120_vlm_jpg.png",
+  "base_code": "049-1-015-01-1",
+  "thumb_url": "/v1/thumb/049.jpg",
+  "role": [
+   "1"
+  ],
+  "levels": [
+   "A"
+  ],
+  "rights": [],
+  "sources": [
+   "自采"
+  ],
+  "public_ok": true,
+  "notes": []
+ },
+ "051": {
+  "kuan": "051",
+  "n_images": 10,
+  "n_colorways": 3,
+  "colorways": [
+   "1",
+   "2",
+   "4"
+  ],
+  "places": [
+   "晋江安海·灵水·灵霞南路52号 吴垂鋀大厝",
+   "泉州（来源声称）"
+  ],
+  "codes": [
+   "051-1-016-01-1",
+   "051-2-101-00-1",
+   "051-2-900-00-1",
+   "051-4-900-00-1"
+  ],
+  "file": "0063_1092_vlm_jpg.png",
+  "base_code": "051-1-016-01-1",
+  "thumb_url": "/v1/thumb/051.jpg",
+  "role": [
+   "1"
+  ],
+  "levels": [
+   "A",
+   "B"
+  ],
+  "rights": [
+   "仅内部"
+  ],
+  "sources": [
+   "外部参照",
+   "导入",
+   "自采"
+  ],
+  "public_ok": true,
+  "notes": []
+ },
+ "052": {
+  "kuan": "052",
+  "n_images": 4,
+  "n_colorways": 1,
+  "colorways": [
+   "1"
+  ],
+  "places": [
+   "晋江安海·灵水·灵霞南路52号 吴垂鋀大厝",
+   "中山路（来源声称）"
+  ],
+  "codes": [
+   "052-1-016-01-1",
+   "052-1-103-00-0"
+  ],
+  "file": "0064_lingshui_1099_frame.png",
+  "base_code": "052-1-016-01-1",
+  "thumb_url": "/v1/thumb/052.jpg",
+  "role": [
+   "0",
+   "1"
+  ],
+  "levels": [
+   "A",
+   "B"
+  ],
+  "rights": [
+   "仅内部"
+  ],
+  "sources": [
+   "外部参照",
+   "导入",
+   "自采"
+  ],
+  "public_ok": true,
+  "notes": []
+ },
+ "053": {
+  "kuan": "053",
+  "n_images": 8,
+  "n_colorways": 4,
+  "colorways": [
+   "1",
+   "2",
+   "3",
+   "4"
+  ],
+  "places": [
+   "晋江金井·塘东村中西区82号"
+  ],
+  "codes": [
+   "053-1-017-01-1",
+   "053-2-017-01-1",
+   "053-3-017-01-1",
+   "053-4-017-01-1"
+  ],
+  "file": "0068_32_1147_1_vlm.png",
+  "base_code": "053-4-017-01-1",
+  "thumb_url": "/v1/thumb/053.jpg",
+  "role": [
+   "1"
+  ],
+  "levels": [
+   "A"
+  ],
+  "rights": [],
+  "sources": [
+   "自采"
+  ],
+  "public_ok": true,
+  "notes": []
+ },
+ "057": {
+  "kuan": "057",
+  "n_images": 2,
+  "n_colorways": 1,
+  "colorways": [
+   "1"
+  ],
+  "places": [
+   "晋江金井·塘东村中西区82号"
+  ],
+  "codes": [
+   "057-1-017-01-2"
+  ],
+  "file": "0069_35_1153_1_vlm.png",
+  "base_code": "057-1-017-01-2",
+  "thumb_url": "/v1/thumb/057.jpg",
+  "role": [
+   "2"
+  ],
+  "levels": [
+   "A"
+  ],
+  "rights": [],
+  "sources": [
+   "自采"
+  ],
+  "public_ok": true,
+  "notes": []
+ },
+ "058": {
+  "kuan": "058",
+  "n_images": 2,
+  "n_colorways": 1,
+  "colorways": [
+   "1"
+  ],
+  "places": [
+   "晋江金井·塘东村中西区82号"
+  ],
+  "codes": [
+   "058-1-017-01-1"
+  ],
+  "file": "0070_40_1161_1_vlm.png",
+  "base_code": "058-1-017-01-1",
+  "thumb_url": "/v1/thumb/058.jpg",
+  "role": [
+   "1"
+  ],
+  "levels": [
+   "A"
+  ],
+  "rights": [],
+  "sources": [
+   "自采"
+  ],
+  "public_ok": true,
+  "notes": []
+ },
+ "059": {
+  "kuan": "059",
+  "n_images": 2,
+  "n_colorways": 1,
+  "colorways": [
+   "1"
+  ],
+  "places": [
+   "晋江金井·塘东村中西区95号"
+  ],
+  "codes": [
+   "059-1-018-01-2"
+  ],
+  "file": "0071_jinjing_01_frame.png",
+  "base_code": "059-1-018-01-2",
+  "thumb_url": "/v1/thumb/059.jpg",
+  "role": [
+   "2"
+  ],
+  "levels": [
+   "A"
+  ],
+  "rights": [],
+  "sources": [
+   "自采"
+  ],
+  "public_ok": true,
+  "notes": []
+ },
+ "060": {
+  "kuan": "060",
+  "n_images": 5,
+  "n_colorways": 2,
+  "colorways": [
+   "1",
+   "2"
+  ],
+  "places": [
+   "晋江金井·塘东村中西区95号"
+  ],
+  "codes": [
+   "060-1-018-01-1",
+   "060-2-000-00-1"
+  ],
+  "file": "0072_jinjing_02_frame.png",
+  "base_code": "060-1-018-01-1",
+  "thumb_url": "/v1/thumb/060.jpg",
+  "role": [
+   "1"
+  ],
+  "levels": [
+   "A"
+  ],
+  "rights": [],
+  "sources": [
+   "导入",
+   "自采"
+  ],
+  "public_ok": true,
+  "notes": []
+ },
+ "061": {
+  "kuan": "061",
+  "n_images": 2,
+  "n_colorways": 1,
+  "colorways": [
+   "1"
+  ],
+  "places": [
+   "晋江金井·塘东村中西区95号"
+  ],
+  "codes": [
+   "061-1-018-01-2"
+  ],
+  "file": "0073_jinjing_03_frame.png",
+  "base_code": "061-1-018-01-2",
+  "thumb_url": "/v1/thumb/061.jpg",
+  "role": [
+   "2"
+  ],
+  "levels": [
+   "A"
+  ],
+  "rights": [],
+  "sources": [
+   "自采"
+  ],
+  "public_ok": true,
+  "notes": []
+ },
+ "062": {
+  "kuan": "062",
+  "n_images": 2,
+  "n_colorways": 1,
+  "colorways": [
+   "1"
+  ],
+  "places": [
+   "晋江陈埭·紫峰里东升楼（现址：永和镇坂头村）"
+  ],
+  "codes": [
+   "062-1-019-01-1"
+  ],
+  "file": "0074_190512_vlm_jpg.png",
+  "base_code": "062-1-019-01-1",
+  "thumb_url": "/v1/thumb/062.jpg",
+  "role": [
+   "1"
+  ],
+  "levels": [
+   "A"
+  ],
+  "rights": [],
+  "sources": [
+   "自采"
+  ],
+  "public_ok": true,
+  "notes": []
+ },
+ "063": {
+  "kuan": "063",
+  "n_images": 2,
+  "n_colorways": 1,
+  "colorways": [
+   "1"
+  ],
+  "places": [
+   "晋江陈埭·紫峰里东升楼（现址：永和镇坂头村）"
+  ],
+  "codes": [
+   "063-1-019-01-2"
+  ],
+  "file": "0075_chendai20_vlm_jpg.png",
+  "base_code": "063-1-019-01-2",
+  "thumb_url": "/v1/thumb/063.jpg",
+  "role": [
+   "2"
+  ],
+  "levels": [
+   "A"
+  ],
+  "rights": [],
+  "sources": [
+   "自采"
+  ],
+  "public_ok": true,
+  "notes": []
+ },
+ "108": {
+  "kuan": "108",
+  "n_images": 4,
+  "n_colorways": 1,
+  "colorways": [
+   "1"
+  ],
+  "places": [
+   "晋江金井·塘东村中西区95号",
+   "中山路（来源声称）"
+  ],
+  "codes": [
+   "108-1-018-00-0",
+   "108-1-103-00-1"
+  ],
+  "file": "0203_微信图片_2026-11-05_191250_859_quad.png",
+  "base_code": "108-1-018-00-0",
+  "thumb_url": "/v1/thumb/108.jpg",
+  "role": [
+   "0",
+   "1"
+  ],
+  "levels": [
+   "A",
+   "B"
+  ],
+  "rights": [
+   "仅内部",
+   "可公开"
+  ],
+  "sources": [
+   "外部参照",
+   "导入",
+   "自采"
+  ],
+  "public_ok": true,
+  "notes": []
+ },
+ "171": {
+  "kuan": "171",
+  "n_images": 2,
+  "n_colorways": 1,
+  "colorways": [
+   "1"
+  ],
+  "places": [
+   "晋江金井·塘东村中西区82号"
+  ],
+  "codes": [
+   "171-1-017-00-0"
+  ],
+  "file": "0205_微信图片_20261116235538_1157_1_quad.png",
+  "base_code": "171-1-017-00-0",
+  "thumb_url": "/v1/thumb/171.jpg",
+  "role": [
+   "0"
+  ],
+  "levels": [
+   "A"
+  ],
+  "rights": [
+   "可公开"
+  ],
+  "sources": [
+   "自采"
+  ],
+  "public_ok": true,
+  "notes": []
+ }
+}

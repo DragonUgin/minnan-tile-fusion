@@ -1,0 +1,452 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<title>清洗层 · 逐步检查</title>
+<style>
+  :root { --bg:#f6f6f3; --card:#fff; --line:#ddd; --ink:#222; --muted:#777;
+          --green:#2e8b57; --yellow:#c9a227; --red:#c0392b; --purple:#6b4fa0; }
+  * { box-sizing:border-box; }
+  body { margin:0; font-family:"Microsoft YaHei",system-ui,sans-serif; background:var(--bg); color:var(--ink); }
+  header { padding:12px 18px; background:#1f2937; color:#fff; display:flex; gap:16px; align-items:center; }
+  header h1 { font-size:16px; margin:0; font-weight:600; }
+  header .hint { font-size:12px; color:#cbd5e1; }
+  #drop { margin:18px; padding:28px; border:2px dashed #9aa4b2; border-radius:12px;
+          text-align:center; background:#fff; cursor:pointer; }
+  #drop.over { border-color:var(--purple); background:#f3efff; }
+  #drop b { color:var(--purple); }
+  .toolbar { display:flex; gap:10px; align-items:center; margin:0 18px 12px; flex-wrap:wrap; }
+  .toolbar select, .toolbar button { padding:7px 10px; border:1px solid var(--line); border-radius:8px; background:#fff; }
+  .toolbar button.primary { background:var(--purple); color:#fff; border-color:var(--purple); }
+  .wrap { display:grid; grid-template-columns:230px 1fr 330px; gap:12px; margin:0 18px 24px; }
+  .card { background:var(--card); border:1px solid var(--line); border-radius:12px; padding:10px; }
+  .card h3 { margin:4px 0 10px; font-size:13px; color:var(--muted); font-weight:600; }
+  #steps { list-style:none; margin:0; padding:0; }
+  #steps li { padding:8px; border-radius:8px; cursor:pointer; font-size:13px; margin-bottom:4px; }
+  #steps li.active { background:#efe9ff; color:var(--purple); font-weight:600; }
+  #steps li.err { color:var(--red); }
+  #canvasWrap { position:relative; overflow:hidden; background:#111; border-radius:10px; min-height:300px; }
+  #base { display:block; width:100%; height:auto; }
+  #overlay { position:absolute; inset:0; width:100%; height:100%; }
+  #overlay polygon { vector-effect:non-scaling-stroke; }
+  #metrics { font-size:12px; line-height:1.6; white-space:pre-wrap; word-break:break-word; }
+  #reps { display:grid; grid-template-columns:1fr 1fr; gap:8px; }
+  #reps img { width:100%; border:1px solid var(--line); border-radius:6px; }
+  .legend { display:flex; gap:12px; font-size:12px; color:var(--muted); margin-top:8px; flex-wrap:wrap; }
+  .dot { display:inline-block; width:10px; height:10px; border-radius:50%; margin-right:4px; }
+  #raw { font-family:Consolas,monospace; font-size:11px; max-height:220px; overflow:auto; background:#fafafa; padding:8px; border-radius:6px; }
+  .toggles { display:flex; gap:10px; flex-wrap:wrap; font-size:12px; margin-bottom:8px; }
+</style>
+</head>
+<body>
+<header>
+  <h1>清洗层 · 逐步检查</h1>
+  <span class="hint">拖入一张图，逐步看：缝 → 格网 → 格子/切边 → 分组 → 代表</span>
+</header>
+
+<div id="drop">
+  把图片拖到这里，或 <b>点击选择</b><br>
+  <span class="hint">只看原图，不使用任何人工标注/真值</span>
+</div>
+
+<div class="toolbar">
+  <label>分支：
+    <select id="branch">
+      <option value="wall">墙面/地面自动（/v1/wall）</option>
+      <option value="region">粗区域（/v1/region）</option>
+      <option value="precrop">整图是一块砖（/v1/precrop）</option>
+    </select>
+  </label>
+  <label>pad <input id="pad" type="number" min="0" max="0.2" step="0.01" value="0" style="width:64px"> </label>
+  <span id="regionBox" style="display:none">
+    region
+    <input id="rx0" type="number" placeholder="x0" style="width:70px">
+    <input id="ry0" type="number" placeholder="y0" style="width:70px">
+    <input id="rx1" type="number" placeholder="x1" style="width:70px">
+    <input id="ry1" type="number" placeholder="y1" style="width:70px">
+  </span>
+  <button id="run" class="primary" disabled>开始检查</button>
+  <span id="status" class="hint"></span>
+</div>
+
+<div class="wrap">
+  <div class="card">
+    <h3>步骤</h3>
+    <ul id="steps">
+      <li data-step="input">1. 输入</li>
+      <li data-step="vlm">2. VLM 分类 / seeds</li>
+      <li data-step="lines">3. 缝 / 格网</li>
+      <li data-step="cells">4. 格子 + 切边</li>
+      <li data-step="groups">5. 分组</li>
+      <li data-step="reps">6. 代表</li>
+      <li data-step="raw">7. 原始 JSON</li>
+    </ul>
+    <div class="legend">
+      <span><i class="dot" style="background:var(--green)"></i>complete</span>
+      <span><i class="dot" style="background:var(--yellow)"></i>over_margin</span>
+      <span><i class="dot" style="background:var(--red)"></i>reject</span>
+      <span><i class="dot" style="background:var(--purple)"></i>代表</span>
+    </div>
+  </div>
+
+  <div class="card">
+    <div class="toggles">
+      <label><input type="checkbox" id="tSeeds" checked> seeds</label>
+      <label><input type="checkbox" id="tCells" checked> 格子</label>
+      <label><input type="checkbox" id="tReps" checked> 代表</label>
+      <label><input type="checkbox" id="tLines" checked> 格网线</label>
+    </div>
+    <div id="canvasWrap">
+      <img id="base" alt="input">
+      <svg id="overlay" preserveAspectRatio="none"></svg>
+    </div>
+    <div class="hint" id="hover" style="margin-top:8px">悬停格子看 cut 指标</div>
+  </div>
+
+  <div class="card">
+    <h3>指标</h3>
+    <div id="metrics">尚未运行</div>
+    <h3 style="margin-top:14px">代表</h3>
+    <div id="reps"></div>
+    <h3 style="margin-top:14px">人工判定</h3>
+    <div id="decision" class="hint">点一个格子</div>
+    <div style="display:flex; gap:6px; margin:8px 0">
+      <button id="btnAccept">接受</button>
+      <button id="btnReject">拒绝</button>
+      <button id="btnPending">待定</button>
+    </div>
+    <textarea id="note" placeholder="备注（可选）" style="width:100%;height:52px;border:1px solid var(--line);border-radius:6px;padding:6px"></textarea>
+    <div style="margin-top:8px">
+      <button id="btnExport">导出 review.json</button>
+      <span id="decisionCount" class="hint"></span>
+    </div>
+    <h3 style="margin-top:14px">原始 JSON</h3>
+    <div id="raw">—</div>
+  </div>
+</div>
+
+<script>
+const drop = document.getElementById('drop');
+const fileInput = document.createElement('input');
+fileInput.type = 'file'; fileInput.accept = 'image/*';
+let currentFile = null, currentData = null, currentVlm = null, objectUrl = null;
+let selectedCell = null, reviewState = { job: null, image: '', decisions: {} };
+
+drop.onclick = () => fileInput.click();
+fileInput.onchange = () => { if (fileInput.files[0]) setFile(fileInput.files[0]); };
+drop.ondragover = e => { e.preventDefault(); drop.classList.add('over'); };
+drop.ondragleave = () => drop.classList.remove('over');
+drop.ondrop = e => { e.preventDefault(); drop.classList.remove('over');
+  if (e.dataTransfer.files[0]) setFile(e.dataTransfer.files[0]); };
+
+function setFile(f) {
+  currentFile = f;
+  currentVlm = null;
+  reviewState = { job: null, image: f.name, decisions: {} };
+  selectedCell = null;
+  document.getElementById('decision').textContent = '点一个格子';
+  document.getElementById('note').value = '';
+  document.getElementById('decisionCount').textContent = '';
+  if (objectUrl) URL.revokeObjectURL(objectUrl);
+  objectUrl = URL.createObjectURL(f);
+  document.getElementById('base').src = objectUrl;
+  document.getElementById('run').disabled = false;
+  document.getElementById('status').textContent = f.name;
+  document.getElementById('raw').textContent = '—';
+  document.getElementById('reps').innerHTML = '';
+  document.getElementById('metrics').textContent = '待运行';
+  document.getElementById('overlay').innerHTML = '';
+}
+
+document.getElementById('run').onclick = async () => {
+  if (!currentFile) return;
+  const branch = document.getElementById('branch').value;
+  const endpoint = branch === 'wall' ? '/v1/wall'
+                 : branch === 'region' ? '/v1/region' : '/v1/precrop';
+  const form = new FormData();
+  form.append('image', currentFile, currentFile.name);
+  form.append('size', '1024');
+  form.append('pad', document.getElementById('pad').value || '0');
+  if (branch === 'region') {
+    const img = document.getElementById('base');
+    const v = id => document.getElementById(id).value;
+    const x0 = v('rx0') || 0, y0 = v('ry0') || 0;
+    const x1 = v('rx1') || img.naturalWidth, y1 = v('ry1') || img.naturalHeight;
+    form.append('region', `${x0},${y0},${x1},${y1}`);
+  }
+
+  currentVlm = null;
+  document.getElementById('status').textContent = 'VLM 分类/seeds…';
+  try {
+    const vf = new FormData();
+    vf.append('image', currentFile, currentFile.name);
+    const cr = await fetch('/v1/vlm/classify', { method:'POST', body: vf });
+    const cd = await cr.json();
+    if (cr.ok && cd.classify) {
+      currentVlm = { classify: cd.classify, seeds: [] };
+      const sf = new FormData();
+      sf.append('image', currentFile, currentFile.name);
+      sf.append('scene', cd.classify.scene || '');
+      const sr = await fetch('/v1/vlm/seeds', { method:'POST', body: sf });
+      const sd = await sr.json();
+      if (sr.ok) currentVlm.seeds = sd.seeds || [];
+      else currentVlm.seedsError = sd.error || 'seeds failed';
+    } else {
+      currentVlm = { error: cd.error || 'VLM 未配置' };
+    }
+  } catch (e) { currentVlm = { error: String(e) }; }
+
+  document.getElementById('status').textContent = '运行中…';
+  try {
+    const res = await fetch(endpoint, { method:'POST', body: form });
+    const data = await res.json();
+    currentData = data;
+    render(data, res.status);
+  } catch (e) {
+    document.getElementById('status').textContent = '请求失败';
+    document.getElementById('metrics').textContent = String(e);
+  }
+};
+
+document.getElementById('branch').onchange = e => {
+  document.getElementById('regionBox').style.display =
+    e.target.value === 'region' ? '' : 'none';
+};
+
+function cutColor(cut) {
+  const s = cut && cut.status;
+  if (s === 'complete') return getComputedStyle(document.documentElement).getPropertyValue('--green');
+  if (s === 'over_margin') return getComputedStyle(document.documentElement).getPropertyValue('--yellow');
+  if (s && s.startsWith('reject')) return getComputedStyle(document.documentElement).getPropertyValue('--red');
+  return '#888';
+}
+
+function render(data, http) {
+  const svg = document.getElementById('overlay');
+  svg.innerHTML = '';
+  const img = document.getElementById('base');
+  const W = data.width || img.naturalWidth || 1000;
+  const H = data.height || img.naturalHeight || 1000;
+  if (reviewState.job !== data.job) {
+    reviewState.job = data.job;
+    reviewState.decisions = {};
+    selectedCell = null;
+  }
+  svg.setAttribute('viewBox', `0 0 ${W} ${H}`);
+  svg.setAttribute('preserveAspectRatio', 'none');
+
+  const cells = data.cells || [];
+  const reps = data.representatives || [];
+  const lattice = data.lattice || {};
+
+  // lines
+  const gLines = document.createElementNS('http://www.w3.org/2000/svg','g');
+  gLines.id = 'gLines';
+  (lattice.v && lattice.v.lines || []).forEach(x => {
+    gLines.appendChild(line(x,0,x,H,'#c9a227',2));
+  });
+  (lattice.h && lattice.h.lines || []).forEach(y => {
+    gLines.appendChild(line(0,y,W,y,'#c9a227',2));
+  });
+  svg.appendChild(gLines);
+
+  // VLM seeds
+  const gSeeds = document.createElementNS('http://www.w3.org/2000/svg','g');
+  gSeeds.id = 'gSeeds';
+  const seeds = (currentVlm && currentVlm.seeds) || [];
+  seeds.forEach((s, k) => {
+    if (s.bbox) {
+      const b = s.bbox;
+      const rect = document.createElementNS('http://www.w3.org/2000/svg','rect');
+      rect.setAttribute('x', b[0] * W); rect.setAttribute('y', b[1] * H);
+      rect.setAttribute('width', (b[2] - b[0]) * W);
+      rect.setAttribute('height', (b[3] - b[1]) * H);
+      rect.setAttribute('fill', 'none'); rect.setAttribute('stroke', '#e67e22');
+      rect.setAttribute('stroke-width', '3'); rect.setAttribute('stroke-dasharray', '10 6');
+      gSeeds.appendChild(rect);
+    }
+    if (s.center) {
+      const c = document.createElementNS('http://www.w3.org/2000/svg','circle');
+      c.setAttribute('cx', s.center[0] * W); c.setAttribute('cy', s.center[1] * H);
+      c.setAttribute('r', 12); c.setAttribute('fill', '#e67e22');
+      c.setAttribute('fill-opacity', '0.85');
+      gSeeds.appendChild(c);
+      const t = document.createElementNS('http://www.w3.org/2000/svg','text');
+      t.setAttribute('x', s.center[0] * W + 16); t.setAttribute('y', s.center[1] * H - 10);
+      t.setAttribute('fill', '#e67e22'); t.setAttribute('font-size', '28');
+      t.textContent = `#${k + 1}`;
+      gSeeds.appendChild(t);
+    }
+  });
+  svg.appendChild(gSeeds);
+
+  // cells
+  const gCells = document.createElementNS('http://www.w3.org/2000/svg','g');
+  gCells.id = 'gCells';
+  cells.forEach(c => {
+    if (!c.quad) return;
+    const p = document.createElementNS('http://www.w3.org/2000/svg','polygon');
+    p.setAttribute('points', c.quad.map(q => q.join(',')).join(' '));
+    const col = cutColor(c.cut);
+    p.setAttribute('fill', col); p.setAttribute('fill-opacity', '0.16');
+    p.setAttribute('stroke', col); p.setAttribute('stroke-width', '3');
+    p.style.cursor = 'pointer';
+    p.dataset.key = `${c.i},${c.j}`;
+    p.dataset.base = col;
+    p.onmouseenter = () => {
+      document.getElementById('hover').textContent =
+        `i=${c.i} j=${c.j} status=${c.cut?.status || '-'} ` +
+        `in=${c.cut?.inward_cut ?? '-'} out=${c.cut?.outward_margin ?? '-'} ` +
+        `visible=${c.cut?.visible_frac ?? '-'}`;
+    };
+    p.onclick = () => selectCell(c);
+    gCells.appendChild(p);
+  });
+  svg.appendChild(gCells);
+
+  // reps
+  const gReps = document.createElementNS('http://www.w3.org/2000/svg','g');
+  gReps.id = 'gReps';
+  reps.forEach(r => {
+    if (!r.quad) return;
+    const p = document.createElementNS('http://www.w3.org/2000/svg','polygon');
+    p.setAttribute('points', r.quad.map(q => q.join(',')).join(' '));
+    p.setAttribute('fill', 'none');
+    p.setAttribute('stroke', '#6b4fa0'); p.setAttribute('stroke-width', '6');
+    p.setAttribute('stroke-dasharray', '14 8');
+    gReps.appendChild(p);
+  });
+  svg.appendChild(gReps);
+
+  document.getElementById('tLines').onchange = e => { gLines.style.display = e.target.checked ? '' : 'none'; };
+  document.getElementById('tSeeds').onchange = e => { gSeeds.style.display = e.target.checked ? '' : 'none'; };
+  document.getElementById('tCells').onchange = e => { gCells.style.display = e.target.checked ? '' : 'none'; };
+  document.getElementById('tReps').onchange = e => { gReps.style.display = e.target.checked ? '' : 'none'; };
+
+  // metrics
+  const m = [];
+  m.push(`HTTP ${http}`);
+  if (currentVlm && currentVlm.classify) {
+    const c = currentVlm.classify;
+    m.push(`VLM scene=${c.scene} tile_count=${c.tile_count || '?'} cleanable=${c.cleanable}`);
+    m.push(`VLM seeds=${(currentVlm.seeds || []).length}${currentVlm.seedsError ? ' (seeds error)' : ''}`);
+  } else if (currentVlm && currentVlm.error) {
+    m.push(`VLM 未启用：${currentVlm.error}`);
+  }
+  m.push(`job ${data.job || '-'}`);
+  m.push(`branch ${data.branch || '-'}  X=${data.X ?? '-'}`);
+  if (data.n_complete != null) m.push(`complete ${data.n_complete}  partial ${data.n_partial ?? '-'}`);
+  if (data.auto_lines != null) m.push(`auto_lines ${data.auto_lines}`);
+  if (lattice.v) m.push(`v spacing ${lattice.v.spacing} matched ${lattice.v.n_matched}/${lattice.v.n_lines}`);
+  if (lattice.h) m.push(`h spacing ${lattice.h.spacing} matched ${lattice.h.n_matched}/${lattice.h.n_lines}`);
+  if (data.error) m.push(`ERROR ${data.error}`);
+  document.getElementById('metrics').textContent = m.join('\n');
+
+  // reps thumbnails
+  const box = document.getElementById('reps');
+  box.innerHTML = '';
+  reps.forEach(r => {
+    if (!r.image_url) return;
+    const im = document.createElement('img');
+    im.src = r.image_url;
+    im.title = `pattern ${r.pattern_id}`;
+    box.appendChild(im);
+  });
+
+  document.getElementById('raw').textContent = JSON.stringify(data, null, 2);
+  document.getElementById('status').textContent = data.ok ? '完成' : '失败（见指标）';
+  applyDecisionStyles();
+}
+
+function selectCell(c) {
+  selectedCell = c;
+  const key = `${c.i},${c.j}`;
+  const d = reviewState.decisions[key];
+  document.getElementById('decision').textContent =
+    `i=${c.i} j=${c.j}  cut=${c.cut?.status || '-'}  ` +
+    `in=${c.cut?.inward_cut ?? '-'} out=${c.cut?.outward_margin ?? '-'}`;
+  document.getElementById('note').value = d ? (d.note || '') : '';
+  document.getElementById('raw').textContent = JSON.stringify(c, null, 2);
+}
+
+function applyDecisionStyles() {
+  document.querySelectorAll('#gCells polygon').forEach(p => {
+    const d = reviewState.decisions[p.dataset.key];
+    const base = p.dataset.base || '#888';
+    if (!d || d.status === 'rejected') {
+      p.setAttribute('stroke', d ? '#999' : base);
+      p.setAttribute('stroke-width', d ? '3' : '3');
+      p.setAttribute('stroke-dasharray', d ? '8 6' : '');
+      p.setAttribute('fill-opacity', d ? '0.04' : '0.16');
+    } else if (d.status === 'accepted') {
+      p.setAttribute('stroke', '#1f6feb');
+      p.setAttribute('stroke-width', '6');
+      p.setAttribute('stroke-dasharray', '');
+      p.setAttribute('fill-opacity', '0.26');
+    } else {
+      p.setAttribute('stroke', base);
+      p.setAttribute('stroke-width', '3');
+      p.setAttribute('stroke-dasharray', '');
+      p.setAttribute('fill-opacity', '0.16');
+    }
+  });
+  const n = Object.keys(reviewState.decisions).length;
+  document.getElementById('decisionCount').textContent = n ? `已判 ${n} 格` : '';
+}
+
+function setDecision(kind) {
+  if (!selectedCell) { document.getElementById('hover').textContent = '先点一个格子'; return; }
+  const key = `${selectedCell.i},${selectedCell.j}`;
+  if (kind === 'pending') delete reviewState.decisions[key];
+  else reviewState.decisions[key] = { status: kind, note: document.getElementById('note').value || '',
+                                      cut: selectedCell.cut || null };
+  applyDecisionStyles();
+}
+
+document.getElementById('btnAccept').onclick = () => setDecision('accepted');
+document.getElementById('btnReject').onclick = () => setDecision('rejected');
+document.getElementById('btnPending').onclick = () => setDecision('pending');
+
+document.getElementById('btnExport').onclick = () => {
+  const items = Object.entries(reviewState.decisions).map(([cell, v]) => ({
+    cell, status: v.status, note: v.note, cut: v.cut
+  }));
+  const out = { job: reviewState.job, image: reviewState.image,
+                exported_at: new Date().toISOString(), decisions: items };
+  const blob = new Blob([JSON.stringify(out, null, 2)], { type: 'application/json' });
+  const a = document.createElement('a');
+  a.href = URL.createObjectURL(blob);
+  a.download = `review_${reviewState.job || 'job'}.json`;
+  a.click();
+  setTimeout(() => URL.revokeObjectURL(a.href), 1000);
+};
+
+function line(x1,y1,x2,y2,col,w) {
+  const l = document.createElementNS('http://www.w3.org/2000/svg','line');
+  l.setAttribute('x1',x1); l.setAttribute('y1',y1);
+  l.setAttribute('x2',x2); l.setAttribute('y2',y2);
+  l.setAttribute('stroke',col); l.setAttribute('stroke-width',w);
+  l.setAttribute('stroke-opacity','0.8');
+  return l;
+}
+
+document.querySelectorAll('#steps li').forEach(li => {
+  li.onclick = () => {
+    document.querySelectorAll('#steps li').forEach(x => x.classList.remove('active'));
+    li.classList.add('active');
+    const s = li.dataset.step;
+    const gL = document.getElementById('gLines'), gC = document.getElementById('gCells'), gR = document.getElementById('gReps'), gS = document.getElementById('gSeeds');
+    if (!gC) return;
+    const on = { input:{l:false,s:false,c:false,r:false}, vlm:{l:false,s:true,c:false,r:false},
+                 lines:{l:true,s:false,c:false,r:false},
+                 cells:{l:false,s:false,c:true,r:false}, groups:{l:false,s:false,c:true,r:false},
+                 reps:{l:false,s:false,c:false,r:true}, raw:{l:true,s:true,c:true,r:true} }[s] || {};
+    gL.style.display = on.l ? '' : 'none';
+    if (gS) gS.style.display = on.s ? '' : 'none';
+    gC.style.display = on.c ? '' : 'none';
+    gR.style.display = on.r ? '' : 'none';
+  };
+});
+</script>
+</body>
+</html>

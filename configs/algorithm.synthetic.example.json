@@ -1,0 +1,72 @@
+{
+  "schema_version": "algorithm-config/v1",
+  "config_version": "synthetic-dev",
+  "image": {
+    "max_bytes": 10485760,
+    "max_pixels": 20000000,
+    "max_working_side": 640,
+    "composite_background": [255, 255, 255],
+    "overexposed_threshold": 250,
+    "underexposed_threshold": 5,
+    "exposure_warning_ratio": 0.5,
+    "blur_warning_threshold": 60.0,
+    "min_crop_area_ratio": 0.0001,
+    "max_render_pixels": 4000000
+  },
+  "sift": {
+    "descriptor_type": "rootsift",
+    "n_features": 800,
+    "n_octave_layers": 3,
+    "contrast_threshold": 0.04,
+    "edge_threshold": 10.0,
+    "sigma": 1.6,
+    "max_descriptors": 1000
+  },
+  "vocabulary": {
+    "size": 128,
+    "max_iter": 100,
+    "epsilon": 0.5,
+    "attempts": 3,
+    "seed": 42,
+    "max_total_descriptors": 60000,
+    "max_per_image": 300
+  },
+  "pyramid": {
+    "levels": [1, 2, 4],
+    "level_weights": [1.0, 0.5, 0.25],
+    "sublinear_tf": false,
+    "normalization_order": "cell_l2_then_group_l2"
+  },
+  "color": {
+    "enabled": true,
+    "hsv_bins": [8, 4, 4],
+    "cells_per_side": 1,
+    "include_low_saturation": true
+  },
+  "pca": {
+    "enabled": true,
+    "n_components": 64,
+    "whiten": false,
+    "svd_solver": "full",
+    "seed": 42
+  },
+  "covariance": {
+    "estimator": "oas",
+    "rcond": 1e-8,
+    "atol": 0.0
+  },
+  "distance": {
+    "top_k": 5,
+    "similarity_lambda": 0.05
+  },
+  "thresholds": {
+    "tau_distance": null,
+    "tau_margin": null,
+    "far_ceiling": 0.05,
+    "calibration_version": "uncalibrated"
+  },
+  "feature_group_weights": {
+    "bovw": 1.0,
+    "color": 1.0
+  }
+}

@@ -1,0 +1,101 @@
+"""识别任务服务包。
+
+本包由原 ``app.services.tasks`` 单文件模块拆分而来，通过本模块统一重导出全部
+原有模块级符号，保证既有导入路径 ``from app.services.tasks import ...`` 继续可用。
+"""
+
+from .constants import (
+    _ACTIVE_ATTEMPT_STATUSES,
+    _CANCELLABLE_STATUSES,
+    _ERROR_MESSAGES,
+    _METADATA_MAX_BYTES,
+    _METADATA_MAX_DEPTH,
+    _RECOGNIZING_STATUSES,
+)
+from .metadata import (
+    _normalize_description,
+    _validate_metadata_value,
+    parse_client_metadata,
+)
+from .serializers import (
+    _asset_content_url,
+    _asset_summary,
+    _attempt_model,
+    _attempt_response,
+    _candidate_dict,
+    _error_data,
+    _nearest_sample_payload,
+    _pattern_samples_payload,
+    _pattern_summary,
+    _public_json,
+    _user_summary,
+    attempt_dict,
+    task_dict,
+    version_dict,
+)
+from .service import (
+    CreateTaskResult,
+    TaskService,
+    _create_data,
+    _insert_attempt,
+    _published_model_and_config,
+    _request_id,
+)
+from .state import (
+    _active_attempt_ids,
+    _active_reviewer,
+    _check_lock,
+    _is_revision_lineage,
+    _require_role,
+    _require_status,
+    _retry_return_status,
+    _root_version,
+    _task_by_content,
+    _task_by_key,
+    _transition_task,
+    get_task_for_actor,
+)
+
+__all__ = [
+    "_ACTIVE_ATTEMPT_STATUSES",
+    "_CANCELLABLE_STATUSES",
+    "_ERROR_MESSAGES",
+    "_METADATA_MAX_BYTES",
+    "_METADATA_MAX_DEPTH",
+    "_RECOGNIZING_STATUSES",
+    "_active_attempt_ids",
+    "_active_reviewer",
+    "_asset_content_url",
+    "_asset_summary",
+    "_attempt_model",
+    "_attempt_response",
+    "_candidate_dict",
+    "_check_lock",
+    "_create_data",
+    "_error_data",
+    "_insert_attempt",
+    "_is_revision_lineage",
+    "_nearest_sample_payload",
+    "_normalize_description",
+    "_pattern_samples_payload",
+    "_pattern_summary",
+    "_public_json",
+    "_published_model_and_config",
+    "_request_id",
+    "_require_role",
+    "_require_status",
+    "_retry_return_status",
+    "_root_version",
+    "_task_by_content",
+    "_task_by_key",
+    "_transition_task",
+    "_user_summary",
+    "_validate_metadata_value",
+    "CreateTaskResult",
+    "TaskService",
+    "attempt_dict",
+    "get_task_for_actor",
+    "parse_client_metadata",
+    "task_dict",
+    "version_dict",
+]

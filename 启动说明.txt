@@ -1,0 +1,41 @@
+﻿闽南花砖识别与人工复核系统 — 本机运行包（双通道版）
+导出时间：2026-12-01
+
+一、这是什么
+  上传一张花砖照片 → 返回库里哪一款（款号/名称/档号/地点/参考图/可信度）；
+  库里没有 → 判「无收录」并生成待入库草稿 → 复核员人工认定 → 认定结果回流成新样本。
+  识别用两条通道并行：A 传统特征（SIFT+BoW+PCA+加权马氏）+ B 结构指纹（tileid），
+  任一路命中即给结果；两路一致才免二次确认（2026-12-02 起，原为"两路必须一致才算命中"）。
+
+二、目录
+  backend/                FastAPI + 算法 + 服务层
+    app/vendor/tileid/    结构指纹通道源码（已内置，不再依赖外部目录）
+    app/vendor/index/     指纹索引（175 个「款|色」模板 + 缩略图）
+    app/vendor/index_public/  可公开版索引（50 款，对外演示用）
+  frontend/dist/          已构建前端
+  var-standard/           交付数据集（371 张编号版样本 + 模型包）
+  var/db/standard.db      数据库（173 款 / 371 样本 / 4 个账号）
+
+三、启动（PowerShell，在解压目录执行）
+  python -m venv .venv
+  . .\.venv\Scripts\Activate.ps1
+  python -m pip install --requirement backend\requirements.txt
+  $env:PYTHONPATH = "backend"
+  $env:APP_DATABASE_URL = "sqlite:///./var/db/standard.db"
+  $env:APP_STORAGE_ROOT = "./var-standard"
+  $env:APP_FRONTEND_DIST = "./frontend/dist"
+  python -m uvicorn app.main:app --host 127.0.0.1 --port 4990 --workers 1
+
+  浏览器打开 http://127.0.0.1:4990/
+
+四、双通道开关
+  APP_CHANNEL_B_ENABLED=true|false      默认：testing 关闭，其余开启
+  APP_CHANNEL_B_INDEX=<目录>            切换 index 或 index_public
+  通道 B 不可用时自动降级为 A 单通道，不影响启动。
+
+五、账号
+  库内含 root / check1 / user1（另有一个测试账号 12345），密码不在包内；
+  可在登录页自助注册普通用户（12-128 位，含字母与数字）。
+
+六、验收自检
+  http://127.0.0.1:4990/api/v1/monitoring/ready   → {"status":"ready", database/storage/default_model 均 true}
